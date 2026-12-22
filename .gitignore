@@ -10,3 +10,6 @@ layer_sweep/states.npy
 # Local model caches if ever placed here
 *.gguf
 *.safetensors
+
+# Trial runs of the control experiments (--limit)
+control_*_trial/

@@ -48,7 +48,7 @@ def load_qa(name: str, n: int):
         items = [(x["problem"], x["answer"]) for x in ds.select(range(n))]
     elif name == "nq_open":
         ds = load_dataset("google-research-datasets/nq_open", split="validation")
-        # gold may have several acceptable aliases; keep them all, joined
+        # several acceptable answers; kept joined here and scored one by one
         items = [(x["question"], " ||| ".join(x["answer"])) for x in ds.select(range(n))]
     else:  # jsonl with {"question":..., "answer":...}
         items = []
@@ -92,7 +92,8 @@ def main():
     ap.add_argument("--out", default="phase1_results")
     ap.add_argument("--device", default=None)
     ap.add_argument("--dtype", default=None,
-                    help="auto: cuda->bf16, mps->fp16, cpu->fp32")
+                    help="default: bf16 on cuda, fp32 on mps and cpu "
+                         "(the stored runs used fp32)")
     args = ap.parse_args()
 
     if args.device is None:
@@ -101,8 +102,7 @@ def main():
     dtype = {"bf16": torch.bfloat16, "fp16": torch.float16,
              "fp32": torch.float32}.get(
         args.dtype,
-        torch.bfloat16 if args.device == "cuda"
-        else torch.float16 if args.device == "mps" else torch.float32)
+        torch.bfloat16 if args.device == "cuda" else torch.float32)
     print(f"device={args.device} dtype={dtype}")
 
     os.makedirs(args.out, exist_ok=True)
@@ -126,7 +126,9 @@ def main():
                                                args.layer, args.device)
         ids = cluster_by_meaning(samples, lambda a, b: entail(a, b, question=q))
         H.append(h.numpy()); SE.append(semantic_entropy(ids))
-        correct.append(int(match(greedy, gold) or entail(greedy, gold, question=q)))
+        golds = gold.split(" ||| ")
+        correct.append(int(any(match(greedy, g) for g in golds)
+                           or entail(greedy, golds[0], question=q)))
         if (i + 1) % 50 == 0 or i + 1 == len(items):
             np.savez(ckpt, H=np.array(H), SE=np.array(SE),
                      correct=np.array(correct))

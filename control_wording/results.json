@@ -1,0 +1,166 @@
+{
+  "precision_head": {
+    "triviaqa": 0.8189923009775814,
+    "nq_open": 0.7617360088365243,
+    "retrieval": 0.8024709883953581,
+    "retrieval_unseen": 0.7955489930433989
+  },
+  "baselines": [
+    {
+      "features": "n-grams",
+      "target": "exp(-SE)",
+      "penalty": 30,
+      "cv_auroc": 0.6760815979930639,
+      "triviaqa": 0.670650631518416,
+      "nq_open": 0.5602908689248896,
+      "retrieval": 0.6825980392156863,
+      "retrieval_unseen": 0.6617523937101365,
+      "head_advantage": {
+        "triviaqa": {
+          "difference": 0.14834166945916538,
+          "ci": [
+            0.11752811859478812,
+            0.17899788768811523
+          ]
+        },
+        "nq_open": {
+          "difference": 0.2014451399116347,
+          "ci": [
+            0.145611773326881,
+            0.25846342303923076
+          ]
+        }
+      }
+    },
+    {
+      "features": "n-grams",
+      "target": "correctness",
+      "penalty": 100,
+      "cv_auroc": 0.6775812068492983,
+      "triviaqa": 0.6735465561250874,
+      "nq_open": 0.5621548232695139,
+      "retrieval": 0.6964785914365746,
+      "retrieval_unseen": 0.6626048437428645,
+      "head_advantage": {
+        "triviaqa": {
+          "difference": 0.14544574485249395,
+          "ci": [
+            0.11409068853648029,
+            0.17758758864649868
+          ]
+        },
+        "nq_open": {
+          "difference": 0.19958118556701032,
+          "ci": [
+            0.13958178693014756,
+            0.2616966934306397
+          ]
+        }
+      }
+    },
+    {
+      "features": "input embeddings",
+      "target": "exp(-SE)",
+      "penalty": 10000.0,
+      "cv_auroc": 0.6650851729554278,
+      "triviaqa": 0.7061257079501404,
+      "nq_open": 0.5778488586156112,
+      "retrieval": 0.7016556622649059,
+      "retrieval_unseen": 0.6907889729499338,
+      "head_advantage": {
+        "triviaqa": {
+          "difference": 0.11286659302744095,
+          "ci": [
+            0.0846259920597522,
+            0.14157655848713058
+          ]
+        },
+        "nq_open": {
+          "difference": 0.18388715022091306,
+          "ci": [
+            0.1312841362925266,
+            0.23679494193989067
+          ]
+        }
+      }
+    },
+    {
+      "features": "input embeddings",
+      "target": "correctness",
+      "penalty": 10000.0,
+      "cv_auroc": 0.6646132383034061,
+      "triviaqa": 0.7075653961831714,
+      "nq_open": 0.5587951030927835,
+      "retrieval": 0.7063700480192077,
+      "retrieval_unseen": 0.6906671943738297,
+      "head_advantage": {
+        "triviaqa": {
+          "difference": 0.11142690479440998,
+          "ci": [
+            0.0825765837621532,
+            0.1412316627398689
+          ]
+        },
+        "nq_open": {
+          "difference": 0.2029409057437408,
+          "ci": [
+            0.14577595314420672,
+            0.2615513156668737
+          ]
+        }
+      }
+    },
+    {
+      "features": "both",
+      "target": "exp(-SE)",
+      "penalty": 10,
+      "cv_auroc": 0.6683332361173862,
+      "triviaqa": 0.7035524720853553,
+      "nq_open": 0.5775266936671576,
+      "retrieval": 0.7055697278911565,
+      "retrieval_unseen": 0.6906748055348363,
+      "head_advantage": {
+        "triviaqa": {
+          "difference": 0.11543982889222604,
+          "ci": [
+            0.08757743390542021,
+            0.14414133542722846
+          ]
+        },
+        "nq_open": {
+          "difference": 0.18420931516936667,
+          "ci": [
+            0.13267228236354203,
+            0.23592228801939083
+          ]
+        }
+      }
+    },
+    {
+      "features": "both",
+      "target": "correctness",
+      "penalty": 10,
+      "cv_auroc": 0.669496327025812,
+      "triviaqa": 0.7075860813589333,
+      "nq_open": 0.5630292709867453,
+      "retrieval": 0.7156737695078031,
+      "retrieval_unseen": 0.6896777434429848,
+      "head_advantage": {
+        "triviaqa": {
+          "difference": 0.11140621961864805,
+          "ci": [
+            0.08247906310998374,
+            0.14111943083763942
+          ]
+        },
+        "nq_open": {
+          "difference": 0.198706737849779,
+          "ci": [
+            0.14220161784262417,
+            0.2555992023011897
+          ]
+        }
+      }
+    }
+  ]
+}

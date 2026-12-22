@@ -1,6 +1,14 @@
-numpy
-# GPU experiments:
+# analysis of the stored results, tests, wording baseline
+numpy>=2.0
+scipy
+scikit-learn
+matplotlib
+
+# experiments
 torch
-transformers
+transformers>=4.38
 datasets
 accelerate
+peft            # preference tuning, and evaluating the tuned models
+truststore      # optional: use the system's certificates behind a proxy
+tqdm            # notebook only

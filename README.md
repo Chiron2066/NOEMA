@@ -1,61 +1,60 @@
-# NOEMA — Intrinsic Precision Weighting for Hallucination-Resistant Generation
+# NOEMA: testing precision-weighting in a small language model
 
-Prototype implementation of the NOEMA research proposal: distill sampled
-semantic entropy (Farquhar et al., Nature 2024) into an intrinsic **precision
-head**, route it into a **generate/retrieve/hedge/abstain gate**, and protect
-its calibration during preference-tuning with an **annealing curriculum**.
+Code, results and analysis for the paper *The Knowing Signal: Testing Precision-Weighting for Hallucination Control in a
+Small Language Model*. All experiments use Qwen2.5-1.5B-Instruct.
 
-## Hypothesis → experiment map
+The question is whether the model holds a usable estimate of the reliability of its own knowledge. A **precision head**, a
+ridge regression on one hidden state, predicts from a single forward pass whether the model will answer a question
+correctly. It is trained on semantic entropy (Farquhar et al., 2024). We then use it to decide when to abstain and when to
+retrieve evidence, use it to bias attention toward evidence, and track calibration during preference tuning.
 
-| Hypothesis | Test | Code | Endpoint |
-|---|---|---|---|
-| **H2** Amortization: a probe distilled from sampled SE detects confabulation at 1 forward pass | Train head on SE targets; compare AUROC vs sampled SE, in- and out-of-distribution | `experiments/run_phase1.py` | probe AUROC ≥ 90% of sampled-SE AUROC at ≤1.05× inference cost |
-| **H1** Core: routing precision into decoding reduces confident errors | Compare confident-error rate: no gate vs gate vs gate+retrieval, ablations | `noema/gate.py` + Phase-2 harness | monotone drop in confident-error at fixed answer rate |
-| **H3** Canalization: RLHF degrades calibration; annealing prevents it | Track ECE + output diversity across preference-tuning with/without entropy schedule | `noema/annealing.py` | annealed run preserves ECE & distinct-n at equal reward |
-| **H4** Worldlessness limit: gating converts error→abstention, not →truth | Evidence-free split: accuracy-on-answered vs abstention rate | `gate_outcomes()` | errors abstained, accuracy-if-forced unchanged |
+| Hypothesis | Result | Paper |
+|---|---|---|
+| **H2** One forward pass can replace ten sampled answers | Supported on TriviaQA (AUROC 0.819, semantic entropy 0.820) and, without retraining, on NQ-Open (0.762, 0.762). Calibration does not transfer. | 5.1 to 5.3 |
+| **H1** Using the estimate reduces confident errors | Supported for abstention and retrieval. Attention gating changes which source the model follows but does not significantly improve accuracy. | 5.4, 5.5 |
+| **H3** A cyclic training schedule preserves calibration during DPO | Not supported at either strength tested. | 5.6 |
 
-## Quick start (no GPU needed — synthetic validation)
+[`RESULTS.md`](RESULTS.md) lists every run with its folder and numbers. [`EXPERIMENT_PLAN.md`](EXPERIMENT_PLAN.md) describes the
+control experiments and how their outcomes will be read.
 
-```bash
-python experiments/mock_demo.py     # end-to-end pipeline on a simulated LM
-python tests/test_pipeline.py       # unit tests
-```
+## Reproduce the numbers and figures
 
-## Real Phase-1 run (GPU box)
+No model or GPU is needed: the hidden states, answers and labels are in this repository.
 
 ```bash
-pip install torch transformers datasets accelerate
-python experiments/run_phase1.py --model Qwen/Qwen2.5-1.5B-Instruct \
-    --dataset triviaqa --n 2000 --k 10 --layer -6
+pip install numpy scipy scikit-learn matplotlib
+python analysis/recompute_numbers.py        # the numbers in the paper, by section
+python analysis/make_figures.py             # the figures, into analysis/figures/
 ```
 
-Notes: `--layer -6` follows the SEP finding that middle-late layers encode
-semantic uncertainty best — sweep `--layer` as a first ablation. Use
-`--dataset simpleqa` for the OOD generalization check (train probe on
-TriviaQA arrays, evaluate on SimpleQA arrays; both are cached in `--out`).
+## Run the experiments
+
+```bash
+pip install -r requirements.txt
+```
+
+| Experiment | Command | Output |
+|---|---|---|
+| Detection (H2) | `python experiments/run_phase1.py --dataset triviaqa --n 2000 --out phase1_triviaqa_n2000` | `arrays.npz`, `ridge_head.npz` |
+| Detection on NQ-Open, SimpleQA | same with `--dataset nq_open` or `simpleqa`, `--n 500` | `phase1_nq_open_n500`, `phase1_simpleqa_n500` |
+| Layer profile | `python experiments/run_layer_sweep.py` | `layer_sweep/` |
+| Adaptive retrieval (H1) | `python experiments/run_phase2c_adaptive.py --n 800` | `phase2c_adaptive_n800/` |
+| Attention gate (H1) | `python experiments/run_phase2.py --n 500 --gamma 2 --distractors 2` | `phase2_squad_n500_g2_d2/` |
+| Long context; evidence-targeted gate | `run_phase2b_lostmiddle.py --n 200`; `run_phase2d_evidence.py --n 400` | `phase2b_…`, `phase2d_…` |
+| Preference tuning (H3) | `python experiments/run_phase3.py --arm standard --strong --steps 2400 --cycle 400`, then `--arm annealed` | `phase3_*_strong_s0/` |
+| Control: question wording | `python experiments/run_wording_baseline.py` | `control_wording/` |
+| Control: head after tuning, answer probability | `python experiments/run_signal_after_tuning.py` | `control_tuning/` |
+| Control: constant attention bias | `python experiments/run_attention_controls.py` | `control_attention/` |
+
+The scripts resume where they stopped. The stored runs used 32-bit precision on Apple silicon (MPS). In 16-bit some greedy
+answers change. The model's own generation settings (top-k 20, repetition penalty 1.1) stay in force everywhere. The two
+adapters that `run_signal_after_tuning.py` reads are not in the repository because of their size.
 
 ## Layout
 
 ```
-noema/semantic_entropy.py   sampling → entailment clustering → SE
-noema/precision_head.py     numpy probe + torch head, distillation +
-                            asymmetric calibration loss (Kalai-style)
-noema/gate.py               4-way decoding policy, threshold fitting,
-                            selective-prediction analysis
-noema/annealing.py          plasticity/consolidation schedule for tuning (H3)
-noema/metrics.py            AUROC, ECE, risk-coverage/AURC (numpy only)
-experiments/mock_demo.py    synthetic end-to-end validation (runs anywhere)
-experiments/run_phase1.py   real H2 experiment on an open-weight model
-tests/test_pipeline.py      unit tests
-```
-
-## Roadmap after Phase 1
-
-1. **Phase 2 (H1)** — precision-gated attention: register forward hooks on
-   attention modules of an open-weight model; add a pre-softmax bias toward
-   context keys scaled by `g(pi_prior, pi_evidence)` (COMPASS-style but driven
-   by the learned head). Evaluate on knowledge-conflict suites + FActScore.
-2. **Phase 3 (H3)** — implement `annealing.AnnealingSchedule` inside a DPO/PPO
-   loop; log ECE + semantic diversity per phase.
-3. **Phase 4 (H4)** — evidence-free and poisoned-retrieval splits.
+noema/         semantic entropy, precision head, policy gate, attention gate, annealing schedule, metrics
+experiments/   one script per experiment
+analysis/      recompute the paper's numbers, draw its figures, build the anonymous supplement
+tests/         python tests/test_pipeline.py && python tests/test_controls.py
 ```

@@ -19,7 +19,7 @@ Usage:
 
 Thresholds are operating points on the risk-coverage curve; recalibrate the
 two Platt scalars on ~100 labeled in-domain examples per deployment domain
-(see PAPER_NOTES: discrimination transfers, calibration needs a light refit).
+(see RESULTS.md: the ranking transfers to NQ-Open, the calibration does not).
 """
 from __future__ import annotations
 import numpy as np

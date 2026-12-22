@@ -14,11 +14,13 @@
   ],
   "transfer_ratio": 0.9990945309670409,
   "h2_ood_pass": true,
-  "ece_transferred": 0.18886410288838698,
+  "ece_transferred": 0.1666034313952403,
+  "ece_transferred_before_fix": 0.18886410288838698,
   "gate_20pct": {
     "coverage": 0.006,
     "risk_answered": 0.0,
     "base_error": 0.776,
     "errors_converted_to_abstention": 1.0
-  }
+  },
+  "note": "ece_transferred was first computed without the constant ybar of the head. Corrected on 2026-12-22; the other values do not depend on it."
 }

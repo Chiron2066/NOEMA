@@ -28,18 +28,21 @@ import torch
 
 
 class FrozenRidgeHead:
-    """Loads phase1_triviaqa_n2000/ridge_head.npz (w, mu, sd, platt_a, platt_b)."""
+    """Loads a saved head such as phase1_triviaqa_n2000/ridge_head.npz
+    (w, mu, sd, ybar, platt_a, platt_b)."""
 
     def __init__(self, path: str, ybar: float | None = None):
         d = np.load(path)
         self.w, self.mu, self.sd = d["w"], d["mu"], d["sd"]
         self.a, self.b = float(d["platt_a"]), float(d["platt_b"])
-        # ybar (train mean of exp(-SE)) wasn't saved in the npz; recover it
-        # from phase1 arrays and pass it in, else scores shift by a*ybar.
-        if ybar is not None:
-            self.ybar = float(ybar)
-        else:
-            self.ybar = float(d["ybar"]) if "ybar" in d.files else 0.0
+        # ybar is the training mean of exp(-SE). Without it every score is
+        # shifted by a*ybar: the ranking survives, the calibration does not.
+        if ybar is None:
+            if "ybar" not in d.files:
+                raise ValueError(f"{path} has no 'ybar'; pass the mean of "
+                                 "exp(-SE) over the training questions")
+            ybar = d["ybar"]
+        self.ybar = float(ybar)
 
     def predict(self, h: np.ndarray) -> float:
         """h: (dim,) hidden state -> pi_hat in (0,1)."""
@@ -54,6 +57,7 @@ class PrecisionGate:
     Usage:
         gate = PrecisionGate(model, layers=range(16, 28), gamma=4.0)
         gate.set(ctx_start, ctx_end, pi_hat)   # before generate()
+        # or gate.set_strength(ctx_start, ctx_end, b) for a bias not tied to pi_hat
         ...model.generate(...)...
         gate.clear()                            # bias off (model unchanged)
         gate.remove()                           # unpatch entirely
@@ -74,8 +78,11 @@ class PrecisionGate:
             attn.forward = self._make_wrapper(orig)
 
     def set(self, ctx_start: int, ctx_end: int, pi_hat: float):
+        self.set_strength(ctx_start, ctx_end, self.gamma * (1.0 - float(pi_hat)))
+
+    def set_strength(self, ctx_start: int, ctx_end: int, strength: float):
         self._span = (int(ctx_start), int(ctx_end))
-        self._strength = min(self.gamma * (1.0 - float(pi_hat)), self.max_bias)
+        self._strength = min(float(strength), self.max_bias)
 
     def clear(self):
         self._span, self._strength = None, 0.0

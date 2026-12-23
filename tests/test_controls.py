@@ -63,6 +63,32 @@ def test_statistics_agree_with_reference_implementations():
     assert paired(before, before)["p"] == 1.0
 
 
+def test_larger_model_uses_the_same_relative_depth():
+    from run_larger_model import gated_blocks, read_index
+    from run_phase2 import GATE_LAYERS
+    assert read_index(28) == 23 and gated_blocks(28) == GATE_LAYERS
+    assert read_index(36) == 30 and gated_blocks(36) == range(21, 36)
+
+
+def test_stopping_after_the_first_line_changes_no_answer():
+    import torch
+    from run_larger_model import LineDone, first_line
+
+    class Tok:                                                   # one token per piece
+        pieces = ["\n", " Paris", " is", " the", "Q:", ".\n\n", "  "]
+
+        def decode(self, ids, **_):
+            return "".join(self.pieces[int(i)] for i in ids)
+
+        def batch_decode(self, rows, **_):
+            return [self.decode(r) for r in rows]
+    tok, rng = Tok(), np.random.default_rng(0)
+    for _ in range(300):
+        ids = torch.tensor(rng.integers(0, 7, (1, 12)))
+        stops = (k for k in range(1, 13) if LineDone(tok, 0)(ids[:, :k], None)[0])
+        assert first_line(tok, ids[0][:next(stops, 12)]) == first_line(tok, ids[0])
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:

@@ -11,5 +11,7 @@ layer_sweep/states.npy
 *.gguf
 *.safetensors
 
-# Trial runs of the control experiments (--limit)
+# Trial runs (--limit), and the states of all layers of the larger model
 control_*_trial/
+larger_model_*_trial/
+larger_model_*/states_*.npy

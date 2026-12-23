@@ -86,3 +86,53 @@ cyclic schedule. Both intervals include 0: no clear loss. The answer probabiliti
 constant bias does as well, so the attention result is not evidence for precision-weighting. The abstract says so.
 
 The secondary results are in `RESULTS.md`. Experiment 4 has not been run.
+
+## Experiment 4 in detail (added on 2026-12-23, before it was run)
+
+`python experiments/run_larger_model.py` replaces the command given in section 4. It repeats detection, retrieval and the
+attention gate on one larger model, with the questions, prompts and scoring of the main experiments.
+
+Fixed in advance, and not tuned on the larger model:
+
+- **Model.** Qwen2.5-7B-Instruct if the machine has at least 32 GB of memory, otherwise Qwen2.5-3B-Instruct. The size
+  depends on the machine, not on any result, and the outcome is reported whatever it is.
+- **Precision.** bfloat16, the format the weights are published in. The main experiments used 32 bits.
+- **Position.** Same relative depth as before: hidden-state index 23 of 28 (30 of 36 for 3B), attention bias in blocks 16 to
+  27 of 28 (21 to 35 of 36). Same strength, 2.
+- **Head.** Same recipe, fitted on this model's own states and entropies for the first 1,000 TriviaQA questions. The grid of
+  penalties gets one more value, 10^6, because the hidden state is wider.
+- **Generation.** As before the model's own settings stay in force. They can differ from those of the small model (repetition
+  penalty) and are saved in `settings.json`.
+
+Primary comparisons, one per claim:
+
+**(a) Detection (H2):** AUROC of the head against semantic entropy, 1,000 TriviaQA test questions. The criterion is the one of
+the main experiment, at least 90% of the AUROC of semantic entropy.
+
+| Result | What the paper will say |
+|---|---|
+| at least 90% | The detection result holds in a larger model of the same family. The difference is given with its interval. |
+| below 90% | It does not carry over at this size. The abstract will say so. |
+
+**(b) Retrieval (H1):** accuracy when evidence is retrieved for the half of 800 questions with the lowest precision, against a
+random half, 95% bootstrap interval.
+
+| 95% interval of the difference | What the paper will say |
+|---|---|
+| above 0 | Choosing when to retrieve works in the larger model too. |
+| includes 0 or below | No gain could be shown at this size. |
+
+**(c) Attention (headroom hypothesis):** accuracy with correct evidence, no bias against the scaled bias, 1,000 SQuAD
+questions, exact McNemar test, two-sided 5% level. The hypothesis predicts a gain in larger models. The questions are those
+of experiment 3.
+
+| Result | What the paper will say |
+|---|---|
+| scaled better than none and than constant, both p < 0.05 | Supports the headroom hypothesis, and scaling by precision matters. |
+| scaled better than none, not better than constant | A gain appears at this size, but it comes from the bias, not from precision. |
+| no significant difference from none | No support for the headroom hypothesis at this size. |
+| scaled worse than none, p < 0.05 | The bias costs accuracy at this size. |
+
+Secondary: the head against the probability of the answer, on both question sets; transfer to NQ-Open, ranking and
+calibration; the readout at every hidden state, which will not be used to replace the fixed position; retrieval chosen by
+answer probability; 500 questions with a substituted answer under the three biases. Preference tuning is not repeated.

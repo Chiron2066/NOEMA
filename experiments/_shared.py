@@ -31,17 +31,18 @@ def path(*parts):
 
 
 # ------------------------------------------------------------------ model
-def load_model(adapter=None, **options):
+def load_model(adapter=None, model=None, dtype=None, **options):
     """Tokenizer, model and device. `adapter` is a LoRA folder to merge into the base model. The precision is 32-bit on
-    every device, as in the stored runs: in 16-bit some greedy answers change."""
+    every device unless `dtype` says otherwise, as in the stored runs: in 16-bit some greedy answers change."""
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
     device = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
-    model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.float32, **options)
+    name = model or MODEL
+    model = AutoModelForCausalLM.from_pretrained(name, torch_dtype=dtype or torch.float32, **options)
     if adapter:
         from peft import PeftModel
         model = PeftModel.from_pretrained(model, adapter).merge_and_unload()
-    return AutoTokenizer.from_pretrained(MODEL), model.to(device).eval(), device
+    return AutoTokenizer.from_pretrained(name), model.to(device).eval(), device
 
 
 def frozen_head():

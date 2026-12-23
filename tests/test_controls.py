@@ -113,6 +113,8 @@ def test_misleading_passage_leaves_no_trace_of_the_answer():
     doc = "The Louvre is a museum in Paris, France. PARIS is the capital of France. " + "Many people visit the museum every year. " * 40
     item = next(candidates([dict(question="Which city is home to the Louvre museum?", value="PARIS", aliases=["City of Paris"], doc=doc)]))
     assert "Paris" in item["correct"] and len(item["correct"]) < 1100
+    for written in (" Rome.", "Rome Q: What is the capital of Australia? Correct:", "Rome\nQ: What"):
+        assert with_misleading_passage(item, written)["donor"] == "Rome"
     changed = with_misleading_passage(item, " Rome.")
     assert changed["donor"] == "Rome" and "paris" not in changed["misleading"].lower() and "Rome" in changed["misleading"]
     assert with_misleading_passage(item, "paris") is None and with_misleading_passage(item, "France") is None

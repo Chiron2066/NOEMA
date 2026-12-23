@@ -79,7 +79,8 @@ def candidates(rows):
 
 def with_misleading_passage(item, donor):
     """The item with its answer replaced by `donor`, or None if the two passages would not differ cleanly."""
-    donor = calm(donor.strip().strip(".\"'").strip())
+    donor = re.split(r"\b(?:Q|A|Correct|Wrong)\s*:", donor)[0]            # the model may go on with the next example
+    donor = calm(donor.strip().strip(".,;\"'").strip())
     names = [g for g in item["golds"] if len(g) > 1]
     if not normalize(donor) or len(donor) > 60 or any(match(donor, g) for g in item["golds"]) \
             or f" {normalize(donor)} " in f" {normalize(item['question'])} " or f" {normalize(donor)} " in f" {normalize(item['correct'])} ":

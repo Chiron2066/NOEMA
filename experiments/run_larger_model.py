@@ -462,6 +462,7 @@ def main():
     ap.add_argument("--model", help="default: by memory, see above")
     ap.add_argument("--parts", nargs="+", choices=PARTS, default=list(PARTS))
     ap.add_argument("--limit", type=int, help="trial run on this many questions per part, in a separate folder")
+    ap.add_argument("--analyze", action="store_true", help="only evaluate the answers collected so far")
     args = ap.parse_args()
     name = args.model or choose_model()
     size = re.search(r"([\d.]+b)\b", name.lower())
@@ -470,7 +471,7 @@ def main():
     torch.manual_seed(0)
     lab = Lab(name, out, args.limit)
     for part in PARTS:
-        if part in args.parts:
+        if part in args.parts and not args.analyze:
             getattr(lab, part)()
     lab.analyze()
     if args.limit:

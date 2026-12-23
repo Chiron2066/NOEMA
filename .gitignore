@@ -14,4 +14,6 @@ layer_sweep/states.npy
 # Trial runs (--limit), and the states of all layers of the larger model
 control_*_trial/
 larger_model_*_trial/
+trust_test*_trial/
+run_everything.log
 larger_model_*/states_*.npy

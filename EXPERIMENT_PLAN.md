@@ -136,3 +136,50 @@ of experiment 3.
 Secondary: the head against the probability of the answer, on both question sets; transfer to NQ-Open, ranking and
 calibration; the readout at every hidden state, which will not be used to replace the fixed position; retrieval chosen by
 answer probability; 500 questions with a substituted answer under the three biases. Preference tuning is not repeated.
+
+## Changes to experiment 4 (2026-12-23, after a speed trial on 20 questions per part, before the full run)
+
+The machine has enough memory for Qwen2.5-7B-Instruct. Because of a deadline, part (c), the attention gate on SQuAD, is not
+run on it, so the headroom hypothesis stays untested. Its place is taken by experiment 5. Parts (a) and (b) are unchanged.
+
+## Experiment 5: does precision help the model judge whom to trust? (added on 2026-12-23, before it was run)
+
+`python experiments/run_trust_test.py`, on the small model and then on the larger one.
+
+**Why.** Experiment 3 showed that precision adds nothing to a push toward the evidence. But it measured how often the model
+follows a passage, not whether following it is right, and it used questions about specific passages. The theory is about
+the choice between prior knowledge and evidence. That choice matters when the evidence is sometimes wrong. This experiment
+was designed after the result of experiment 3 was known. That result stays in the paper whatever happens here, and there
+will be no further variant.
+
+**Questions.** 1,150 TriviaQA questions that occur in no earlier experiment, each with a passage of about 1,000 characters
+that contains the answer, and with the same passage in which every form of the answer is replaced by a wrong answer of the
+same kind. The small model writes the wrong answers. The prompt does not say that a passage can be wrong. Both models get
+the same questions and passages.
+
+**Conditions.** A bias added to the attention to the passage, which may now be negative. *Constant:* the same for all
+questions. *Gate:* +s for questions in the lowest third of precision, 0 in the middle third, -s in the highest third.
+*Shuffled gate:* the same strengths assigned at random, computed exactly as an average.
+
+**Choice.** 150 questions choose, by accuracy, the gate (s = 2, 4 or 8; blocks 16 to 27 or all blocks), the best constant
+(the same strengths with either sign, or none), and the limits of the thirds. The other 1,000 questions are used once. This is done
+separately for each model.
+
+**Primary comparisons**, for each model: accuracy over both passages, on the 1,000 test questions, gate minus best constant
+and gate minus shuffled gate, 95% bootstrap intervals over questions.
+
+| Result | What the paper will say |
+|---|---|
+| both intervals above 0 | Precision helps the model decide between its own knowledge and the evidence, beyond what any constant bias does. |
+| only the comparison with the shuffled gate above 0 | Precision carries useful information for this choice, but a constant bias does as well, so the gate is of no practical use here. |
+| otherwise | Precision-weighted attention does not help here either. Together with experiment 3 this speaks against attention as the place to use the signal. |
+
+Secondary: the gate against no bias; the same gate driven by the probability of the model's own answer; a rule without any
+change of attention, which keeps the model's own answer in the highest third and uses the passage otherwise; both kinds of
+passage separately; results by third of precision. If the time on the larger model runs out, its first questions in the fixed
+order are analyzed.
+
+## Order and time
+
+`python experiments/run_everything.py` runs experiment 5 on the small model, experiment 4, and experiment 5 on the larger
+model, and stops on 2026-12-24 at 08:30.

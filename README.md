@@ -45,6 +45,7 @@ pip install -r requirements.txt
 | Control: question wording | `python experiments/run_wording_baseline.py` | `control_wording/` |
 | Control: head after tuning, answer probability | `python experiments/run_signal_after_tuning.py` | `control_tuning/` |
 | Control: constant attention bias | `python experiments/run_attention_controls.py` | `control_attention/` |
+| Whom to trust: precision against constant biases | `python experiments/run_trust_test.py` | `trust_test/` |
 | Larger model (3B or 7B, by memory) | `python experiments/run_larger_model.py` | `larger_model_7b/` or `larger_model_3b/` |
 
 The scripts resume where they stopped. The stored runs used 32-bit precision on Apple silicon (MPS). In 16-bit some greedy

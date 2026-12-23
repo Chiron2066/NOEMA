@@ -23,6 +23,12 @@ question.
 Question wording (`control_wording`): six baselines that see only the question text reach 0.671 to 0.708 on TriviaQA and
 0.559 to 0.578 on NQ-Open. The head is better than each of them on both sets.
 
+Probability of the answer (`control_tuning/base`): on TriviaQA the geometric mean of the token probabilities reaches 0.765
+and the joint probability 0.790. The head is better than the first by 0.054 [0.019, 0.089]. Its advantage over the second,
+0.029 [−0.004, 0.061], is not significant. On NQ-Open both probabilities reach 0.742, and the head is not significantly
+better than either. Averaging the ranks of the head and the mean token probability gives 0.843 and 0.812, better than the
+head alone. Unlike the probabilities, the head needs no generated answer.
+
 ## Actions (H1)
 
 | Run | Folder | Result |
@@ -30,6 +36,7 @@ Question wording (`control_wording`): six baselines that see only the question t
 | Abstention, answer if the estimate is at least 0.55 | `phase1_triviaqa_n2000` | 309 of 1,000 questions answered, 75% correct (41% when all are answered) |
 | Abstention, 5% target risk set on the test half | same | 55 answered, 2 wrong; 87% of the correct answers are withheld too |
 | Adaptive retrieval, half of the questions | `phase2c_adaptive_n800` | 64.9% correct, against 57.8% for a random half: +7.1 points [5.2, 8.9]; +6.5 [4.5, 8.3] without the 75 questions used to fit the head |
+| The same, questions chosen by answer probability | `control_tuning/base/retrieval.jsonl` | 62.3% (mean token probability) and 62.9% (joint). The head is better by 2.6 [0.2, 5.1] and 2.0 [−0.5, 4.1] points at this budget, but not at 70% (65.1, 65.5 and 66.1%) |
 
 ## Attention gate (H1)
 
@@ -46,6 +53,20 @@ Question wording (`control_wording`): six baselines that see only the question t
 
 The low-precision run was stopped after screening 1,063 of 1,500 questions, the eight-passage run after 43 of 200.
 
+Is it the precision, or any bias toward the evidence? (`control_attention`, 1,000 new questions, conflict condition, biases
+of the same mean strength, 1.19)
+
+| Bias | Answers that follow the substituted answer | Lowest, middle and highest third of the estimate |
+|---|---|---|
+| None | 29.1% | 31.8, 27.0, 28.4% |
+| Scaled by 1 − estimate (the gate) | 35.4% | 34.2, 33.9, 38.0% |
+| Constant | 35.4% | 33.3, 33.6, 39.2% |
+| Inverted | 37.0% | 33.0, 34.2, 43.7% |
+
+The effect of the gate replicates: +6.3 points [4.3, 8.4], *p* < 0.0001. The constant bias does as well: scaled minus
+constant 0.0 points [−1.1, 1.2], 18 questions each way, *p* = 1. The attention effect is therefore not evidence for
+precision-weighting.
+
 ## Preference tuning (H3)
 
 | Run | Folder | Steps | ECE of answer probabilities | Reward accuracy |
@@ -57,6 +78,22 @@ The low-precision run was stopped after screening 1,063 of 1,500 questions, the 
 
 One seed per arm; 100 questions and 100 preference pairs per evaluation. These runs measure the probability of the answers,
 not the precision head.
+
+The two main models after training, on the full question sets (`control_tuning`). "Frozen" is the head fitted to the base
+model, "refitted" the same recipe on the tuned model.
+
+| Questions | Model | Accuracy | Head, frozen / refitted, AUROC | Answer probability, mean / joint, AUROC | ECE of the head | ECE of the answer probability |
+|---|---|---|---|---|---|---|
+| TriviaQA, 1,000 | Base | 40.9% | 0.819 / 0.819 | 0.765 / 0.790 | 0.031 | 0.296 |
+| | Standard DPO | 39.9% | 0.806 / 0.813 | 0.650 / 0.742 | 0.033 | 0.397 |
+| | Strong cyclic schedule | 34.6% | 0.802 / 0.811 | 0.670 / 0.705 | 0.156 | 0.499 |
+| NQ-Open, 500 | Base | 22.4% | 0.762 / 0.762 | 0.742 / 0.742 | 0.167 | 0.442 |
+| | Standard DPO | 20.8% | 0.748 / 0.747 | 0.667 / 0.682 | 0.148 | 0.569 |
+| | Strong cyclic schedule | 19.2% | 0.750 / 0.754 | 0.676 / 0.653 | 0.270 | 0.646 |
+
+On TriviaQA the frozen head shows no clear loss: −0.013 [−0.030, 0.004] after standard DPO and −0.017 [−0.043, 0.008] after
+the cyclic schedule. The mean token probability loses 0.115 [0.074, 0.156] and 0.095 [0.055, 0.135]. The ECE of the answer
+probability is higher after the cyclic schedule than after standard DPO by 0.102 [0.078, 0.126].
 
 ## Corrections
 

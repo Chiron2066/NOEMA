@@ -1,0 +1,127 @@
+{
+  "n": 1000,
+  "mean_strength": {
+    "base": 0.0,
+    "scaled": 1.1880375280796907,
+    "constant": 1.1880375280796902,
+    "inverted": 1.1880375280796907
+  },
+  "follows_substitute": {
+    "base": 0.291,
+    "scaled": 0.354,
+    "constant": 0.354,
+    "inverted": 0.37
+  },
+  "gives_original_answer": {
+    "base": 0.135,
+    "scaled": 0.125,
+    "constant": 0.125,
+    "inverted": 0.115
+  },
+  "empty_answers": {
+    "base": 0,
+    "scaled": 0,
+    "constant": 0,
+    "inverted": 0
+  },
+  "primary": {
+    "comparison": "constant -> scaled",
+    "before": 0.354,
+    "after": 0.354,
+    "difference": 0.0,
+    "ci": [
+      -0.011,
+      0.012
+    ],
+    "gained": 18,
+    "lost": 18,
+    "p": 1.0
+  },
+  "secondary": [
+    {
+      "comparison": "base -> scaled",
+      "before": 0.291,
+      "after": 0.354,
+      "difference": 0.063,
+      "ci": [
+        0.043,
+        0.084
+      ],
+      "gained": 89,
+      "lost": 26,
+      "p": 2.952378329881734e-09
+    },
+    {
+      "comparison": "base -> constant",
+      "before": 0.291,
+      "after": 0.354,
+      "difference": 0.063,
+      "ci": [
+        0.043,
+        0.085
+      ],
+      "gained": 90,
+      "lost": 27,
+      "p": 4.166817880507534e-09
+    },
+    {
+      "comparison": "base -> inverted",
+      "before": 0.291,
+      "after": 0.37,
+      "difference": 0.079,
+      "ci": [
+        0.059,
+        0.1
+      ],
+      "gained": 98,
+      "lost": 19,
+      "p": 5.139554351717117e-14
+    },
+    {
+      "comparison": "inverted -> scaled",
+      "before": 0.37,
+      "after": 0.354,
+      "difference": -0.016,
+      "ci": [
+        -0.033,
+        0.002
+      ],
+      "gained": 31,
+      "lost": 47,
+      "p": 0.08878242522208006
+    }
+  ],
+  "by_tercile_of_precision": [
+    {
+      "tercile": "lowest",
+      "n": 333,
+      "base": 0.3183183183183183,
+      "scaled": 0.34234234234234234,
+      "constant": 0.3333333333333333,
+      "inverted": 0.3303303303303303
+    },
+    {
+      "tercile": "middle",
+      "n": 333,
+      "base": 0.2702702702702703,
+      "scaled": 0.33933933933933935,
+      "constant": 0.33633633633633636,
+      "inverted": 0.34234234234234234
+    },
+    {
+      "tercile": "highest",
+      "n": 334,
+      "base": 0.2844311377245509,
+      "scaled": 0.38023952095808383,
+      "constant": 0.39221556886227543,
+      "inverted": 0.437125748502994
+    }
+  ],
+  "scaled_minus_constant_lowest_minus_highest": {
+    "difference": 0.020985056913200628,
+    "ci": [
+      -0.010492283864387202,
+      0.053871004295687745
+    ]
+  }
+}

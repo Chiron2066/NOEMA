@@ -6,16 +6,16 @@ Small Language Model*. All experiments use Qwen2.5-1.5B-Instruct.
 The question is whether the model holds a usable estimate of the reliability of its own knowledge. A **precision head**, a
 ridge regression on one hidden state, predicts from a single forward pass whether the model will answer a question
 correctly. It is trained on semantic entropy (Farquhar et al., 2024). We then use it to decide when to abstain and when to
-retrieve evidence, use it to bias attention toward evidence, and track calibration during preference tuning.
+retrieve evidence, use it to bias attention toward evidence, and test whether it survives preference tuning.
 
 | Hypothesis | Result | Paper |
 |---|---|---|
-| **H2** One forward pass can replace ten sampled answers | Supported on TriviaQA (AUROC 0.819, semantic entropy 0.820) and, without retraining, on NQ-Open (0.762, 0.762). Calibration does not transfer. | 5.1 to 5.3 |
-| **H1** Using the estimate reduces confident errors | Supported for abstention and retrieval. Attention gating changes which source the model follows but does not significantly improve accuracy. | 5.4, 5.5 |
-| **H3** A cyclic training schedule preserves calibration during DPO | Not supported at either strength tested. | 5.6 |
+| **H2** One forward pass can replace ten sampled answers | Supported on TriviaQA (AUROC 0.819, semantic entropy 0.820) and, without retraining, on NQ-Open (0.762, 0.762). Calibration does not transfer. The head is better than the wording of the question and the mean token probability of the answer, but on TriviaQA not significantly better than the joint probability. | 5.1 to 5.3 |
+| **H1** Using the estimate reduces confident errors | Supported for abstention and retrieval. Attention gating changes which source the model follows, but a constant bias does the same, and accuracy does not significantly improve. | 5.4, 5.5 |
+| **H3** A cyclic training schedule preserves calibration during DPO | Not supported at either strength tested. After standard DPO the precision head shows no clear loss (0.819 to 0.806), while the answer probabilities get worse (0.765 to 0.650). | 5.6 |
 
-[`RESULTS.md`](RESULTS.md) lists every run with its folder and numbers. [`EXPERIMENT_PLAN.md`](EXPERIMENT_PLAN.md) describes the
-control experiments and how their outcomes will be read.
+[`RESULTS.md`](RESULTS.md) lists every run with its folder and numbers. [`EXPERIMENT_PLAN.md`](EXPERIMENT_PLAN.md) is the
+plan of the control experiments, fixed before the two larger ones were run, with their outcomes added at the end.
 
 ## Reproduce the numbers and figures
 
@@ -58,3 +58,7 @@ experiments/   one script per experiment
 analysis/      recompute the paper's numbers, draw its figures, build the anonymous supplement
 tests/         python tests/test_pipeline.py && python tests/test_controls.py
 ```
+
+## License
+
+MIT, see `LICENSE`.

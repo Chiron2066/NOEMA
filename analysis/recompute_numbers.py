@@ -258,3 +258,100 @@ for folder in ("phase3_standard", "phase3_annealed", "phase3_standard_strong_s0"
         pl = [j for j, x in enumerate(h) if x["phase"] == "plasticity"]
         if pl:
             print("   plasticity evaluations: ECE", [round(float(e[j]), 3) for j in pl], " change from previous", [round(float(e[j] - e[j - 1]), 3) for j in pl])
+
+# ---------------------------------------------------------------- control experiments (EXPERIMENT_PLAN.md)
+if os.path.exists(os.path.join(ROOT, "control_tuning/base_triviaqa.npz")):
+    sys.path.insert(0, os.path.join(ROOT, "experiments"))
+    from _shared import auroc as area, interval, paired
+    from scipy.stats import rankdata
+
+    T = {}
+    for arm in ("base", "standard", "annealed"):
+        for name in ("triviaqa", "nq_open", "fit") + (("retrieval",) if arm == "base" else ()):
+            with np.load(os.path.join(ROOT, f"control_tuning/{arm}_{name}.npz")) as z:
+                T[arm, name] = {k: z[k] for k in z.files}
+        for name in ("triviaqa", "nq_open") + (("retrieval",) if arm == "base" else ()):
+            T[arm, name]["both"] = rankdata(T[arm, name]["pi"]) + rankdata(T[arm, name]["p_mean"])
+
+    def show(d, ci):
+        return f"{d:+.3f} [{ci[0]:+.3f}, {ci[1]:+.3f}]"
+
+    def gain(name, arm_a, key_a, arm_b, key_b):
+        x, u = T[arm_a, name][key_a], T[arm_a, name]["correct"]
+        z, v = T[arm_b, name][key_b], T[arm_b, name]["correct"]
+        return show(area(x, u) - area(z, v), interval(lambda i: area(x[i], u[i]) - area(z[i], v[i]), len(u)))
+
+    head_line("5.3  Probability of the answer as a baseline (base model)")
+    for name in ("triviaqa", "nq_open"):
+        d = T["base", name]
+        print(name, "AUROC", {k: round(area(d[k], d["correct"]), 3) for k in ("pi", "p_mean", "p_joint", "both")},
+              "| head minus p_mean", gain(name, "base", "pi", "base", "p_mean"), "| head minus p_joint",
+              gain(name, "base", "pi", "base", "p_joint"), "| both minus head", gain(name, "base", "both", "base", "pi"))
+    d = T["base", "retrieval"]
+    for bud in (0.3, 0.5, 0.7):
+        print(f"retrieval, budget {bud:.0%}:", {k: round(float(100 * routed(d[k], closed, opened, bud)), 2) for k in ("pi", "p_mean", "p_joint")})
+    for k in ("p_mean", "p_joint"):
+        print(f"   budget 50%, head minus {k}", show(routed(d["pi"], closed, opened, .5) - routed(d[k], closed, opened, .5), interval(
+            lambda i: routed(d["pi"][i], closed[i], opened[i], .5) - routed(d[k][i], closed[i], opened[i], .5), len(closed))))
+
+    head_line("5.6  Precision head and answer probabilities after preference tuning")
+    for name in ("triviaqa", "nq_open"):
+        b = T["base", name]
+        for arm in ("base", "standard", "annealed"):
+            d = T[arm, name]
+            refit = RidgePrecisionHead(1e4).fit(T[arm, "fit"]["H"].astype(float), SE[:N])
+            print(f"{name:9s}{arm:9s} accuracy {d['correct'].mean():.3f}  AUROC head {area(d['pi'], d['correct']):.3f}  refitted "
+                  f"{area(refit.predict(d['H'].astype(float)), d['correct']):.3f}  p_mean {area(d['p_mean'], d['correct']):.3f}  p_joint "
+                  f"{area(d['p_joint'], d['correct']):.3f}  ECE head {ece(d['pi'], d['correct']):.3f}  p as in tuning {ece(d['p_tuning'], d['matched_24']):.3f}"
+                  f"  mean pi {d['pi'].mean():.3f}")
+        for arm in ("standard", "annealed"):
+            d, idx = T[arm, name], np.arange(len(b["pi"]))
+
+            def did(i):
+                return (area(d["pi"][i], d["correct"][i]) - area(b["pi"][i], b["correct"][i])
+                        - area(d["p_mean"][i], d["correct"][i]) + area(b["p_mean"][i], b["correct"][i]))
+
+            def shift(i, key, label):
+                return ece(d[key][i], d[label][i]) - ece(b[key][i], b[label][i])
+            acc = paired(b["correct"], d["correct"])
+            print(f"   {arm} minus base: head", gain(name, arm, "pi", "base", "pi"), "| p_mean", gain(name, arm, "p_mean", "base", "p_mean"),
+                  "| p_joint", gain(name, arm, "p_joint", "base", "p_joint"), "\n      change of head minus change of p_mean",
+                  show(did(idx), interval(did, len(idx))), "| head minus p_mean", gain(name, arm, "pi", arm, "p_mean"),
+                  "| head minus p_joint", gain(name, arm, "pi", arm, "p_joint"))
+            for key, label in (("p_tuning", "matched_24"), ("pi", "correct")):
+                print(f"      change of ECE, {key}", show(shift(idx, key, label), interval(lambda i: shift(i, key, label), len(idx), draws=2000)))
+            print(f"      labels: gained {acc['gained']} lost {acc['lost']} p={acc['p']:.2g}")
+        st, an, idx = T["standard", name], T["annealed", name], np.arange(len(b["pi"]))
+
+        def between(i):
+            return ece(an["p_tuning"][i], an["matched_24"][i]) - ece(st["p_tuning"][i], st["matched_24"][i])
+        print("   ECE of p as in tuning, cyclic minus standard", show(between(idx), interval(between, len(idx), draws=2000)))
+
+if os.path.exists(os.path.join(ROOT, "control_attention/items.jsonl")):
+    from noema.semantic_entropy import NormalizedMatch
+
+    head_line("5.5  Constant and inverted attention bias (1,000 new SQuAD questions, conflict condition)")
+    hit, r = NormalizedMatch(), rows("control_attention/items.jsonl")
+    arms = ("base", "scaled", "constant", "inverted")
+    follows = {a: np.array([int(hit(x[a], x["donor"])) for x in r]) for a in arms}
+    pi, strength = col(r, "pi"), {a: np.array([x["strength"][a] for x in r]) for a in arms}
+    third = np.digitize(pi, np.quantile(pi, [1 / 3, 2 / 3]))
+    for a in arms:
+        print(f"{a:9s} mean strength {strength[a].mean():.3f}  follows {100 * follows[a].mean():.1f}%  by third of pi",
+              [round(float(100 * follows[a][third == t].mean()), 1) for t in range(3)], "strength",
+              [round(float(strength[a][third == t].mean()), 2) for t in range(3)])
+    seen = {x["question"] for x in rows("phase2_squad_n1500_g2_d3_pi0.3/items.jsonl") if not x.get("skipped")}
+    fresh = np.array([x["question"] not in seen for x in r])
+    print("questions shared with the main run:", len({x["question"] for x in r} & {x["question"] for x in rows("phase2_squad_n500_g2_d2/items.jsonl")}),
+          "| with the low-precision run:", int((~fresh).sum()))
+    print("   without the latter:", {a: round(float(100 * follows[a][fresh].mean()), 1) for a in arms})
+    for label, keep in (("all", fresh | True), ("without shared", fresh), ("lowest third", third == 0), ("middle third", third == 1), ("highest third", third == 2)):
+        for a, b in (("constant", "scaled"), ("base", "scaled"), ("base", "constant"), ("scaled", "inverted")):
+            c = paired(follows[a][keep], follows[b][keep])
+            print(f"   {label:15s} n={keep.sum():4d} {a + ' -> ' + b:20s} {100 * c['difference']:+5.1f} [{100 * c['ci'][0]:+.1f}, {100 * c['ci'][1]:+.1f}] "
+                  f"toward {c['gained']} away {c['lost']} p={c['p']:.2g}")
+    more = follows["constant"] - follows["base"]
+
+    def tilt(i):
+        return more[i][third[i] == 2].mean() - more[i][third[i] == 0].mean()
+    print("   gain from the constant bias, highest minus lowest third", show(tilt(np.arange(len(r))), interval(tilt, len(r))))

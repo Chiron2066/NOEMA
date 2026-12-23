@@ -71,3 +71,18 @@ arms by third of precision.
 `python experiments/run_phase1.py --model Qwen/Qwen2.5-7B-Instruct ...` repeats the detection experiment. The attention
 experiments follow if detection holds. This tests the headroom hypothesis, which predicts that attention gating starts to
 improve accuracy where a model misjudges its sources more often. No further runs of the cyclic schedule are planned.
+
+## Outcomes (added on 2026-12-23, after the runs; nothing above was changed)
+
+**2 (a) Head minus answer probability, base model:** +0.054 [0.019, 0.089] (0.819 against 0.765). The interval is above 0.
+Exploratory: against the joint probability of the answer (0.790), which the plan did not name, the difference is +0.029
+[−0.004, 0.061]. The paper therefore claims less than the table above would allow: the main advantage of the head in the base
+model is that it is available before an answer is generated.
+
+**2 (b) Head after tuning minus head before:** −0.013 [−0.030, 0.004] after standard DPO and −0.017 [−0.043, 0.008] after the
+cyclic schedule. Both intervals include 0: no clear loss. The answer probabilities lose calibration and discrimination.
+
+**3 Scaled against constant bias:** 35.4% against 35.4%, difference 0.0 points [−1.1, 1.2], 18 questions each way, p = 1. A
+constant bias does as well, so the attention result is not evidence for precision-weighting. The abstract says so.
+
+The secondary results are in `RESULTS.md`. Experiment 4 has not been run.

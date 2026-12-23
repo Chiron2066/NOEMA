@@ -1,0 +1,206 @@
+{
+  "triviaqa": {
+    "base": {
+      "n": 1000,
+      "accuracy": 0.409,
+      "auroc": {
+        "pi": 0.8189923009775814,
+        "p_mean": 0.7649336626413314,
+        "p_joint": 0.7898551623993149,
+        "both": 0.8428567882541298,
+        "pi_refitted": 0.8189964380127338
+      },
+      "ece": {
+        "pi": 0.030635285979907653,
+        "p_mean": 0.24108499598503114,
+        "p_tuning": 0.2956639344096184
+      }
+    },
+    "standard": {
+      "n": 1000,
+      "accuracy": 0.399,
+      "auroc": {
+        "pi": 0.806183512024654,
+        "p_mean": 0.6500986242644882,
+        "p_joint": 0.7421757388479518,
+        "both": 0.7897113832834999,
+        "pi_refitted": 0.8132435915078878
+      },
+      "ece": {
+        "pi": 0.03307343291736643,
+        "p_mean": 0.3218926076591015,
+        "p_tuning": 0.3973098717033863
+      }
+    },
+    "annealed": {
+      "n": 1000,
+      "accuracy": 0.346,
+      "auroc": {
+        "pi": 0.8021336020222375,
+        "p_mean": 0.6696098707818493,
+        "p_joint": 0.7054542079864241,
+        "both": 0.7964261724204982,
+        "pi_refitted": 0.8109278605646002
+      },
+      "ece": {
+        "pi": 0.15567844272303288,
+        "p_mean": 0.41912766532599927,
+        "p_tuning": 0.4990604345500469
+      }
+    },
+    "comparisons": {
+      "head minus answer probability, base model": {
+        "difference": 0.05405863833624991,
+        "ci": [
+          0.01884566964285715,
+          0.08947599498071862
+        ]
+      },
+      "both signals minus answer probability alone, base model": {
+        "difference": 0.07792312561279835,
+        "ci": [
+          0.059054794811641526,
+          0.09744556956487213
+        ]
+      },
+      "head after standard tuning minus before": {
+        "difference": -0.012808788952927364,
+        "ci": [
+          -0.029793295713310346,
+          0.004200132228776747
+        ]
+      },
+      "head minus answer probability after standard tuning": {
+        "difference": 0.15608488776016582,
+        "ci": [
+          0.1137667377435595,
+          0.19765025206418008
+        ]
+      },
+      "head after annealed tuning minus before": {
+        "difference": -0.016858698955343865,
+        "ci": [
+          -0.04273087263297745,
+          0.008006262501210103
+        ]
+      },
+      "head minus answer probability after annealed tuning": {
+        "difference": 0.1325237312403882,
+        "ci": [
+          0.08960776078560416,
+          0.17662293125609507
+        ]
+      }
+    }
+  },
+  "nq_open": {
+    "base": {
+      "n": 500,
+      "accuracy": 0.224,
+      "auroc": {
+        "pi": 0.7617360088365243,
+        "p_mean": 0.7422680412371134,
+        "p_joint": 0.7424521354933726,
+        "both": 0.8118786818851251,
+        "pi_refitted": 0.7617129970544919
+      },
+      "ece": {
+        "pi": 0.16660343139524028,
+        "p_mean": 0.3724016833603382,
+        "p_tuning": 0.44216849339008335
+      }
+    },
+    "standard": {
+      "n": 500,
+      "accuracy": 0.208,
+      "auroc": {
+        "pi": 0.7484217171717171,
+        "p_mean": 0.6674436674436675,
+        "p_joint": 0.682279526029526,
+        "both": 0.7651393745143745,
+        "pi_refitted": 0.7466006216006216
+      },
+      "ece": {
+        "pi": 0.14756393441715432,
+        "p_mean": 0.48323286217451095,
+        "p_tuning": 0.5691690876483918
+      }
+    },
+    "annealed": {
+      "n": 500,
+      "accuracy": 0.192,
+      "auroc": {
+        "pi": 0.7502836221122112,
+        "p_mean": 0.6756136551155115,
+        "p_joint": 0.6526918316831684,
+        "both": 0.7753841790429042,
+        "pi_refitted": 0.7537128712871287
+      },
+      "ece": {
+        "pi": 0.2701885649236309,
+        "p_mean": 0.5686726194918156,
+        "p_tuning": 0.6456775950789451
+      }
+    },
+    "comparisons": {
+      "head minus answer probability, base model": {
+        "difference": 0.01946796759941083,
+        "ci": [
+          -0.04736114447494854,
+          0.08668097076766434
+        ]
+      },
+      "both signals minus answer probability alone, base model": {
+        "difference": 0.0696106406480117,
+        "ci": [
+          0.034556459165834226,
+          0.1047348270765643
+        ]
+      },
+      "head after standard tuning minus before": {
+        "difference": -0.013314291664807132,
+        "ci": [
+          -0.05442339192129528,
+          0.027954507100007412
+        ]
+      },
+      "head minus answer probability after standard tuning": {
+        "difference": 0.08097804972804967,
+        "ci": [
+          0.006093715031331907,
+          0.15839288816099653
+        ]
+      },
+      "head after annealed tuning minus before": {
+        "difference": -0.011452386724313035,
+        "ci": [
+          -0.061257284855224955,
+          0.037332438032566986
+        ]
+      },
+      "head minus answer probability after annealed tuning": {
+        "difference": 0.0746699669966997,
+        "ci": [
+          0.00029908844481098967,
+          0.15081643292682917
+        ]
+      }
+    }
+  },
+  "retrieval": {
+    "n": 800,
+    "labels_as_stored": 1.0,
+    "accuracy_at_half_budget": {
+      "pi": 0.64875,
+      "p_mean": 0.6225,
+      "random": 0.578125
+    },
+    "head_minus_answer_probability": {
+      "difference": 0.026249999999999996,
+      "ci": [
+        0.0024999999999999467,
+        0.05125000000000002
+      ]
+    }
+  }
+}

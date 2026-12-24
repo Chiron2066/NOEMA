@@ -1,6 +1,6 @@
 # Results by run
 
-All runs use Qwen2.5-1.5B-Instruct. The precision head is the ridge readout saved in
+All runs except those in the section on the larger model use Qwen2.5-1.5B-Instruct. The precision head is the ridge readout saved in
 `phase1_triviaqa_n2000/ridge_head.npz` unless stated otherwise. Brackets are 95% bootstrap intervals, and *p* is from an
 exact McNemar test. `python analysis/recompute_numbers.py` recomputes the values from the stored files.
 
@@ -67,6 +67,31 @@ The effect of the gate replicates: +6.3 points [4.3, 8.4], *p* < 0.0001. The con
 constant 0.0 points [−1.1, 1.2], 18 questions each way, *p* = 1. The attention effect is therefore not evidence for
 precision-weighting.
 
+## Own knowledge or evidence? (H1)
+
+`trust_test`: 1,000 new TriviaQA questions, each asked once with a correct and once with a misleading passage. The bias may turn
+attention away from the passage. The gate adds +2 in the lowest third of the estimate, 0 in the middle third and −2 in the
+highest; strength, blocks, the best constant and the limits of the thirds were chosen on 150 other questions.
+
+| Bias | Correct, both passages | Correct passage | Misleading passage | Lowest, middle and highest third |
+|---|---|---|---|---|
+| None | 52.4% | 80.7% | 24.1% | 40.5, 46.8, 68.3% |
+| Constant, +2 | 49.9% | 81.3% | 18.5% | 40.8, 43.7, 63.7% |
+| Constant, −2 (the best) | 55.2% | 75.2% | 35.1% | 37.8, 50.3, 75.4% |
+| Gate | 55.1% | 80.5% | 29.6% | 40.8, 46.8, 75.4% |
+| Shuffled gate | 52.6% | 78.9% | 26.2% | |
+
+Gate minus best constant: −0.1 points [−1.5, 1.3]. Gate minus shuffled gate: 2.5 points [1.5, 3.5]. The estimate carries
+useful information for the choice, but the gate has no practical advantage. Turning away from the passage (−2 against none)
+changes accuracy by −2.7 [−5.2, −0.4], +3.6 [0.5, 6.5] and +7.1 points [4.3, 10.2] from the lowest to the highest third.
+Keeping the model's own answer in the highest third, without any bias, gives 55.9%.
+
+On these questions the AUROC of the head for the model's own answers is 0.822 [0.796, 0.846], against 0.774 for the mean token
+probability and 0.766 for the joint probability (differences 0.048 [0.017, 0.080] and 0.056 [0.028, 0.084], not planned).
+
+Confident errors (`analysis/confident_errors.csv`): of the 77 errors at an estimate of 0.55 or more on the TriviaQA test half, 47
+name a wrong member of the right category, 12 mean the same as the reference, 6 are less specific, and 12 are of another kind.
+
 ## Preference tuning (H3)
 
 | Run | Folder | Steps | ECE of answer probabilities | Reward accuracy |
@@ -94,6 +119,44 @@ model, "refitted" the same recipe on the tuned model.
 On TriviaQA the frozen head shows no clear loss: −0.013 [−0.030, 0.004] after standard DPO and −0.017 [−0.043, 0.008] after
 the cyclic schedule. The mean token probability loses 0.115 [0.074, 0.156] and 0.095 [0.055, 0.135]. The ECE of the answer
 probability is higher after the cyclic schedule than after standard DPO by 0.102 [0.078, 0.126].
+
+## Larger model, Qwen2.5-7B-Instruct (H1, H2)
+
+Its own head, fitted in the same way on its own states and entropies for the first 1,000 TriviaQA questions
+(`larger_model_7b/ridge_head.npz`, hidden state 23 of 28). bfloat16. The hidden states of all layers are not in the repository
+because of their size.
+
+| Questions | n | Accuracy | Semantic entropy, AUROC | Precision head, AUROC | Answer probability, mean / joint, AUROC | Head, ECE |
+|---|---|---|---|---|---|---|
+| TriviaQA, test half | 1,000 | 58.0% | 0.853 [0.828, 0.876] | 0.839 [0.814, 0.862] | 0.821 / 0.820 | 0.030 |
+| NQ-Open, head not refitted | 500 | 31.0% | 0.747 [0.701, 0.792] | 0.734 [0.688, 0.779] | 0.667 / 0.725 | 0.127 |
+
+The head reaches 98% of the AUROC of semantic entropy on both sets (differences −0.014 [−0.041, 0.012] and −0.013
+[−0.058, 0.032]). At an estimate of 0.55 or more, 584 of the 1,000 questions are answered, 79% of them correctly. Six baselines
+that see only the wording (`control_wording/results_larger.json`, not planned) reach 0.634 to 0.686 and 0.509 to 0.554.
+
+Retrieval (`larger_model_7b/retrieval.jsonl`, 800 questions): 65.4% correct without evidence, 61.6% with evidence for every
+question. Evidence for half of the questions: 63.5% for a random half, 66.5% when the head chooses (+3.0 points [0.9, 5.1]), 70.9%
+and 71.6% when the mean token probability or the joint probability of a first answer chooses. The head is worse than these two
+by 4.4 [1.9, 6.5] and 5.1 [2.9, 7.5] points, and not significantly better than never retrieving (+1.1 [−2.0, 4.3]). Evidence turns
+147 right answers into wrong ones and 117 wrong ones into right ones. In 94 of the 147, the model says that the context lacks
+the answer.
+
+Own knowledge or evidence (`trust_test_7b`): the time set in advance ended after 191 of the 1,000 test questions. Chosen on 150
+questions: gate ±4 in blocks 16 to 27, best constant −4 in all blocks.
+
+| Bias | Correct, both passages | Correct passage | Misleading passage | Lowest, middle and highest third |
+|---|---|---|---|---|
+| None | 53.9% | 82.7% | 25.1% | 46.0, 48.6, 70.0% |
+| Constant, +4 | 50.3% | 80.1% | 20.4% | 40.5, 47.9, 64.5% |
+| Constant, −4 | 56.5% | 72.8% | 40.3% | 44.4, 52.7, 75.5% |
+| Constant, −4 in all blocks (the best) | 63.4% | 74.9% | 51.8% | 45.2, 65.1, 81.8% |
+| Gate | 53.7% | 79.1% | 28.3% | 40.5, 48.6, 75.5% |
+| Shuffled gate | 53.5% | 79.0% | 28.0% | 43.7, 49.6, 69.8% |
+
+Gate minus best constant: −9.7 points [−14.7, −4.7]. Gate minus shuffled gate: 0.2 points [−2.4, 2.7]. The gate does not help.
+Keeping the model's own answer in the highest third, without any bias, gives 58.4% (+4.5 [2.1, 7.1] against no bias). Without any
+passage the model answers 58.6% correctly.
 
 ## Corrections
 

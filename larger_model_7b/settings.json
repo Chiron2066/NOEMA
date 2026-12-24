@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "precision": "bfloat16",
+  "device": "mps",
+  "blocks": 28,
+  "read_index": 23,
+  "gated_blocks": [
+    16,
+    27
+  ],
+  "gamma": 2.0,
+  "samples": 10,
+  "repetition_penalty": 1.05,
+  "top_k": 20,
+  "torch": "2.13.0"
+}

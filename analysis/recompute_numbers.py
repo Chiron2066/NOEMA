@@ -8,6 +8,7 @@ It reads the .npz / .jsonl / .json files and prints the numbers in the paper, by
 """
 import json
 import os
+import re
 import sys
 from math import comb
 
@@ -31,6 +32,10 @@ def rows(path):
 
 def col(recs, key):
     return np.array([r[key] for r in recs])
+
+
+if int(np.__version__.split(".")[0]) >= 2:
+    np.set_printoptions(legacy="1.25")                    # print 0.5, not np.float64(0.5)
 
 
 def boot(fn, n, b=5000):
@@ -244,7 +249,7 @@ print(f"\nevidence-targeted, n={len(r)}; scorer top-1 {col(r, 'scorer_hit').mean
 print("   whole block :", mcnemar(col(r, "base_correct"), col(r, "block_correct")))
 print("   top passage :", mcnemar(col(r, "base_correct"), col(r, "evid_correct")))
 
-head_line("5.6  Preference tuning")
+head_line("5.7  Preference tuning")
 for folder in ("phase3_standard", "phase3_annealed", "phase3_standard_strong_s0", "phase3_annealed_strong_s0"):
     h = json.load(open(os.path.join(ROOT, folder, "history.json")))["history"]
     step, e, rw, sd_, d2 = (np.array([x[k] for x in h]) for k in ("step", "ece", "reward", "sem_div", "distinct2"))
@@ -294,7 +299,7 @@ if os.path.exists(os.path.join(ROOT, "control_tuning/base_triviaqa.npz")):
         print(f"   budget 50%, head minus {k}", show(routed(d["pi"], closed, opened, .5) - routed(d[k], closed, opened, .5), interval(
             lambda i: routed(d["pi"][i], closed[i], opened[i], .5) - routed(d[k][i], closed[i], opened[i], .5), len(closed))))
 
-    head_line("5.6  Precision head and answer probabilities after preference tuning")
+    head_line("5.7  Precision head and answer probabilities after preference tuning")
     for name in ("triviaqa", "nq_open"):
         b = T["base", name]
         for arm in ("base", "standard", "annealed"):
@@ -327,6 +332,20 @@ if os.path.exists(os.path.join(ROOT, "control_tuning/base_triviaqa.npz")):
             return ece(an["p_tuning"][i], an["matched_24"][i]) - ece(st["p_tuning"][i], st["matched_24"][i])
         print("   ECE of p as in tuning, cyclic minus standard", show(between(idx), interval(between, len(idx), draws=2000)))
 
+if os.path.exists(os.path.join(ROOT, "analysis/confident_errors.csv")):
+    import csv
+    from collections import Counter
+
+    head_line("5.4  Which errors pass the gate, and AUROC by kind of question (TriviaQA test half)")
+    table = {name: list(csv.DictReader(open(os.path.join(ROOT, "analysis", name), encoding="utf-8"))) for name in ("confident_errors.csv", "question_kinds.csv")}
+    confident = np.where((pi_te >= 0.55) & (C[N:] == 0))[0] + N
+    assert sorted(int(r["question_index"]) for r in table["confident_errors.csv"]) == confident.tolist()
+    print(len(confident), "errors at 0.55 or above:", dict(Counter(r["label"] for r in table["confident_errors.csv"])))
+    kind = np.array([r["kind"] for r in table["question_kinds.csv"]])
+    for k in ("person", "place", "number or date", "other"):
+        m = kind == k
+        print(f"{k:15s} n={m.sum():3d}  accuracy {C[N:][m].mean():.3f}  AUROC {auroc(-pi_te[m], 1 - C[N:][m]):.3f}", boot(lambda i: auroc(-pi_te[m][i], 1 - C[N:][m][i]), m.sum()))
+
 if os.path.exists(os.path.join(ROOT, "control_attention/items.jsonl")):
     from noema.semantic_entropy import NormalizedMatch
 
@@ -355,3 +374,112 @@ if os.path.exists(os.path.join(ROOT, "control_attention/items.jsonl")):
     def tilt(i):
         return more[i][third[i] == 2].mean() - more[i][third[i] == 0].mean()
     print("   gain from the constant bias, highest minus lowest third", show(tilt(np.arange(len(r))), interval(tilt, len(r))))
+
+for folder in ("larger_model_7b", "larger_model_3b"):
+    if not os.path.exists(os.path.join(ROOT, folder, "arrays_triviaqa.npz")):
+        continue
+    with open(os.path.join(ROOT, folder, "settings.json")) as f:
+        setting = json.load(f)
+    head_line(f"5.8  Larger model: {setting['model']}, hidden state {setting['read_index']} of {setting['blocks']}")
+    saved = np.load(os.path.join(ROOT, folder, "ridge_head.npz"))
+    for name in ("triviaqa", "nq_open"):
+        if not os.path.exists(os.path.join(ROOT, folder, f"arrays_{name}.npz")):
+            continue
+        z, records = np.load(os.path.join(ROOT, folder, f"arrays_{name}.npz")), rows(f"{folder}/{name}.jsonl")
+        first = len(z["H"]) // 2 if name == "triviaqa" else 0
+        states, right = z["H"].astype(float), z["correct"].astype(int)
+        if name == "triviaqa":                                                      # refit the head from the stored states
+            refit = RidgePrecisionHead(float(saved["lam"])).fit(states[:first], z["SE"][:first], correct=right[:first])
+            assert np.allclose(refit.w, saved["w"], rtol=1e-6, atol=1e-9), "the stored head does not follow from the stored states"
+            print("penalty", float(saved["lam"]), "cross-validated AUROC", dict(zip(saved["cv_penalties"].tolist(), saved["cv_auroc"].round(3).tolist())))
+        raw = (states[first:] - saved["mu"]) / saved["sd"] @ saved["w"] + float(saved["ybar"])
+        estimate = 1 / (1 + np.exp(-(float(saved["platt_a"]) * raw + float(saved["platt_b"]))))
+        y, m = right[first:], len(right) - first
+        signal = {"head": estimate, "semantic entropy": -z["SE"][first:], "per token": col(records, "p_mean")[first:], "joint": col(records, "p_joint")[first:]}
+        print(f"{name}: n = {m}, accuracy {y.mean():.3f}, ECE of the head {ece(estimate, y):.3f}, mean estimate {estimate.mean():.3f}")
+        area = lambda v, i: auroc(-v[i], 1 - y[i])
+        whole = np.arange(m)
+        for k, v in signal.items():
+            print(f"  AUROC {k:17s} {area(v, whole):.3f}", boot(lambda i: area(v, i), m), "" if k == "head" else
+                  f"head minus this {area(estimate, whole) - area(v, whole):+.3f} {boot(lambda i: area(estimate, i) - area(v, i), m)}")
+        print(f"  head relative to semantic entropy {area(estimate, whole) / area(signal['semantic entropy'], whole):.3f}")
+        if name == "triviaqa":
+            keep = estimate >= 0.55
+            print(f"  answered at 0.55 or above: {keep.sum()}, correct {y[keep].mean():.3f}")
+    if os.path.exists(os.path.join(ROOT, folder, "retrieval.jsonl")):
+        records = rows(f"{folder}/retrieval.jsonl")
+        m, shut, opened = len(records), col(records, "closed_correct"), col(records, "open_correct")
+
+        def half(v, i):
+            use = np.zeros(len(i), bool)
+            use[np.argsort(v[i], kind="stable")[:len(i) // 2]] = True
+            return np.where(use, opened[i], shut[i]).mean()
+        whole, estimate = np.arange(m), col(records, "pi")
+        by_chance = lambda i: (shut[i].mean() + opened[i].mean()) / 2
+        print(f"retrieval: n = {m}, never {shut.mean():.3f}, always {opened.mean():.3f}, random half {by_chance(whole):.3f}, half chosen by the head {half(estimate, whole):.3f}")
+        print(f"  head minus random half {half(estimate, whole) - by_chance(whole):+.3f}", boot(lambda i: half(estimate, i) - by_chance(i), m),
+              f"head minus never {half(estimate, whole) - shut.mean():+.3f}", boot(lambda i: half(estimate, i) - shut[i].mean(), m))
+        lacks = re.compile(r"(\bnot\b|n't|\bno\b) (explicitly |directly |specifically |clearly )*(mention|provide|state|specif|contain|inform|given|include|indicate)|context (provided )?does", re.I)
+        refuses, lost = np.array([bool(lacks.search(r["opened"])) for r in records]), (shut == 1) & (opened == 0)
+        print(f"  right without evidence and wrong with it {lost.sum()}, the reverse {((shut == 0) & (opened == 1)).sum()}; of the former, answers that say the context lacks the information {(lost & refuses).sum()}")
+        for k in ("p_mean", "p_joint"):
+            v = col(records, k)
+            print(f"  chosen by {k} {half(v, whole):.3f}, head minus this {half(estimate, whole) - half(v, whole):+.3f}", boot(lambda i: half(estimate, i) - half(v, i), m),
+                  f"this minus never {half(v, whole) - shut.mean():+.3f}", boot(lambda i: half(v, i) - shut[i].mean(), m))
+
+if os.path.exists(os.path.join(ROOT, "control_wording", "results_larger.json")):
+    with open(os.path.join(ROOT, "control_wording", "results_larger.json")) as f:
+        table = json.load(f)
+    print("wording baselines on the answers of the larger model (from the stored result file)")
+    for r in table["baselines"]:
+        print(f"  {r['features'] + ', ' + r['target']:32s} TriviaQA {r['triviaqa']:.3f}  NQ-Open {r['nq_open']:.3f}  head minus this",
+              "; ".join("{:.3f} [{:.3f}, {:.3f}]".format(d["difference"], *d["ci"]) for d in r["head_advantage"].values()))
+
+from noema.semantic_entropy import NormalizedMatch  # noqa: E402
+
+for name, folder in (("small model", "trust_test"), ("larger model", "trust_test_7b")):
+    if not os.path.exists(os.path.join(ROOT, folder, "testing.jsonl")):
+        continue
+    head_line(f"5.6  Choosing between own knowledge and evidence, {name}")
+    with open(os.path.join(ROOT, folder, "choice.json")) as f:
+        choice = json.load(f)
+    tested, closed_all = rows(f"{folder}/testing.jsonl"), rows(f"{folder}/closed_book.jsonl")
+    n0, n = choice["n"], len(tested)
+    questions, own = rows("trust_test/items.jsonl")[n0:n0 + n], closed_all[n0:n0 + n]
+    same = NormalizedMatch()
+    hit = {q: {k: np.array([int(any(same(r[q][k], g) for g in it["golds"])) for r, it in zip(tested, questions)]) for k in tested[0][q]}
+           for q in ("correct", "misleading")}
+    both = {k: (hit["correct"][k] + hit["misleading"][k]) / 2 for k in hit["correct"]}
+    level = f"{choice['blocks']} {{:+g}}".format
+    used = [level(choice["strength"]), "none", level(-choice["strength"])]
+    precision, known = np.array([r["pi"] for r in own]), np.array([r["correct"] for r in own])
+    t3 = np.digitize(precision, choice["cuts"])
+    gated = {q: np.choose(t3, [tab[k] for k in used]) for q, tab in (("both", both), *hit.items())}
+
+    def random_strength(i, tab=both):
+        return sum((t3[i] == t).mean() * tab[used[t]][i].mean() for t in range(3))
+    everything = np.arange(n)
+    print(f"n = {n}; gate {used}; best constant {choice['constant']}; questions by third {np.bincount(t3, minlength=3).tolist()}")
+    print("own knowledge", round(100 * known.mean(), 2), "by third", [round(100 * known[t3 == t].mean(), 1) for t in range(3)])
+    for k in list(both) + ["gate"]:
+        b, c, m = (gated[q] if k == "gate" else tab[k] for q, tab in (("both", both), ("correct", hit["correct"]), ("misleading", hit["misleading"])))
+        print(f"{k:9s} both {100 * b.mean():.2f}  correct {100 * c.mean():.2f}  misleading {100 * m.mean():.2f}  by third", [round(100 * b[t3 == t].mean(), 2) for t in range(3)])
+    print("shuffled  both", *(round(100 * random_strength(everything, tab), 2) for tab in (both, hit["correct"], hit["misleading"])),
+          " by third", [round(100 * sum((t3 == u).mean() * both[used[u]][t3 == t].mean() for u in range(3)), 2) for t in range(3)])
+    best, rule = both[choice["constant"]], np.where(t3 == 2, known, both["none"])
+    points = lambda f: (round(float(100 * f(everything)), 2), [round(100 * x, 2) for x in boot(f, n)])
+    print("best constant - none", *points(lambda i: best[i].mean() - both["none"][i].mean()))
+    print("gate - best constant", *points(lambda i: gated["both"][i].mean() - best[i].mean()))
+    print("gate - shuffled gate", *points(lambda i: gated["both"][i].mean() - random_strength(i)))
+    print("gate - none", *points(lambda i: gated["both"][i].mean() - both["none"][i].mean()))
+    print("own answer in the highest third, passage otherwise", round(100 * rule.mean(), 2), "- none", *points(lambda i: rule[i].mean() - both["none"][i].mean()),
+          "- best constant", *points(lambda i: rule[i].mean() - best[i].mean()))
+    away = both[used[2]] - both["none"]
+    for t, third_name in enumerate(("lowest", "middle", "highest")):
+        print(f"{used[2]} - none, {third_name} third", *points(lambda i, t=t: away[i][t3[i] == t].mean()))
+    for k in ("p_mean", "p_joint"):
+        value = np.array([r[k] for r in own])
+        g = np.digitize(value, np.quantile([r[k] for r in closed_all[:n0]], [1 / 3, 2 / 3]))
+        print(f"gate driven by {k}", round(100 * np.choose(g, [both[x] for x in used]).mean(), 2), "| AUROC of the head", round(auroc(-precision, 1 - known), 3),
+              boot(lambda i: auroc(-precision[i], 1 - known[i]), n), f"of {k}", round(auroc(-value, 1 - known), 3), "difference",
+              round(auroc(-precision, 1 - known) - auroc(-value, 1 - known), 3), boot(lambda i: auroc(-precision[i], 1 - known[i]) - auroc(-value[i], 1 - known[i]), n))

@@ -85,7 +85,7 @@ cyclic schedule. Both intervals include 0: no clear loss. The answer probabiliti
 **3 Scaled against constant bias:** 35.4% against 35.4%, difference 0.0 points [−1.1, 1.2], 18 questions each way, p = 1. A
 constant bias does as well, so the attention result is not evidence for precision-weighting. The abstract says so.
 
-The secondary results are in `RESULTS.md`. Experiment 4 has not been run.
+The secondary results are in `RESULTS.md`. The outcomes of experiments 4 and 5 are at the end of this file.
 
 ## Experiment 4 in detail (added on 2026-12-23, before it was run)
 
@@ -183,3 +183,38 @@ order are analyzed.
 
 `python experiments/run_everything.py` runs experiment 5 on the small model, experiment 4, and experiment 5 on the larger
 model, and stops on 2026-12-24 at 08:30.
+
+## Outcome of experiment 5, small model (added on 2026-12-23, after the run; nothing above was changed)
+
+Chosen on 150 questions: gate with s = 2 in blocks 16 to 27, best constant -2 in the same blocks.
+
+- Gate minus best constant: -0.1 points [-1.5, 1.3].
+- Gate minus shuffled gate: +2.5 points [1.5, 3.5].
+
+This is the second row of the table: precision carries useful information for this choice, but a constant bias does as well, so
+the gate is of no practical use here. The secondary results are in `RESULTS.md`.
+
+## Outcome of experiment 4 (added on 2026-12-24, after the run; nothing above was changed)
+
+Qwen2.5-7B-Instruct, bfloat16, parts (a) and (b).
+
+- (a) The AUROC of the head is 0.839 [0.814, 0.862], that of semantic entropy 0.853 [0.828, 0.876]: 98%, difference −0.014
+  [−0.041, 0.012]. This is the first row of the table: the detection result holds in a larger model of the same family.
+- (b) Head-chosen half minus random half: +3.0 points [0.9, 5.1]. This is the first row of the table: choosing when to retrieve
+  works in the larger model too. Two secondary results limit it. Retrieving for every question lowers accuracy (61.6% against
+  65.4% without evidence), and the probability of a first answer chooses better than the head, by 4.4 [1.9, 6.5] and 5.1 points
+  [2.9, 7.5].
+
+Added after these results were known: the baselines that see only the wording of the question, for the answers of the larger
+model (`experiments/run_wording_baseline_larger.py`).
+
+## Outcome of experiment 5, larger model (added on 2026-12-24, after the run; nothing above was changed)
+
+The time ran out after 191 of the 1,000 test questions, the first ones in the fixed order. Chosen on 150 questions: gate with
+s = 4 in blocks 16 to 27, best constant -4 in all blocks.
+
+- Gate minus best constant: -9.7 points [-14.7, -4.7].
+- Gate minus shuffled gate: +0.2 points [-2.4, 2.7].
+
+This is the third row of the table: precision-weighted attention does not help here either. Together with experiment 3 this speaks
+against attention as the place to use the signal.

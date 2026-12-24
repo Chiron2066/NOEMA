@@ -1,0 +1,1150 @@
+{"i": 0, "pi": 0.6496500350141888, "p_mean": 0.6047647222952378, "p_joint": 0.00654431952591833, "answer": "The 2009 Victorian bushfires.", "correct": 1}
+{"i": 1, "pi": 0.6986802821399686, "p_mean": 0.6441351002269203, "p_joint": 0.07142689845578404, "answer": "1937.", "correct": 0}
+{"i": 2, "pi": 0.34094083441586004, "p_mean": 0.3780291151106088, "p_joint": 0.05402263321169747, "answer": "Kraft Foods.", "correct": 1}
+{"i": 3, "pi": 0.7848965679535038, "p_mean": 0.8988574455326442, "p_joint": 0.6527746501986572, "answer": "Federal Reserve System.", "correct": 1}
+{"i": 4, "pi": 0.047362642845241575, "p_mean": 0.42288338460957914, "p_joint": 1.094107249682131e-12, "answer": "The original \"Joan Collins Fan Club\" was a television show that aired in 1970, which led to the rise of the actress Joan Collins", "correct": 1}
+{"i": 5, "pi": 0.09007321730736538, "p_mean": 0.6837694825647553, "p_joint": 0.31969006613196616, "answer": "Frankel.", "correct": 0}
+{"i": 6, "pi": 0.660578581834957, "p_mean": 0.9327207243773658, "p_joint": 0.8114371362134547, "answer": "Bertrand Russell", "correct": 1}
+{"i": 7, "pi": 0.5034398903544545, "p_mean": 0.7978063450477589, "p_joint": 0.2578605566766026, "answer": "1947.", "correct": 0}
+{"i": 8, "pi": 0.29259680369203483, "p_mean": 0.401344609540921, "p_joint": 0.16107749560755436, "answer": "Queen.", "correct": 0}
+{"i": 9, "pi": 0.17574938870259402, "p_mean": 0.7559324145881678, "p_joint": 0.24683960457997614, "answer": "Rory McIlroy.", "correct": 0}
+{"i": 10, "pi": 0.8572411140865185, "p_mean": 0.9028524330720561, "p_joint": 0.8151425159041316, "answer": "Connecticut.", "correct": 1}
+{"i": 11, "pi": 0.37400778410157254, "p_mean": 0.2883596827970531, "p_joint": 5.2228223237912786e-18, "answer": "The tabletop mountains, known as \"Pico del Pilar\" or \"Mountains of the Moon,\" were named after a character from Doyle's novel. They", "correct": 0}
+{"i": 12, "pi": 0.18102838539591604, "p_mean": 0.47244506810095704, "p_joint": 0.10545179073280252, "answer": "Paul Smith.", "correct": 0}
+{"i": 13, "pi": 0.10132858709892154, "p_mean": 0.47165756617741555, "p_joint": 0.005192633125132348, "answer": "\"The World Is Not Enough.\"", "correct": 0}
+{"i": 14, "pi": 0.2725658486732857, "p_mean": 0.7038960991855092, "p_joint": 0.3487592020804953, "answer": "Palladium.", "correct": 0}
+{"i": 15, "pi": 0.4675100901959776, "p_mean": 0.8457104944235885, "p_joint": 0.7152262403781904, "answer": "Barber.", "correct": 1}
+{"i": 16, "pi": 0.09814268996308768, "p_mean": 0.39082506807421424, "p_joint": 0.02333080096990659, "answer": "Kim Novak.", "correct": 0}
+{"i": 17, "pi": 0.08763684009037129, "p_mean": 0.6318074172783313, "p_joint": 0.010135547217591856, "answer": "The $64,000 Question.", "correct": 0}
+{"i": 18, "pi": 0.7042843326571104, "p_mean": 0.41423620399149746, "p_joint": 0.1715916326972855, "answer": "Budapest.", "correct": 1}
+{"i": 19, "pi": 0.2749995413319614, "p_mean": 0.5547450167545604, "p_joint": 6.4712638825101025e-09, "answer": "The colonial militia known as the New England Company of Militia was founded on December 14, 1636. This group later became the precursor", "correct": 0}
+{"i": 20, "pi": 0.4302539444836313, "p_mean": 0.8453986853816735, "p_joint": 0.7146989372450617, "answer": "Blood.", "correct": 1}
+{"i": 21, "pi": 0.07261202391485766, "p_mean": 0.33727065084187113, "p_joint": 0.03836503971385594, "answer": "Tony Blair.", "correct": 0}
+{"i": 22, "pi": 0.6304425861550229, "p_mean": 0.9895988790127997, "p_joint": 0.9391936941134459, "answer": "1984.", "correct": 1}
+{"i": 23, "pi": 0.16774058887906543, "p_mean": 0.26273957954893407, "p_joint": 0.018137461424841395, "answer": "The rose.", "correct": 0}
+{"i": 24, "pi": 0.34078038840048286, "p_mean": 0.43343844549849686, "p_joint": 8.260075590162755e-06, "answer": "Shield has an American flag, and chest has a star of David.", "correct": 1}
+{"i": 25, "pi": 0.7025767532429387, "p_mean": 0.8688066605933578, "p_joint": 0.7548250134913819, "answer": "Geneva.", "correct": 1}
+{"i": 26, "pi": 0.370129508948049, "p_mean": 0.7060362838204377, "p_joint": 2.0589112770167196e-05, "answer": "The prince is described as a \"dashing young man\" in the title of the 1911 ballet music composed by Bela Bartok.", "correct": 0}
+{"i": 27, "pi": 0.4687844967340779, "p_mean": 0.6462201525050607, "p_joint": 0.2698618494283651, "answer": "Richard Strauss.", "correct": 0}
+{"i": 28, "pi": 0.7563032875312312, "p_mean": 0.9067800999313865, "p_joint": 0.34081742159110706, "answer": "The medical name for the breastbone is sternum.", "correct": 1}
+{"i": 29, "pi": 0.11366814725663665, "p_mean": 0.6142358301542201, "p_joint": 0.08743307093604408, "answer": "Ed Sheeran.", "correct": 0}
+{"i": 30, "pi": 0.6498248848624364, "p_mean": 0.44440675872773916, "p_joint": 0.039005210052075134, "answer": "Jupiter's moons.", "correct": 0}
+{"i": 31, "pi": 0.08428984655514227, "p_mean": 0.5679199380862404, "p_joint": 0.003490367516604715, "answer": "Jim Bowen's previous occupation was a professional boxer.", "correct": 0}
+{"i": 32, "pi": 0.8138155761118195, "p_mean": 0.9276396003274773, "p_joint": 0.8605152280957217, "answer": "Liver.", "correct": 1}
+{"i": 33, "pi": 0.4627646456331759, "p_mean": 0.6843448520130969, "p_joint": 0.21933099988529467, "answer": "Johann Sebastian Bach.", "correct": 0}
+{"i": 34, "pi": 0.35090236937906216, "p_mean": 0.8484097447323772, "p_joint": 0.005192550633082737, "answer": "After directing \"Australia\", it was reported that Baz Luhrmann's next project was a film based on \"The Great Gatsby\" by F. Scott Fitzgerald", "correct": 1}
+{"i": 35, "pi": 0.19510073269503084, "p_mean": 0.5111398890930141, "p_joint": 4.712732404730416e-10, "answer": "The Tampa Bay Lightning. They were originally called the Florida Winter Kings, which was inspired by the 1950 Disney film \"The Snow White and the", "correct": 0}
+{"i": 36, "pi": 0.7320794072379526, "p_mean": 0.9450889289356126, "p_joint": 0.8931930835966635, "answer": "Florence.", "correct": 1}
+{"i": 37, "pi": 0.9800854331879201, "p_mean": 0.9983601743796636, "p_joint": 0.9967230377873924, "answer": "Thailand.", "correct": 1}
+{"i": 38, "pi": 0.6158730541337721, "p_mean": 0.8243979481875146, "p_joint": 0.05521454950907891, "answer": "The Godfather trilogy of films was centered around the Corleone family.", "correct": 1}
+{"i": 39, "pi": 0.23757654436055586, "p_mean": 0.861778929559937, "p_joint": 0.6400112591803498, "answer": "Deep Purple.", "correct": 1}
+{"i": 40, "pi": 0.8310499327014021, "p_mean": 0.8371110586083437, "p_joint": 0.3441109361764059, "answer": "Petra is located in Jordan.", "correct": 1}
+{"i": 41, "pi": 0.6919106270798092, "p_mean": 0.8803915431492265, "p_joint": 0.7750892692486765, "answer": "Berlin.", "correct": 1}
+{"i": 42, "pi": 0.5145935567524452, "p_mean": 0.6005075765210803, "p_joint": 0.028159791730736357, "answer": "A black and white mutt.", "correct": 0}
+{"i": 43, "pi": 0.4396309094926868, "p_mean": 0.8346160479041685, "p_joint": 0.1965081554909269, "answer": "A Hedge Brown is a type of butterfly.", "correct": 1}
+{"i": 44, "pi": 0.11010246938016859, "p_mean": 0.799758804328956, "p_joint": 0.32718632903371364, "answer": "Strictly Come Dancing.", "correct": 0}
+{"i": 45, "pi": 0.7424674009396078, "p_mean": 0.6791267930940502, "p_joint": 0.21271761686725685, "answer": "Pyrenees.", "correct": 1}
+{"i": 46, "pi": 0.4059592594128809, "p_mean": 0.7176027317325238, "p_joint": 0.19029194996014928, "answer": "Marie de Medici.", "correct": 0}
+{"i": 47, "pi": 0.1805133227621748, "p_mean": 0.7712866127493819, "p_joint": 0.026364595168368348, "answer": "\"Sweet Child O' Mine\" by Guns 'n' Roses.", "correct": 1}
+{"i": 48, "pi": 0.5807816502003067, "p_mean": 0.715777652635541, "p_joint": 0.3667198390511622, "answer": "Saxophone.", "correct": 0}
+{"i": 49, "pi": 0.2725448305082882, "p_mean": 0.8934265454650533, "p_joint": 0.13154045426197428, "answer": "John Wayne played the title role in the 1953 film 'Shane'.", "correct": 0}
+{"i": 50, "pi": 0.2535033801194533, "p_mean": 0.7307271170953836, "p_joint": 0.2851155452302309, "answer": "Amelia Earhart.", "correct": 1}
+{"i": 51, "pi": 0.5040604271986342, "p_mean": 0.758500699587316, "p_joint": 0.005237978699618676, "answer": "The 'Vuvuzela' is traditionally made from the horn of a waterbuck.", "correct": 0}
+{"i": 52, "pi": 0.9643225746226736, "p_mean": 0.9767865693072579, "p_joint": 0.9541120019790426, "answer": "Taipei.", "correct": 1}
+{"i": 53, "pi": 0.7295947896759463, "p_mean": 0.8678386282345695, "p_joint": 0.7531438846560593, "answer": "Sweden.", "correct": 0}
+{"i": 54, "pi": 0.5579824025963251, "p_mean": 0.2541684987584063, "p_joint": 0.01641969823705167, "answer": "Saint Basil.", "correct": 1}
+{"i": 55, "pi": 0.8501912016624121, "p_mean": 0.7329036502233388, "p_joint": 0.5371477605106941, "answer": "India.", "correct": 1}
+{"i": 56, "pi": 0.3499507409211853, "p_mean": 0.7130313297053791, "p_joint": 0.2584844671044611, "answer": "The Rothschilds.", "correct": 1}
+{"i": 57, "pi": 0.10281693426997662, "p_mean": 0.5988681480485819, "p_joint": 0.07702932187228662, "answer": "Ed Sheeran.", "correct": 0}
+{"i": 58, "pi": 0.48045165919996835, "p_mean": 0.5650339734046181, "p_joint": 0.3192633911014107, "answer": "museums.", "correct": 1}
+{"i": 59, "pi": 0.578952277372318, "p_mean": 0.7678138433973659, "p_joint": 0.5895380981126347, "answer": "Leicester.", "correct": 1}
+{"i": 60, "pi": 0.23836109894513988, "p_mean": 0.8821018672724598, "p_joint": 0.049254939947235746, "answer": "The original novel 'The Phantom of the Opera' was written by Gaston Leroux in 1910.", "correct": 1}
+{"i": 61, "pi": 0.6650355179786738, "p_mean": 0.9162599514314681, "p_joint": 0.7692298231378157, "answer": "Surfing.", "correct": 1}
+{"i": 62, "pi": 0.2264666956628078, "p_mean": 0.5007411393932691, "p_joint": 2.4413201876221377e-10, "answer": "The private gardens adjoining Windsor Castle that housed the Royal Mausoleum were known as Frogmore Gardens. They are located on the south side of the castle grounds", "correct": 1}
+{"i": 63, "pi": 0.2446981983168317, "p_mean": 0.6296100255742104, "p_joint": 0.0015381648699795253, "answer": "Dylan McDermott plays Doctor Gregory House on the TV series House.", "correct": 0}
+{"i": 64, "pi": 0.3529248150939133, "p_mean": 0.4455052192375128, "p_joint": 0.00030798386374632805, "answer": "The 'T' stands for \"Transporter\".", "correct": 0}
+{"i": 65, "pi": 0.4562220154451085, "p_mean": 0.6516801095277522, "p_joint": 0.0765961241504939, "answer": "The Dilbert comic strip.", "correct": 1}
+{"i": 66, "pi": 0.36334038889777204, "p_mean": 0.9694451326565222, "p_joint": 0.9111076717030414, "answer": "John Lennon.", "correct": 1}
+{"i": 67, "pi": 0.14937930091948795, "p_mean": 0.5035882150641529, "p_joint": 2.9269672507718823e-10, "answer": "The \"Island of Reil\" is a term used to describe the area on the inner surface of the right atrium of the heart, specifically referring to", "correct": 0}
+{"i": 68, "pi": 0.09359066941186561, "p_mean": 0.5204749439363852, "p_joint": 0.07338364985851384, "answer": "Simon Cowell.", "correct": 0}
+{"i": 69, "pi": 0.1896356782143761, "p_mean": 0.8560903899032932, "p_joint": 0.6274207327906962, "answer": "Civil Service.", "correct": 0}
+{"i": 70, "pi": 0.7675340406877751, "p_mean": 0.9832372693955622, "p_joint": 0.950550065453426, "answer": "New Zealand.", "correct": 1}
+{"i": 71, "pi": 0.03646507631226705, "p_mean": 0.6383752916953463, "p_joint": 0.00012633433136360358, "answer": "John Cleese played Patrick, Victor Meldrew's neighbor in \"One Foot in the Grave\".", "correct": 0}
+{"i": 72, "pi": 0.7593106872740024, "p_mean": 0.6644707505494404, "p_joint": 0.1295326773211445, "answer": "Baku, Azerbaijan.", "correct": 1}
+{"i": 73, "pi": 0.7970887033902817, "p_mean": 0.7632573485830313, "p_joint": 0.582561780165999, "answer": "Edinburgh.", "correct": 1}
+{"i": 74, "pi": 0.7871877996543337, "p_mean": 0.571342193453526, "p_joint": 0.10655778665658179, "answer": "Bill of Rights.", "correct": 1}
+{"i": 75, "pi": 0.8725797809792293, "p_mean": 0.8599506514365329, "p_joint": 0.7395151229061174, "answer": "Antarctica.", "correct": 1}
+{"i": 76, "pi": 0.5667589531889343, "p_mean": 0.9397623822845202, "p_joint": 0.47447865519492727, "answer": "Ailurophobia is the abnormal fear of cats.", "correct": 1}
+{"i": 77, "pi": 0.4425140513494087, "p_mean": 0.8702781008391114, "p_joint": 0.573630482254509, "answer": "Chinook wind.", "correct": 1}
+{"i": 78, "pi": 0.10549142089944515, "p_mean": 0.6730948943536958, "p_joint": 0.09299461008395171, "answer": "Robert A. Heinlein.", "correct": 0}
+{"i": 79, "pi": 0.16249277111170174, "p_mean": 0.5017298035611775, "p_joint": 0.00012767583141991759, "answer": "The Belfast City Airport is named after Lord Mayor Sir James Craig.", "correct": 0}
+{"i": 80, "pi": 0.17669964664695548, "p_mean": 0.6212886132930449, "p_joint": 0.05751225083614666, "answer": "Sergei Prokofiev.", "correct": 0}
+{"i": 81, "pi": 0.3482270497482692, "p_mean": 0.4226044828021664, "p_joint": 0.013479398031359315, "answer": "The Moulin Rouge.", "correct": 0}
+{"i": 82, "pi": 0.622147053795994, "p_mean": 0.5760098158227535, "p_joint": 0.06340878354837498, "answer": "A rabbit's nest.", "correct": 0}
+{"i": 83, "pi": 0.7020696899003265, "p_mean": 0.4940447855776166, "p_joint": 0.12058657485226605, "answer": "Benedictine.", "correct": 0}
+{"i": 84, "pi": 0.6432045524374452, "p_mean": 0.7270461532069213, "p_joint": 0.03000418194188144, "answer": "The Fifth Amendment's right against self-incrimination.", "correct": 1}
+{"i": 85, "pi": 0.06621330334858114, "p_mean": 0.44050181126038124, "p_joint": 0.19404184572367653, "answer": "Michael.", "correct": 0}
+{"i": 86, "pi": 0.8655182738357612, "p_mean": 0.965589123587166, "p_joint": 0.9323623555898313, "answer": "Sweden.", "correct": 1}
+{"i": 87, "pi": 0.740027990356332, "p_mean": 0.702624452923964, "p_joint": 0.49368112184669966, "answer": "Mars.", "correct": 0}
+{"i": 88, "pi": 0.5764217752382506, "p_mean": 0.9877327566947302, "p_joint": 0.928617236281282, "answer": "1066.", "correct": 1}
+{"i": 89, "pi": 0.48999612779117996, "p_mean": 0.8878625870029749, "p_joint": 0.5517327703274145, "answer": "Pudding Lane.", "correct": 1}
+{"i": 90, "pi": 0.27511611885983966, "p_mean": 0.7686123795991646, "p_joint": 0.45406928480395475, "answer": "Campari.", "correct": 0}
+{"i": 91, "pi": 0.47376252114487416, "p_mean": 0.8892264318731955, "p_joint": 0.7031323673457823, "answer": "Pac-Man.", "correct": 1}
+{"i": 92, "pi": 0.17113017798573632, "p_mean": 0.6120888568474214, "p_joint": 1.5068261273909516e-07, "answer": "The character of Mrs Grandison purchases the car from Mr Coggins and rebuilds it in the 1968 film \"Chitty Chitty Bang", "correct": 0}
+{"i": 93, "pi": 0.4847808013639692, "p_mean": 0.7694650900053918, "p_joint": 0.45558221639683955, "answer": "Poseidon.", "correct": 0}
+{"i": 94, "pi": 0.3913911861125311, "p_mean": 0.4525711169297301, "p_joint": 0.00016313801448900232, "answer": "The plague bacillus. It was named after him.", "correct": 0}
+{"i": 95, "pi": 0.35308566834327987, "p_mean": 0.3815552310810859, "p_joint": 0.14558439436534085, "answer": "superior.", "correct": 0}
+{"i": 96, "pi": 0.10609151186954296, "p_mean": 0.3212103709738767, "p_joint": 3.6400389495101804e-05, "answer": "The film is \"The Longest Week.\"", "correct": 0}
+{"i": 97, "pi": 0.34800451770141855, "p_mean": 0.575523127095119, "p_joint": 2.0989832205087555e-08, "answer": "Gymnophobia is a specific phobia characterized by an intense and irrational fear of gymnastics or performing on a gymnastic apparatus. The term \"gymn", "correct": 0}
+{"i": 98, "pi": 0.7184830775286286, "p_mean": 0.8845490096409075, "p_joint": 0.10989911891345709, "answer": "1947, 1989, 1964.", "correct": 1}
+{"i": 99, "pi": 0.5603045783888876, "p_mean": 0.6735931603233294, "p_joint": 0.13867186084144273, "answer": "Humber Estuary.", "correct": 1}
+{"i": 100, "pi": 0.10810141821727971, "p_mean": 0.6818608510986787, "p_joint": 0.0001496243901627213, "answer": "Kevin Costner played Captain Corelli in the 2010 film \"Captain Corelli's Mandolin\".", "correct": 0}
+{"i": 101, "pi": 0.2245627091925886, "p_mean": 0.5732758191027494, "p_joint": 0.10800764432533866, "answer": "Unilever.", "correct": 0}
+{"i": 102, "pi": 0.07485885802179237, "p_mean": 0.28099965773560936, "p_joint": 0.0004923055655660924, "answer": "The Mary Whitehouse Show.", "correct": 0}
+{"i": 103, "pi": 0.39267047363307683, "p_mean": 0.7980810720191014, "p_joint": 0.32376884362381214, "answer": "Ypres, Belgium.", "correct": 1}
+{"i": 104, "pi": 0.9232503845358709, "p_mean": 0.7013822041149083, "p_joint": 0.24200200827857413, "answer": "Ethiopia and Yemen.", "correct": 0}
+{"i": 105, "pi": 0.38183903945541764, "p_mean": 0.7697972786986611, "p_joint": 0.35116036031353276, "answer": "The Smiths.", "correct": 1}
+{"i": 106, "pi": 0.8319157492427594, "p_mean": 0.33243827143230525, "p_joint": 0.004060271524111599, "answer": "Turkey's Asian portion.", "correct": 0}
+{"i": 107, "pi": 0.2010469082831452, "p_mean": 0.6101419465034261, "p_joint": 0.0845579442804607, "answer": "Hibernian FC.", "correct": 0}
+{"i": 108, "pi": 0.3887859108638316, "p_mean": 0.5180483459243078, "p_joint": 7.24184665165016e-10, "answer": "NBC's \"Meet the Press\" began in 1947. It was replaced on January 23, 2008 when Tim Russ", "correct": 1}
+{"i": 109, "pi": 0.4297961513663234, "p_mean": 0.8692789338325556, "p_joint": 0.5710006729969939, "answer": "Arctic Monkeys.", "correct": 1}
+{"i": 110, "pi": 0.6330861965378743, "p_mean": 0.5930920860878542, "p_joint": 0.07338556552745328, "answer": "The Free Trade Association.", "correct": 0}
+{"i": 111, "pi": 0.456000485342326, "p_mean": 0.7672088451553383, "p_joint": 0.15645707553047208, "answer": "Halal means permissible or lawful.", "correct": 1}
+{"i": 112, "pi": 0.4857955523832118, "p_mean": 0.6738701919136106, "p_joint": 0.20620775048729753, "answer": "Georges Seurat.", "correct": 1}
+{"i": 113, "pi": 0.6771826426421631, "p_mean": 0.3082599406444166, "p_joint": 0.09502419100609924, "answer": "Detroit.", "correct": 1}
+{"i": 114, "pi": 0.0910447848937121, "p_mean": 0.39193304944020674, "p_joint": 0.06020542959851559, "answer": "John Barry.", "correct": 0}
+{"i": 115, "pi": 0.36584882175572, "p_mean": 0.8706850569735624, "p_joint": 0.6600597840723463, "answer": "Barack Obama.", "correct": 1}
+{"i": 116, "pi": 0.921343053743998, "p_mean": 0.8729055760834357, "p_joint": 0.7619641447575547, "answer": "Brazil.", "correct": 1}
+{"i": 117, "pi": 0.170351632866288, "p_mean": 0.6408685284905034, "p_joint": 6.555506290492305e-07, "answer": "The five docks were named after Britannia, the Roman goddess of Britain. They are now known as Salford Quays and serve as a Metrolink", "correct": 0}
+{"i": 118, "pi": 0.20070632895452484, "p_mean": 0.7117930150388001, "p_joint": 0.2566935093987525, "answer": "Ewan McGregor.", "correct": 1}
+{"i": 119, "pi": 0.2603621501375197, "p_mean": 0.548202571606184, "p_joint": 0.09031591244799399, "answer": "Jaguar Land Rover.", "correct": 1}
+{"i": 120, "pi": 0.27070405763973426, "p_mean": 0.8018832955448312, "p_joint": 0.029226624836053035, "answer": "The first name of Mr Micawber in David Copperfield is Uriah.", "correct": 0}
+{"i": 121, "pi": 0.5950166347256084, "p_mean": 0.7941615442310235, "p_joint": 0.03969391605304787, "answer": "Paris of Troy wounded Achilles in the heel, leading to his death.", "correct": 1}
+{"i": 122, "pi": 0.7850978542528528, "p_mean": 0.8786922378620188, "p_joint": 0.5238222598811262, "answer": "Thermopylae.", "correct": 1}
+{"i": 123, "pi": 0.5694281265516687, "p_mean": 0.5013823715257266, "p_joint": 0.00025236476709833086, "answer": "The word used for such a person is \"bilateral.\"", "correct": 0}
+{"i": 124, "pi": 0.8091770089445735, "p_mean": 0.9625994226683837, "p_joint": 0.8585832022455837, "answer": "Bauxite.", "correct": 1}
+{"i": 125, "pi": 0.5483893247235423, "p_mean": 0.48665314959291295, "p_joint": 0.11525469223158115, "answer": "Catalysis.", "correct": 1}
+{"i": 126, "pi": 0.6640275518711153, "p_mean": 0.7171136958474097, "p_joint": 0.36877719016039673, "answer": "film directors.", "correct": 1}
+{"i": 127, "pi": 0.3816337012151637, "p_mean": 0.5206580280609154, "p_joint": 2.143144153875482e-06, "answer": "6. Each cell can have up to six raised dots arranged in two columns and three rows.", "correct": 1}
+{"i": 128, "pi": 0.10243311218691349, "p_mean": 0.42917991635445146, "p_joint": 0.0339279456029364, "answer": "Farringdon.", "correct": 0}
+{"i": 129, "pi": 0.5826280073722664, "p_mean": 0.7907677676439867, "p_joint": 0.49447788884956784, "answer": "Abacus.", "correct": 1}
+{"i": 130, "pi": 0.9466764025372066, "p_mean": 0.9137943470871842, "p_joint": 0.763036655096775, "answer": "Himalayas.", "correct": 1}
+{"i": 131, "pi": 0.34048043991928756, "p_mean": 0.7470835038457418, "p_joint": 0.07249738183160101, "answer": "Jennifer Aniston played Rachel Green on Friends.", "correct": 1}
+{"i": 132, "pi": 0.9247256861622877, "p_mean": 0.6059422239795047, "p_joint": 0.3671659788012282, "answer": "Netherlands.", "correct": 0}
+{"i": 133, "pi": 0.044059841518513505, "p_mean": 0.48146095376497594, "p_joint": 1.0383495529654832e-07, "answer": "The actress who portrayed Alice Tinker on \"The Vicar of Dibley\" was Sarah Lancashire.", "correct": 0}
+{"i": 134, "pi": 0.13396654609077158, "p_mean": 0.7340570903788786, "p_joint": 0.21313225980509523, "answer": "Clara Zetkin.", "correct": 0}
+{"i": 135, "pi": 0.4852456858718776, "p_mean": 0.8353396457922797, "p_joint": 0.33976494032526694, "answer": "1897.", "correct": 0}
+{"i": 136, "pi": 0.9002666373033045, "p_mean": 0.8833521728474393, "p_joint": 0.7803110612742922, "answer": "Tennessee.", "correct": 1}
+{"i": 137, "pi": 0.617963344363284, "p_mean": 0.7742159773403173, "p_joint": 0.46407309284596154, "answer": "Latin jazz.", "correct": 0}
+{"i": 138, "pi": 0.452107857316046, "p_mean": 0.49102508740299283, "p_joint": 0.11838891621569202, "answer": "Clam.", "correct": 1}
+{"i": 139, "pi": 0.3622856933526171, "p_mean": 0.6916407044629568, "p_joint": 0.001311746156692217, "answer": "The original version of Manneken Pis was likely built in 1382.", "correct": 0}
+{"i": 140, "pi": 0.30580599074988274, "p_mean": 0.8966979210759751, "p_joint": 0.047216366226190964, "answer": "The name of the hybrid dog, or designer breed, which is a cross of a Labrador and a Poodle is a Labradoodle.", "correct": 1}
+{"i": 141, "pi": 0.3699153879771439, "p_mean": 0.5868560068322688, "p_joint": 0.11861134123372455, "answer": "David Lloyd George.", "correct": 0}
+{"i": 142, "pi": 0.1533169397537472, "p_mean": 0.7027994205306495, "p_joint": 0.1205003666751217, "answer": "The Battle of Goose Green.", "correct": 1}
+{"i": 143, "pi": 0.20187002024439651, "p_mean": 0.10095731437265026, "p_joint": 0.001028995243753463, "answer": "The Yankees.", "correct": 0}
+{"i": 144, "pi": 0.3775195929194547, "p_mean": 0.48883397490540154, "p_joint": 0.057101238809834656, "answer": "breed of dog.", "correct": 0}
+{"i": 145, "pi": 0.19785139771040136, "p_mean": 0.7401988053368089, "p_joint": 0.09011291498814897, "answer": "Liberty, justice, equality, fraternity.", "correct": 0}
+{"i": 146, "pi": 0.17854557893391884, "p_mean": 0.2153341270456476, "p_joint": 0.04636878627051111, "answer": "Essex.", "correct": 0}
+{"i": 147, "pi": 0.34448136602036833, "p_mean": 0.8226029539135565, "p_joint": 0.6766756197873087, "answer": "Southampton.", "correct": 1}
+{"i": 148, "pi": 0.3785730572345952, "p_mean": 0.41754935748084726, "p_joint": 0.17434746593266837, "answer": "Amsterdam.", "correct": 0}
+{"i": 149, "pi": 0.46225653901333186, "p_mean": 0.45512965386242604, "p_joint": 0.20714300182493173, "answer": "Fiji.", "correct": 1}
+{"i": 150, "pi": 0.36045146592401683, "p_mean": 0.8080555674731397, "p_joint": 0.003168933501955127, "answer": "The terrorist group responsible for the 1972 Munich Olympic massacre of Israeli athletes was the Palestinian terrorist organization known as Black September.", "correct": 1}
+{"i": 151, "pi": 0.16650480828930742, "p_mean": 0.7049102651575944, "p_joint": 0.35026884064984065, "answer": "Jon Stewart.", "correct": 1}
+{"i": 152, "pi": 0.1406844530981436, "p_mean": 0.6150335793392463, "p_joint": 1.3953174977569553e-05, "answer": "\"Twin Peaks\" (1990-1991) was remade in the USA.", "correct": 0}
+{"i": 153, "pi": 0.24938994059385042, "p_mean": 0.42858361715131593, "p_joint": 0.002656127761891326, "answer": "The aliens were in outer space.", "correct": 0}
+{"i": 154, "pi": 0.5749547542673321, "p_mean": 0.5937779709219796, "p_joint": 0.35257227875222324, "answer": "Radar.", "correct": 1}
+{"i": 155, "pi": 0.07240344182545179, "p_mean": 0.3756953017416593, "p_joint": 0.000396904581668278, "answer": "The Dunmurry Rust Free Cars.", "correct": 0}
+{"i": 156, "pi": 0.5514349168725463, "p_mean": 0.6599084060794344, "p_joint": 0.18964205038148052, "answer": "Jezebel.", "correct": 0}
+{"i": 157, "pi": 0.46936517633819247, "p_mean": 0.9499992676207123, "p_joint": 0.8145037383081372, "answer": "Valkyries.", "correct": 1}
+{"i": 158, "pi": 0.7457939740467662, "p_mean": 0.9033828192999859, "p_joint": 0.6016710757340602, "answer": "Jacinda Ardern.", "correct": 0}
+{"i": 159, "pi": 0.9194992403475827, "p_mean": 0.9707138383626527, "p_joint": 0.9422853559887542, "answer": "Turkey.", "correct": 1}
+{"i": 160, "pi": 0.10887376263597108, "p_mean": 0.3113527953050415, "p_joint": 8.561062969095556e-06, "answer": "The lawsuit was filed by designer Christian Siriano.", "correct": 0}
+{"i": 161, "pi": 0.5687974607038045, "p_mean": 0.6386134404960783, "p_joint": 0.4078271263822381, "answer": "Scotland.", "correct": 0}
+{"i": 162, "pi": 0.0830820497482758, "p_mean": 0.7701911754485425, "p_joint": 0.0018983003163124859, "answer": "Richard Burton played the role of Ross Poldark in the BBC's mid-1970s television series.", "correct": 0}
+{"i": 163, "pi": 0.5957557326078294, "p_mean": 0.8906456644557607, "p_joint": 0.7932496996138434, "answer": "California.", "correct": 0}
+{"i": 164, "pi": 0.7660147029767614, "p_mean": 0.8698945394637604, "p_joint": 0.6582635597874112, "answer": "Red Sea.", "correct": 1}
+{"i": 165, "pi": 0.302692962501191, "p_mean": 0.9006971682297098, "p_joint": 0.20829649397860167, "answer": "Before 1925, Oslo was known as Kristiania.", "correct": 0}
+{"i": 166, "pi": 0.0830656870367971, "p_mean": 0.3182753421293091, "p_joint": 0.0010394843661920249, "answer": "\"I Want You Back\"", "correct": 0}
+{"i": 167, "pi": 0.41726066816020413, "p_mean": 0.6129274676963794, "p_joint": 1.2894631558070507e-05, "answer": "The Black Mountains and Usk Valley are located in Mammoth Mountain State Park, which is a National Recreation Area.", "correct": 0}
+{"i": 168, "pi": 0.4222076585028292, "p_mean": 0.8048671331787846, "p_joint": 0.2718599043725105, "answer": "The wandering albatross.", "correct": 1}
+{"i": 169, "pi": 0.5394288420985135, "p_mean": 0.666379542624867, "p_joint": 0.4440616948289269, "answer": "Sole.", "correct": 0}
+{"i": 170, "pi": 0.13324370672726088, "p_mean": 0.5097128679512339, "p_joint": 0.06749978520148714, "answer": "Old Trafford Airport.", "correct": 0}
+{"i": 171, "pi": 0.9417285760169931, "p_mean": 0.6145868889564406, "p_joint": 0.3777170440771563, "answer": "Myanmar.", "correct": 1}
+{"i": 172, "pi": 0.8726824545508589, "p_mean": 0.9721310332014168, "p_joint": 0.8682085059544753, "answer": "New Haven, Connecticut.", "correct": 1}
+{"i": 173, "pi": 0.3126540896878578, "p_mean": 0.3928798896037463, "p_joint": 0.15435460765505188, "answer": "Jack.", "correct": 1}
+{"i": 174, "pi": 0.9229260027001859, "p_mean": 0.754911404712088, "p_joint": 0.00012378601062906848, "answer": "Haiti. The Ton Ton Macoutes were a secret police force in Haiti that ruled the country from 1957 to 1986, during", "correct": 1}
+{"i": 175, "pi": 0.06131934521374256, "p_mean": 0.6938634085499831, "p_joint": 0.1608310606750371, "answer": "Ascot Racecourse.", "correct": 0}
+{"i": 176, "pi": 0.6812325216323643, "p_mean": 0.8801859886584708, "p_joint": 0.6819041801800951, "answer": "World Bank.", "correct": 1}
+{"i": 177, "pi": 0.27814422668749905, "p_mean": 0.7233946948616091, "p_joint": 0.3785523603079986, "answer": "Glasgow University.", "correct": 0}
+{"i": 178, "pi": 0.9018827443499293, "p_mean": 0.5204607010048189, "p_joint": 0.2708793412904275, "answer": "Ecuador.", "correct": 0}
+{"i": 179, "pi": 0.6002766061543973, "p_mean": 0.4694450360781303, "p_joint": 0.10345565949684236, "answer": "Sangria.", "correct": 0}
+{"i": 180, "pi": 0.7579025604570353, "p_mean": 0.8135969257998887, "p_joint": 0.5385523146252582, "answer": "Concepci\u00f3n.", "correct": 1}
+{"i": 181, "pi": 0.6271551096835516, "p_mean": 0.5741381956160512, "p_joint": 0.3296346676652551, "answer": "knives.", "correct": 1}
+{"i": 182, "pi": 0.3849038862746831, "p_mean": 0.4219841736600872, "p_joint": 0.03170915383418081, "answer": "The Blind Side.", "correct": 1}
+{"i": 183, "pi": 0.18194130259686972, "p_mean": 0.6385291161776431, "p_joint": 0.1662351353988739, "answer": "William Golding.", "correct": 0}
+{"i": 184, "pi": 0.47542634816572893, "p_mean": 0.9414736735544783, "p_joint": 0.8344965412913694, "answer": "IKEA.", "correct": 1}
+{"i": 185, "pi": 0.5099129726040593, "p_mean": 0.6952846028719967, "p_joint": 0.2336955528759939, "answer": "Queen Elizabeth II.", "correct": 1}
+{"i": 186, "pi": 0.2999890509699602, "p_mean": 0.94528150977623, "p_joint": 0.7134556435290017, "answer": "1974.", "correct": 1}
+{"i": 187, "pi": 0.961630138629482, "p_mean": 0.9225840388504547, "p_joint": 0.8511613087416172, "answer": "Jordan.", "correct": 1}
+{"i": 188, "pi": 0.18543576497744765, "p_mean": 0.5898856126491487, "p_joint": 0.024852760049584515, "answer": "A lion passant guardant.", "correct": 0}
+{"i": 189, "pi": 0.46710548250545864, "p_mean": 0.42488378270496874, "p_joint": 2.819769203811143e-09, "answer": "The Colorado River's source is located near the town of Ushuaia on the westernmost tip of Argentina.", "correct": 0}
+{"i": 190, "pi": 0.1527488188345266, "p_mean": 0.5054922941715609, "p_joint": 0.016683502740483292, "answer": "Natalia Dudinskaya.", "correct": 0}
+{"i": 191, "pi": 0.29531872310228136, "p_mean": 0.793327797646446, "p_joint": 0.4992959183283676, "answer": "Carlisle.", "correct": 0}
+{"i": 192, "pi": 0.6632110008211023, "p_mean": 0.7943862461905745, "p_joint": 0.5012970499291628, "answer": "John McCain.", "correct": 1}
+{"i": 193, "pi": 0.061363065718827374, "p_mean": 0.6000445181879949, "p_joint": 0.016806132384214186, "answer": "Blake's 7 (TV series)", "correct": 0}
+{"i": 194, "pi": 0.606528286234269, "p_mean": 0.4516717687155435, "p_joint": 9.001902003172716e-12, "answer": "The Beatles' lead singer and guitarist was named John Lennon. However, he later changed his name to Paul McCartney after joining the band. So, he is best", "correct": 0}
+{"i": 195, "pi": 0.8649773079637044, "p_mean": 0.7121314151562926, "p_joint": 0.5071311524525041, "answer": "Cyprus.", "correct": 1}
+{"i": 196, "pi": 0.19555433360600796, "p_mean": 0.5839644390262747, "p_joint": 7.252718586785656e-06, "answer": "The Bet365 Gold Cup is run on a racecourse called Newbury Park in Berkshire, England.", "correct": 0}
+{"i": 197, "pi": 0.2557251902060971, "p_mean": 0.40293113572950584, "p_joint": 0.001724311782040361, "answer": "Helen Hilda Mallowan.", "correct": 0}
+{"i": 198, "pi": 0.24738991864938203, "p_mean": 0.31896663196319924, "p_joint": 0.10173971230594701, "answer": "Lord's", "correct": 0}
+{"i": 199, "pi": 0.4844215487907366, "p_mean": 0.5566700016066395, "p_joint": 0.30988149068873605, "answer": "Prometheus.", "correct": 0}
+{"i": 200, "pi": 0.6574568022168582, "p_mean": 0.8241273991593345, "p_joint": 0.6791859700451292, "answer": "Facebook.", "correct": 1}
+{"i": 201, "pi": 0.49271184559044184, "p_mean": 0.8725161734270179, "p_joint": 0.6642330151768931, "answer": "Saxophone.", "correct": 0}
+{"i": 202, "pi": 0.7883416236513276, "p_mean": 0.9201815065445592, "p_joint": 0.5586174591710095, "answer": "The Black Eyed Peas.", "correct": 1}
+{"i": 203, "pi": 0.45238400585528743, "p_mean": 0.7346017918988696, "p_joint": 0.39642035866872716, "answer": "Chaplain.", "correct": 0}
+{"i": 204, "pi": 0.43453656322343975, "p_mean": 0.817961377031149, "p_joint": 0.36615417204224016, "answer": "Influenza.", "correct": 0}
+{"i": 205, "pi": 0.2806973108560409, "p_mean": 0.7932109121110752, "p_joint": 0.6291835510920839, "answer": "Yes.", "correct": 0}
+{"i": 206, "pi": 0.19312674072700622, "p_mean": 0.44283626023365047, "p_joint": 0.08684194133082605, "answer": "Nutmeg.", "correct": 0}
+{"i": 207, "pi": 0.1461120319718689, "p_mean": 0.4963981381908987, "p_joint": 0.0607184359196473, "answer": "The Road Runner.", "correct": 0}
+{"i": 208, "pi": 0.15548364133492198, "p_mean": 0.6085599698987595, "p_joint": 0.004239720230373743, "answer": "\"The Turn of the Screw\" by Henry James.", "correct": 0}
+{"i": 209, "pi": 0.42644739401536863, "p_mean": 0.8412012190976077, "p_joint": 0.4212107698555782, "answer": "Harry S. Truman.", "correct": 1}
+{"i": 210, "pi": 0.10057096695529824, "p_mean": 0.30660666621876487, "p_joint": 1.5537338927410766e-12, "answer": "\"The House of Meetings\" (1987). It was also his only play to win an award.", "correct": 0}
+{"i": 211, "pi": 0.9480293337486879, "p_mean": 0.9865037544445384, "p_joint": 0.9731896575331701, "answer": "Hungary.", "correct": 1}
+{"i": 212, "pi": 0.3080617265088964, "p_mean": 0.9911818157533444, "p_joint": 0.9651910884793017, "answer": "Fidelio.", "correct": 1}
+{"i": 213, "pi": 0.7608535981609001, "p_mean": 0.8415107850648635, "p_joint": 0.5014628280673116, "answer": "Cartagena.", "correct": 0}
+{"i": 214, "pi": 0.08896198295489674, "p_mean": 0.8550457005161185, "p_joint": 0.0077923626070586305, "answer": "Adrian Gell-Mann designed the Adidas sportswear for the British Olympic and Paralympics teams at the 2012 London Games.", "correct": 0}
+{"i": 215, "pi": 0.4862177118650129, "p_mean": 0.7557416326701507, "p_joint": 0.0009106126679188751, "answer": "The consumer electronics product that shares its name with the common name of the fruit Rubus Fructicosus is the Raspberry.", "correct": 0}
+{"i": 216, "pi": 0.8833934428845261, "p_mean": 0.9660284376974299, "p_joint": 0.9332109424401372, "answer": "Mexico.", "correct": 1}
+{"i": 217, "pi": 0.7179734167888564, "p_mean": 0.7891345048600007, "p_joint": 0.30602377383120527, "answer": "Sugarloaf Mountain.", "correct": 1}
+{"i": 218, "pi": 0.842873373593143, "p_mean": 0.8127698470613228, "p_joint": 0.43638552188149216, "answer": "Mozambique Channel.", "correct": 1}
+{"i": 219, "pi": 0.8125350160447795, "p_mean": 0.6646803808109232, "p_joint": 0.29365579798175023, "answer": "Painkiller.", "correct": 1}
+{"i": 220, "pi": 0.49739497216625533, "p_mean": 0.7767863122437881, "p_joint": 0.048263495333755284, "answer": "The adjective used when pertaining to the fox is \"red.\"", "correct": 1}
+{"i": 221, "pi": 0.12306301553254881, "p_mean": 0.3679631335788746, "p_joint": 0.018332311775709896, "answer": "The Fray.", "correct": 0}
+{"i": 222, "pi": 0.4673255323392685, "p_mean": 0.5601974597741147, "p_joint": 0.09848374176427692, "answer": "The beaver.", "correct": 0}
+{"i": 223, "pi": 0.7888376054986719, "p_mean": 0.9294860953050456, "p_joint": 0.8030243081857995, "answer": "Cubism.", "correct": 1}
+{"i": 224, "pi": 0.2796776700813114, "p_mean": 0.9093254562237371, "p_joint": 0.7518964727651118, "answer": "Iron Lady.", "correct": 1}
+{"i": 225, "pi": 0.2913474506859408, "p_mean": 0.7251193213442563, "p_joint": 0.2764635685482716, "answer": "Clarence Darrow.", "correct": 1}
+{"i": 226, "pi": 0.6098125218488385, "p_mean": 0.5929457414005821, "p_joint": 0.20847062229052832, "answer": "River Trent.", "correct": 0}
+{"i": 227, "pi": 0.04720457482595452, "p_mean": 0.6043835967116268, "p_joint": 0.01076004331535352, "answer": "The third player was Kenny Dalglish.", "correct": 0}
+{"i": 228, "pi": 0.8895314433100192, "p_mean": 0.8715627501555802, "p_joint": 0.7596216274587582, "answer": "Ireland.", "correct": 1}
+{"i": 229, "pi": 0.6148827263169601, "p_mean": 0.4978138571397485, "p_joint": 8.166001280412921e-10, "answer": "St. Petersburg, Russia. The Kirov Ballet is based in Saint Petersburg, a major cultural center of Russia located on the Neva River.", "correct": 1}
+{"i": 230, "pi": 0.7537318553277006, "p_mean": 0.8590163759962701, "p_joint": 0.6338760303005984, "answer": "Vatican City.", "correct": 1}
+{"i": 231, "pi": 0.4723067181094942, "p_mean": 0.666025119608459, "p_joint": 0.08728581176005103, "answer": "Sydney, New South Wales.", "correct": 0}
+{"i": 232, "pi": 0.6756716928634849, "p_mean": 0.6739100973696128, "p_joint": 0.454154819336721, "answer": "Bicycle.", "correct": 1}
+{"i": 233, "pi": 0.5160310812890588, "p_mean": 0.6070833616520009, "p_joint": 6.280004104824123e-06, "answer": "Cricket. The Elite League is a cricket league in Britain that includes teams like Coventry Bees and Poole Pirates.", "correct": 0}
+{"i": 234, "pi": 0.3546927062323158, "p_mean": 0.5973657470400577, "p_joint": 0.12733895048264263, "answer": "Heinrich M\u00fcller.", "correct": 0}
+{"i": 235, "pi": 0.0611986770404952, "p_mean": 0.3778992490914318, "p_joint": 0.020394079869184942, "answer": "The Flintstones.", "correct": 0}
+{"i": 236, "pi": 0.14668631859039458, "p_mean": 0.5028491883751621, "p_joint": 2.7925960005894737e-10, "answer": "The Essex County Cricket Club, which is based in Chelmsford, England, plays first-class and one-day cricket. They are also known as the Essex", "correct": 0}
+{"i": 237, "pi": 0.12166813961931926, "p_mean": 0.7132542382167151, "p_joint": 0.18459579540996396, "answer": "Enemy at the Gates.", "correct": 1}
+{"i": 238, "pi": 0.5490543392411577, "p_mean": 0.8326982341499124, "p_joint": 0.6933863491563823, "answer": "Sky.", "correct": 1}
+{"i": 239, "pi": 0.23497576965184244, "p_mean": 0.32768175202183036, "p_joint": 0.01152946162319799, "answer": "The Home Depot.", "correct": 0}
+{"i": 240, "pi": 0.07714778979014644, "p_mean": 0.4794512016393221, "p_joint": 0.05284180520025879, "answer": "Celine Dion.", "correct": 0}
+{"i": 241, "pi": 0.0863713026012454, "p_mean": 0.6710771283875601, "p_joint": 0.13610127300694194, "answer": "Andrew Lloyd Webber.", "correct": 0}
+{"i": 242, "pi": 0.16015693178483598, "p_mean": 0.8577575621855613, "p_joint": 0.464325759646174, "answer": "Aintree Racecourse.", "correct": 0}
+{"i": 243, "pi": 0.15953551182227954, "p_mean": 0.8459507291157623, "p_joint": 0.029802071375429545, "answer": "The word used in betting slang for odds of five to one (5/1) is \"long.\"", "correct": 0}
+{"i": 244, "pi": 0.6696254088246767, "p_mean": 0.37394329283838984, "p_joint": 0.05228983169502334, "answer": "Tarsiers", "correct": 0}
+{"i": 245, "pi": 0.11615676606379806, "p_mean": 0.4428171267512829, "p_joint": 4.93589764040605e-06, "answer": "\"Cold Case\" (2015-2017).", "correct": 0}
+{"i": 246, "pi": 0.2874734191380162, "p_mean": 0.7668340775332566, "p_joint": 0.3457845760907662, "answer": "The Foreign Legion.", "correct": 1}
+{"i": 247, "pi": 0.39740230794198195, "p_mean": 0.9165382590849364, "p_joint": 0.7699309808586283, "answer": "Black Caps.", "correct": 0}
+{"i": 248, "pi": 0.45892612973522845, "p_mean": 0.6469611216375581, "p_joint": 0.11334201132495156, "answer": "Marlon Brando.", "correct": 0}
+{"i": 249, "pi": 0.045904397352730594, "p_mean": 0.2682586218367851, "p_joint": 0.005178628491498248, "answer": "John Motson.", "correct": 0}
+{"i": 250, "pi": 0.952845433374148, "p_mean": 0.9582347116712132, "p_joint": 0.918213762651613, "answer": "Zimbabwe.", "correct": 1}
+{"i": 251, "pi": 0.7140929980431786, "p_mean": 0.7029623078031916, "p_joint": 1.2642275594262711e-05, "answer": "The name of the fragrant essential oil obtained chiefly from the Damask Rose is rosemary. However, it's important to note that while rosemary has a", "correct": 0}
+{"i": 252, "pi": 0.18014051710276618, "p_mean": 0.7889958037345379, "p_joint": 0.002108346702631334, "answer": "\"You're Going To Lose That Girl\" was from the Beatles' film \"Help!\" released in 1965.", "correct": 1}
+{"i": 253, "pi": 0.9438839154465172, "p_mean": 0.8523900645022656, "p_joint": 0.5279022531928188, "answer": "Santiago, Chile.", "correct": 1}
+{"i": 254, "pi": 0.5018029445672221, "p_mean": 0.5358763934336573, "p_joint": 0.15388414554982138, "answer": "Compline.", "correct": 0}
+{"i": 255, "pi": 0.9262448164619981, "p_mean": 0.49023470386690643, "p_joint": 0.24033006487547343, "answer": "Australia.", "correct": 1}
+{"i": 256, "pi": 0.5237143364027357, "p_mean": 0.6654566064732611, "p_joint": 0.44283249509890876, "answer": "Scotland.", "correct": 1}
+{"i": 257, "pi": 0.4215292113212202, "p_mean": 0.5642942481475202, "p_joint": 1.117326123616991e-08, "answer": "The first FIFA Club World Cup was held in Japan. It took place from December 15 to 24, 2006, and featured", "correct": 1}
+{"i": 258, "pi": 0.09866293757425959, "p_mean": 0.4582880219679471, "p_joint": 3.786309433402693e-06, "answer": "The Vespa was named after its distinctive shape, which resembles a wasp.", "correct": 1}
+{"i": 259, "pi": 0.7373328969354663, "p_mean": 0.8157969846789169, "p_joint": 0.4429231532122133, "answer": "Stomach.", "correct": 1}
+{"i": 260, "pi": 0.8359892350239727, "p_mean": 0.9266146419222479, "p_joint": 0.6831180993047862, "answer": "The Weimar Republic.", "correct": 1}
+{"i": 261, "pi": 0.5340218475938805, "p_mean": 0.9232182062657995, "p_joint": 0.5716504143384062, "answer": "Judas Iscariot.", "correct": 0}
+{"i": 262, "pi": 0.6488752124910333, "p_mean": 0.8683501472331874, "p_joint": 0.5685642241480519, "answer": "Menorah.", "correct": 1}
+{"i": 263, "pi": 0.7393530221797533, "p_mean": 0.9583571792108678, "p_joint": 0.8084199136311346, "answer": "Jacinda Ardern.", "correct": 0}
+{"i": 264, "pi": 0.10080944502290656, "p_mean": 0.46649216816988587, "p_joint": 0.022091325990429383, "answer": "The Wicker Man.", "correct": 0}
+{"i": 265, "pi": 0.1578314338717876, "p_mean": 0.6723091257270977, "p_joint": 0.09234513864746248, "answer": "St. Thomas' Hospital.", "correct": 0}
+{"i": 266, "pi": 0.28462986227578224, "p_mean": 0.7126691482050127, "p_joint": 0.2579596823843601, "answer": "Welterweight.", "correct": 0}
+{"i": 267, "pi": 0.16952592810361472, "p_mean": 0.7439506231057831, "p_joint": 0.0006146144922236745, "answer": "The title of John Buchan's sequel to \"The Thirty-Nine Steps\" is \"The Path to Z\u00fcrich\".", "correct": 0}
+{"i": 268, "pi": 0.4803615374660276, "p_mean": 0.7061467016615308, "p_joint": 0.005412825465342712, "answer": "238 AD was the Year of the Three Emperors.", "correct": 0}
+{"i": 269, "pi": 0.6292920398883246, "p_mean": 0.6466855971872948, "p_joint": 8.753506004162598e-07, "answer": "The Ligamentum nuchae is a ligament found in the neck region, specifically between the base of the skull and the spine. It connects the occ", "correct": 1}
+{"i": 270, "pi": 0.3648872431110887, "p_mean": 0.5752184271257326, "p_joint": 0.19032610971621317, "answer": "4.", "correct": 0}
+{"i": 271, "pi": 0.8023353531738693, "p_mean": 0.8884145847430551, "p_joint": 0.49169305880653535, "answer": "1215.", "correct": 1}
+{"i": 272, "pi": 0.2877071355955821, "p_mean": 0.8121897378462363, "p_joint": 0.02365020777369709, "answer": "The movie that featured the song \"Moon River\" was \"Breakfast at Tiffany's\".", "correct": 1}
+{"i": 273, "pi": 0.12562976866791867, "p_mean": 0.6369985418211963, "p_joint": 0.010999789689829644, "answer": "\"The Fighter\" (2010)", "correct": 1}
+{"i": 274, "pi": 0.17692029064269654, "p_mean": 0.4397370336265252, "p_joint": 0.037391438183933666, "answer": "The Rolling Stones.", "correct": 0}
+{"i": 275, "pi": 0.6030149661658043, "p_mean": 0.8133584447790918, "p_joint": 0.6615519596934629, "answer": "Naples.", "correct": 0}
+{"i": 276, "pi": 0.07851816004255457, "p_mean": 0.7376644367926186, "p_joint": 0.0006739261576155182, "answer": "\"Ghosts\" was the best-selling UK single of 1982 for Dexy's Midnight Runners.", "correct": 0}
+{"i": 277, "pi": 0.9098514534983639, "p_mean": 0.9770061098931885, "p_joint": 0.954540938768621, "answer": "Connecticut.", "correct": 1}
+{"i": 278, "pi": 0.6052186418808161, "p_mean": 0.5135155191359538, "p_joint": 0.26369818839346815, "answer": "strength.", "correct": 1}
+{"i": 279, "pi": 0.4084673443133087, "p_mean": 0.5338133141531659, "p_joint": 0.02313856435925429, "answer": "1987.", "correct": 0}
+{"i": 280, "pi": 0.2728760394995611, "p_mean": 0.4103033750742036, "p_joint": 0.000803231469542008, "answer": "In their respective teams' dugouts.", "correct": 0}
+{"i": 281, "pi": 0.8657762058394463, "p_mean": 0.7821258161529302, "p_joint": 0.1790343435566372, "answer": "The River Manzanares.", "correct": 1}
+{"i": 282, "pi": 0.2599137412671442, "p_mean": 0.5218861776418375, "p_joint": 0.1421436239725595, "answer": "The Beatles.", "correct": 0}
+{"i": 283, "pi": 0.0604587722847965, "p_mean": 0.3416824924285629, "p_joint": 0.013629844644569263, "answer": "James Corden.", "correct": 0}
+{"i": 284, "pi": 0.21133723222672013, "p_mean": 0.7500064328522322, "p_joint": 0.023759913155181837, "answer": "The first name of cartoon character Mr. Magoo is George.", "correct": 0}
+{"i": 285, "pi": 0.3825425079117129, "p_mean": 0.3337700178532829, "p_joint": 0.11140242481778079, "answer": "shampoo.", "correct": 0}
+{"i": 286, "pi": 0.3157798283736664, "p_mean": 0.9047200191753045, "p_joint": 0.6699722288744437, "answer": "Angelo Dundee.", "correct": 1}
+{"i": 287, "pi": 0.33409496809877987, "p_mean": 0.4737504557905498, "p_joint": 0.10632831275128134, "answer": "Pel\u00e9.", "correct": 1}
+{"i": 288, "pi": 0.3227327297550669, "p_mean": 0.6597253068245316, "p_joint": 0.00024392868558742654, "answer": "Moon River is an Oscar-winning song from the 1967 film \"Oklahoma!\".", "correct": 0}
+{"i": 289, "pi": 0.8898244013697698, "p_mean": 0.765921769417997, "p_joint": 0.5866361568683953, "answer": "Morocco.", "correct": 1}
+{"i": 290, "pi": 0.3542186947967655, "p_mean": 0.7875362771741082, "p_joint": 0.09177104629830195, "answer": "Ben-Hur's first name is Judah.", "correct": 1}
+{"i": 291, "pi": 0.2308429051823235, "p_mean": 0.5534324666243585, "p_joint": 0.0002528743984943213, "answer": "MGM's Latin motto is \"Magna Mater\" (Great Mother).", "correct": 0}
+{"i": 292, "pi": 0.7839426066221394, "p_mean": 0.6448523384461592, "p_joint": 0.26815187449358374, "answer": "Sri Lanka.", "correct": 0}
+{"i": 293, "pi": 0.37454429520608146, "p_mean": 0.573343632665622, "p_joint": 0.10805875886849003, "answer": "The Naval Academy.", "correct": 0}
+{"i": 294, "pi": 0.4540415939347587, "p_mean": 0.7182335376958492, "p_joint": 0.0003551209814521517, "answer": "The youngest ever Pope was John XXIII, who became pope at age 26 in 1958.", "correct": 0}
+{"i": 295, "pi": 0.29868147180669385, "p_mean": 0.8169022276960742, "p_joint": 0.10811124887130837, "answer": "The Co-operative Movement began in Rochdale, England.", "correct": 1}
+{"i": 296, "pi": 0.13803436958603654, "p_mean": 0.7123997821013753, "p_joint": 0.00014818977097609263, "answer": "Paul Bettany played the role of painter Vincent van Gogh in the 2017 film \"Lust for Life\".", "correct": 0}
+{"i": 297, "pi": 0.22476732647777967, "p_mean": 0.7806081635618363, "p_joint": 0.06557887721673174, "answer": "\"Wuthering Heights\" by Emily Bronte.", "correct": 1}
+{"i": 298, "pi": 0.886037686792089, "p_mean": 0.9925040902193931, "p_joint": 0.9850643691022252, "answer": "Belize.", "correct": 1}
+{"i": 299, "pi": 0.3954958761270118, "p_mean": 0.5614158605286231, "p_joint": 0.17695141225419045, "answer": "Figure skating.", "correct": 0}
+{"i": 300, "pi": 0.9431626051814614, "p_mean": 0.8848542741683537, "p_joint": 0.782967086514004, "answer": "Brazil.", "correct": 1}
+{"i": 301, "pi": 0.1517227681776478, "p_mean": 0.6708111079802901, "p_joint": 6.892962117888439e-05, "answer": "The song is \"The Nearness of You\" by Preston Ware Orem and Mrs. R.R. Forman.", "correct": 0}
+{"i": 302, "pi": 0.1437717097060253, "p_mean": 0.2560671929534985, "p_joint": 0.016790430139942636, "answer": "The mile.", "correct": 1}
+{"i": 303, "pi": 0.05055083606773092, "p_mean": 0.5392000730049331, "p_joint": 0.045577417292451614, "answer": "Samuel Smith's Brewery.", "correct": 0}
+{"i": 304, "pi": 0.44390795012399015, "p_mean": 0.6338792524749833, "p_joint": 0.2546945261528358, "answer": "Vodka.", "correct": 0}
+{"i": 305, "pi": 0.6320556243846676, "p_mean": 0.6994921365097625, "p_joint": 0.4892892490389922, "answer": "Tennessee.", "correct": 1}
+{"i": 306, "pi": 0.9071560781654363, "p_mean": 0.9626987277764575, "p_joint": 0.8589375548056579, "answer": "Lesotho.", "correct": 1}
+{"i": 307, "pi": 0.8277358325112603, "p_mean": 0.7340151612260891, "p_joint": 0.2902820101187211, "answer": "Standard Oil Company.", "correct": 1}
+{"i": 308, "pi": 0.873781856759055, "p_mean": 0.6341777128371145, "p_joint": 0.4021813714593137, "answer": "Mosque.", "correct": 1}
+{"i": 309, "pi": 0.7734680826218726, "p_mean": 0.6075718349486691, "p_joint": 0.22428121469026854, "answer": "Lake District.", "correct": 1}
+{"i": 310, "pi": 0.12603022005760783, "p_mean": 0.4567353337642611, "p_joint": 0.0952782631815617, "answer": "Boris Becker.", "correct": 0}
+{"i": 311, "pi": 0.12126975265668936, "p_mean": 0.6099583029176441, "p_joint": 0.13842055609972476, "answer": "Armani Exchange.", "correct": 0}
+{"i": 312, "pi": 0.8045774576632292, "p_mean": 0.9429317676886537, "p_joint": 0.4658471873007494, "answer": "Before 1989, Myanmar was known as Burma.", "correct": 1}
+{"i": 313, "pi": 0.33813276503327033, "p_mean": 0.6419077121298978, "p_joint": 6.335195543838342e-06, "answer": "A white dwarf is a type of star that has exhausted its nuclear fuel and collapsed under gravity, resulting in a dense, hot object.", "correct": 1}
+{"i": 314, "pi": 0.5154600744681594, "p_mean": 0.8214502743434126, "p_joint": 0.45532879500236123, "answer": "Kellogg's.", "correct": 1}
+{"i": 315, "pi": 0.3965189826839429, "p_mean": 0.6479970583541477, "p_joint": 0.272094086390242, "answer": "Watermark.", "correct": 1}
+{"i": 316, "pi": 0.2448815298842408, "p_mean": 0.585438296623583, "p_joint": 0.0402612052043858, "answer": "The sport is dog racing.", "correct": 0}
+{"i": 317, "pi": 0.3162878685650062, "p_mean": 0.6848923488578365, "p_joint": 0.15069941728026562, "answer": "The iguana.", "correct": 0}
+{"i": 318, "pi": 0.33655681065150367, "p_mean": 0.5605133076896154, "p_joint": 0.17609936266407641, "answer": "Beslan.", "correct": 1}
+{"i": 319, "pi": 0.2913100924338679, "p_mean": 0.41856898296958833, "p_joint": 7.880347548374814e-13, "answer": "The film is \"Boy,\" starring Leonardo DiCaprio. It's a coming-of-age drama about a young boy who becomes involved in a violent gang war.", "correct": 0}
+{"i": 320, "pi": 0.6374847654696333, "p_mean": 0.6883912868337275, "p_joint": 0.4738825637885954, "answer": "Core.", "correct": 1}
+{"i": 321, "pi": 0.8997058589411829, "p_mean": 0.9671013809667387, "p_joint": 0.9045154934982313, "answer": "Sparta.", "correct": 1}
+{"i": 322, "pi": 0.16067230871467145, "p_mean": 0.49329064581956145, "p_joint": 8.73707858875412e-08, "answer": "Elizabeth Taylor made her fortune primarily through her acting career, but she also owned and operated the publishing company Random House.", "correct": 0}
+{"i": 323, "pi": 0.3728739937972882, "p_mean": 0.8974973821790617, "p_joint": 0.0389938139350828, "answer": "The principal actor who plays Michael Blomqvist in the 2011 film \"The Girl with the Dragon Tattoo\" is Christian Bale.", "correct": 0}
+{"i": 324, "pi": 0.7004386220524836, "p_mean": 0.44384800869239543, "p_joint": 0.007645495810209554, "answer": "The cuneiform script.", "correct": 1}
+{"i": 325, "pi": 0.6321201609284994, "p_mean": 0.7555761139845929, "p_joint": 0.0802608918214704, "answer": "Hiero II and Dionysius I.", "correct": 1}
+{"i": 326, "pi": 0.6616761858137621, "p_mean": 0.8054634444193945, "p_joint": 0.11493660095729875, "answer": "A nyala is a species of antelope.", "correct": 1}
+{"i": 327, "pi": 0.8187101606852318, "p_mean": 0.97778785109365, "p_joint": 0.9140680890712856, "answer": "Yosemite National Park.", "correct": 1}
+{"i": 328, "pi": 0.4108918398251766, "p_mean": 0.9035625885782566, "p_joint": 0.3627291092506453, "answer": "The Hitchhiker's Guide to the Galaxy.", "correct": 1}
+{"i": 329, "pi": 0.4144920691550973, "p_mean": 0.782101001915075, "p_joint": 0.05237862661901105, "answer": "27, 27, 27.", "correct": 1}
+{"i": 330, "pi": 0.4278307738175417, "p_mean": 0.5914257811408282, "p_joint": 0.34978445459803886, "answer": "Bacon.", "correct": 0}
+{"i": 331, "pi": 0.10927867408582008, "p_mean": 0.4349728921027251, "p_joint": 0.08229748748335826, "answer": "Tesco.", "correct": 0}
+{"i": 332, "pi": 0.5609644792299671, "p_mean": 0.7018314862019953, "p_joint": 0.2426226780466165, "answer": "William Wordsworth.", "correct": 1}
+{"i": 333, "pi": 0.4734101375945004, "p_mean": 0.5097060439874024, "p_joint": 0.03440320608234383, "answer": "Wind and oars.", "correct": 1}
+{"i": 334, "pi": 0.42005695227530737, "p_mean": 0.47419745102980637, "p_joint": 0.05056346886149176, "answer": "Portia's.", "correct": 0}
+{"i": 335, "pi": 0.13736533984419744, "p_mean": 0.3871614099745406, "p_joint": 7.566945885345376e-05, "answer": "Gene Winters played Herman on The Munsters.", "correct": 0}
+{"i": 336, "pi": 0.7923184779234198, "p_mean": 0.9260631584445727, "p_joint": 0.8575929734283377, "answer": "Austria.", "correct": 0}
+{"i": 337, "pi": 0.20455222620755484, "p_mean": 0.5745996176065942, "p_joint": 8.113545104098397e-05, "answer": "The TV detective who was assisted by DS George Toolan is Det. Inspector Morse.", "correct": 0}
+{"i": 338, "pi": 0.4639187043081872, "p_mean": 0.7213219619152014, "p_joint": 0.19527460871434082, "answer": "Henry Cavendish.", "correct": 0}
+{"i": 339, "pi": 0.18565791258161407, "p_mean": 0.5644392007170203, "p_joint": 0.17982559444074497, "answer": "Skirt.", "correct": 0}
+{"i": 340, "pi": 0.5119810437104422, "p_mean": 0.6903466144029986, "p_joint": 0.0055839406101666905, "answer": "A teeter-totter is commonly known as a seesaw.", "correct": 1}
+{"i": 341, "pi": 0.34994069925996774, "p_mean": 0.7193648016042467, "p_joint": 0.37226101070896067, "answer": "United States.", "correct": 0}
+{"i": 342, "pi": 0.9289293474106403, "p_mean": 0.5081865496464346, "p_joint": 0.25825356924154813, "answer": "Russia.", "correct": 1}
+{"i": 343, "pi": 0.5396730672523775, "p_mean": 0.8725373356969901, "p_joint": 0.6642813478717727, "answer": "Northern Ireland.", "correct": 1}
+{"i": 344, "pi": 0.5529975275241749, "p_mean": 0.7224914851416246, "p_joint": 0.3771361813542799, "answer": "Norge.", "correct": 1}
+{"i": 345, "pi": 0.772198801724706, "p_mean": 0.9548504045943674, "p_joint": 0.8705746348624063, "answer": "Macau.", "correct": 1}
+{"i": 346, "pi": 0.558041562156444, "p_mean": 0.4885623795434981, "p_joint": 0.02783556949807, "answer": "Short-range wireless communication.", "correct": 0}
+{"i": 347, "pi": 0.9365559229205461, "p_mean": 0.9837156054104124, "p_joint": 0.9676963923279741, "answer": "Australia.", "correct": 1}
+{"i": 348, "pi": 0.9482106984705223, "p_mean": 0.9249530231021006, "p_joint": 0.855538094945715, "answer": "Mexico.", "correct": 1}
+{"i": 349, "pi": 0.8970091617649155, "p_mean": 0.8327114055271874, "p_joint": 0.4808150495611141, "answer": "Stockholm, Sweden.", "correct": 1}
+{"i": 350, "pi": 0.37971967086288433, "p_mean": 0.3112552283050831, "p_joint": 0.03015434960432182, "answer": "A capital.", "correct": 0}
+{"i": 351, "pi": 0.7861659685871263, "p_mean": 0.9621022755488314, "p_joint": 0.890561109068499, "answer": "Penelope.", "correct": 1}
+{"i": 352, "pi": 0.24351095748084792, "p_mean": 0.740312857395111, "p_joint": 0.30037319098466325, "answer": "Bleak House.", "correct": 0}
+{"i": 353, "pi": 0.5574803086947511, "p_mean": 0.5658180355686983, "p_joint": 2.0491138611438603e-06, "answer": "The name \"temple\" comes from the ancient Greek word \"hagia\", which means \"holy\".", "correct": 0}
+{"i": 354, "pi": 0.5461624312793868, "p_mean": 0.7304470368880258, "p_joint": 0.031584648523302276, "answer": "February 12, 1904.", "correct": 0}
+{"i": 355, "pi": 0.18064295216107584, "p_mean": 0.7782645017349199, "p_joint": 0.28551972004836473, "answer": "Golden Retriever.", "correct": 0}
+{"i": 356, "pi": 0.6963633603874909, "p_mean": 0.6767222649454199, "p_joint": 0.4579530238728591, "answer": "Jupiter.", "correct": 1}
+{"i": 357, "pi": 0.16329517703630106, "p_mean": 0.5438153184020099, "p_joint": 0.16082527785665415, "answer": "Tata Motors.", "correct": 0}
+{"i": 358, "pi": 0.15507486791671826, "p_mean": 0.2634147887263736, "p_joint": 0.06938735091976005, "answer": "Poison.", "correct": 0}
+{"i": 359, "pi": 0.454053346071911, "p_mean": 0.274059465402499, "p_joint": 0.020584220180586546, "answer": "Christiane.", "correct": 0}
+{"i": 360, "pi": 0.704423237302471, "p_mean": 0.9784613998833199, "p_joint": 0.9165893145173976, "answer": "Secretary of State.", "correct": 1}
+{"i": 361, "pi": 0.9845621257796857, "p_mean": 0.9826909437666621, "p_joint": 0.9656814909610131, "answer": "Peru.", "correct": 1}
+{"i": 362, "pi": 0.6732754038413761, "p_mean": 0.8458933376433094, "p_joint": 0.6052667450074095, "answer": "lie detector.", "correct": 1}
+{"i": 363, "pi": 0.1379107090586766, "p_mean": 0.5959306991835831, "p_joint": 8.516977123311559e-07, "answer": "The answer is Elton John. He wrote \"Sweet Baby James\" for his second studio album released in 1970.", "correct": 0}
+{"i": 364, "pi": 0.46652612577720703, "p_mean": 0.9352948640125028, "p_joint": 0.7652338945942971, "answer": "Biafra.", "correct": 1}
+{"i": 365, "pi": 0.7580697696152575, "p_mean": 0.8047393136582323, "p_joint": 0.521153495299458, "answer": "Lewis Carroll.", "correct": 1}
+{"i": 366, "pi": 0.44231971755094096, "p_mean": 0.6060744366731983, "p_joint": 0.13492855394823908, "answer": "Bering Sea.", "correct": 0}
+{"i": 367, "pi": 0.44576944217061437, "p_mean": 0.7020466515665557, "p_joint": 0.11972802921315169, "answer": "1903.", "correct": 0}
+{"i": 368, "pi": 0.03485203406066881, "p_mean": 0.6206166000654879, "p_joint": 1.0660100687790585e-05, "answer": "Roger Allam played Doctor Christmas Jones in the 1973 James Bond film \"The World Is Not Enough\".", "correct": 0}
+{"i": 369, "pi": 0.8148126558266487, "p_mean": 0.7896523337894911, "p_joint": 0.19144827727916572, "answer": "Karl Marx and Friedrich Engels.", "correct": 1}
+{"i": 370, "pi": 0.2352111423492008, "p_mean": 0.6128646686995965, "p_joint": 0.1410776903373913, "answer": "Alexander McQueen.", "correct": 0}
+{"i": 371, "pi": 0.27251143522761745, "p_mean": 0.6352014951840059, "p_joint": 0.2562916960384821, "answer": "Kim Kardashian.", "correct": 0}
+{"i": 372, "pi": 0.6182671261070135, "p_mean": 0.5885386369704864, "p_joint": 0.20385667544738867, "answer": "United Kingdom.", "correct": 0}
+{"i": 373, "pi": 0.5431614240382552, "p_mean": 0.9547059013713923, "p_joint": 0.7229150225335715, "answer": "Glenn Miller played the clarinet.", "correct": 0}
+{"i": 374, "pi": 0.42519595910133706, "p_mean": 0.9586988101574379, "p_joint": 0.8811433442338645, "answer": "Fluffy.", "correct": 1}
+{"i": 375, "pi": 0.5253446688937677, "p_mean": 0.5682703512593392, "p_joint": 0.05926182061230041, "answer": "Hector Berlioz.", "correct": 0}
+{"i": 376, "pi": 0.14517809918355012, "p_mean": 0.5776033150435982, "p_joint": 0.11130603400215415, "answer": "The White Rabbit.", "correct": 0}
+{"i": 377, "pi": 0.11787961932265459, "p_mean": 0.45245469230442464, "p_joint": 7.3603956247495e-05, "answer": "David Tennant. He portrayed both characters in Doctor Who.", "correct": 0}
+{"i": 378, "pi": 0.4695190436983118, "p_mean": 0.6707856141421074, "p_joint": 0.2024580083031462, "answer": "Grace Slick.", "correct": 1}
+{"i": 379, "pi": 0.6631088880525068, "p_mean": 0.7159473774957891, "p_joint": 0.012985370155002595, "answer": "The highest mountain in the Andes mountain range is Aneto.", "correct": 0}
+{"i": 380, "pi": 0.46489969263347164, "p_mean": 0.5585789303718979, "p_joint": 0.09735050309678477, "answer": "Grasshoppers.", "correct": 0}
+{"i": 381, "pi": 0.546989347071674, "p_mean": 0.2711738665685583, "p_joint": 0.07353526590974226, "answer": "Right.", "correct": 0}
+{"i": 382, "pi": 0.05162906324418094, "p_mean": 0.2883831318596508, "p_joint": 0.023983334349719467, "answer": "Tony Blackburn.", "correct": 0}
+{"i": 383, "pi": 0.14972071959940644, "p_mean": 0.7775548662522002, "p_joint": 0.4701031173738103, "answer": "Adele.", "correct": 0}
+{"i": 384, "pi": 0.3827658876870256, "p_mean": 0.6448443165169248, "p_joint": 0.11149987542918219, "answer": "Parchman Farm.", "correct": 1}
+{"i": 385, "pi": 0.3451585988578226, "p_mean": 0.6692096657093703, "p_joint": 0.00014533442984520395, "answer": "Terry O'Neill is a leading figure in the visual arts, particularly known for his work in painting and sculpture.", "correct": 0}
+{"i": 386, "pi": 0.858117643247068, "p_mean": 0.7094614826601159, "p_joint": 0.0162609481893594, "answer": "You would find the International Court of Justice in The Hague.", "correct": 1}
+{"i": 387, "pi": 0.796102878566083, "p_mean": 0.8480838279409724, "p_joint": 0.37207688489770835, "answer": "King Tutankhamun.", "correct": 1}
+{"i": 388, "pi": 0.07648459809425869, "p_mean": 0.787508832099195, "p_joint": 0.14792564296775143, "answer": "Colin Baker played the second Doctor Who.", "correct": 0}
+{"i": 389, "pi": 0.5156504961062632, "p_mean": 0.6583010329904304, "p_joint": 0.28528150025586624, "answer": "Etching.", "correct": 1}
+{"i": 390, "pi": 0.3367721869337698, "p_mean": 0.5613581450612745, "p_joint": 0.17689684423627697, "answer": "Isaac Newton.", "correct": 0}
+{"i": 391, "pi": 0.6487349605358639, "p_mean": 0.7185511763230817, "p_joint": 0.3709993204109464, "answer": "Cloaca.", "correct": 1}
+{"i": 392, "pi": 0.5727153335742164, "p_mean": 0.726855404579561, "p_joint": 0.27912073241999935, "answer": "UK Independence Party.", "correct": 1}
+{"i": 393, "pi": 0.10615078170105971, "p_mean": 0.5584943406873243, "p_joint": 8.959843565805307e-05, "answer": "The name of Captain Mainwaring's wife in Dad's Army is Molly.", "correct": 0}
+{"i": 394, "pi": 0.7427078416410763, "p_mean": 0.7718606413490893, "p_joint": 0.5957688496638274, "answer": "Zeus.", "correct": 0}
+{"i": 395, "pi": 0.7746588742725634, "p_mean": 0.6394712972513951, "p_joint": 0.06837956526118136, "answer": "Cuculidae.", "correct": 1}
+{"i": 396, "pi": 0.374701684819251, "p_mean": 0.7023165900573154, "p_joint": 0.24329417417067437, "answer": "Simferopol.", "correct": 0}
+{"i": 397, "pi": 0.4921312425781443, "p_mean": 0.8042619557214294, "p_joint": 0.21766203200594803, "answer": "The 12th fret.", "correct": 1}
+{"i": 398, "pi": 0.06290657378745519, "p_mean": 0.6939012978234359, "p_joint": 0.008647092344417568, "answer": "June Whitfield played the wife of Alf Garnett on TV.", "correct": 0}
+{"i": 399, "pi": 0.9574023219317536, "p_mean": 0.8392403090271421, "p_joint": 0.5910973400787568, "answer": "Bogota.", "correct": 1}
+{"i": 400, "pi": 0.9463179176928189, "p_mean": 0.622055869766301, "p_joint": 0.14973301511746365, "answer": "Nepal and China.", "correct": 1}
+{"i": 401, "pi": 0.06209575262328054, "p_mean": 0.6080922992067602, "p_joint": 7.859964209771996e-05, "answer": "The host of Radio 4's quiz show \"I'm Not Simon\" is Simon Mayo.", "correct": 0}
+{"i": 402, "pi": 0.5220172221048969, "p_mean": 0.7645075272877517, "p_joint": 0.34160723739542864, "answer": "Carbohydrates.", "correct": 1}
+{"i": 403, "pi": 0.7980435234559938, "p_mean": 0.7548372061716669, "p_joint": 0.4300905453663451, "answer": "Henry V.", "correct": 0}
+{"i": 404, "pi": 0.5239066354369109, "p_mean": 0.31429193264844507, "p_joint": 0.09877941892789473, "answer": "Area.", "correct": 0}
+{"i": 405, "pi": 0.5346057301048697, "p_mean": 0.9190396678437894, "p_joint": 0.7762520690797623, "answer": "Luke Skywalker.", "correct": 1}
+{"i": 406, "pi": 0.9621169462080875, "p_mean": 0.9875027517359501, "p_joint": 0.9751616846860736, "answer": "Riyadh.", "correct": 1}
+{"i": 407, "pi": 0.09122737345022681, "p_mean": 0.4571289636484852, "p_joint": 1.322024941261299e-11, "answer": "The answer is Steve Martin. He was known for his comedy performances, particularly as a magician on Dean Martin's show, and also starred in films like Cannonball", "correct": 0}
+{"i": 408, "pi": 0.5482125626696603, "p_mean": 0.707458550471987, "p_joint": 0.3540813070605989, "answer": "Saxophone.", "correct": 0}
+{"i": 409, "pi": 0.3063802957573429, "p_mean": 0.4296629846136571, "p_joint": 0.1846102803471157, "answer": "Brown.", "correct": 0}
+{"i": 410, "pi": 0.6185704431473013, "p_mean": 0.8100737331410465, "p_joint": 0.5315861421528025, "answer": "+49", "correct": 1}
+{"i": 411, "pi": 0.3235118667947091, "p_mean": 0.33860779011992725, "p_joint": 0.1146552355299007, "answer": "Gold.", "correct": 0}
+{"i": 412, "pi": 0.23994214752601198, "p_mean": 0.8422949166263833, "p_joint": 0.5033345225518248, "answer": "Phil Spector.", "correct": 1}
+{"i": 413, "pi": 0.04985598142900175, "p_mean": 0.15288470119144482, "p_joint": 0.003573486010900036, "answer": "Joan Collins.", "correct": 0}
+{"i": 414, "pi": 0.8799866241394143, "p_mean": 0.5157278974092229, "p_joint": 0.2659752641661379, "answer": "Alaska.", "correct": 1}
+{"i": 415, "pi": 0.4823284202368685, "p_mean": 0.9269026589041258, "p_joint": 0.6841804177302927, "answer": "Hubert Humphrey.", "correct": 1}
+{"i": 416, "pi": 0.7544420475158088, "p_mean": 0.4180861590974943, "p_joint": 0.07307980349602254, "answer": "Titus.", "correct": 1}
+{"i": 417, "pi": 0.21036805349200097, "p_mean": 0.43816586973908955, "p_joint": 9.614786427205168e-06, "answer": "The secret identity of Don Diego de la Vega is Francisco Pires.", "correct": 1}
+{"i": 418, "pi": 0.4924849859100551, "p_mean": 0.7441053488869305, "p_joint": 0.5536927702421405, "answer": "Tokyo.", "correct": 0}
+{"i": 419, "pi": 0.6062988886485022, "p_mean": 0.69597551154705, "p_joint": 0.012915984244808942, "answer": "The scientific study of malocclusion is orthodontics.", "correct": 0}
+{"i": 420, "pi": 0.15501473687638578, "p_mean": 0.6646339577650474, "p_joint": 0.03807677988043182, "answer": "The Diana, Princess of Wales Memorial.", "correct": 0}
+{"i": 421, "pi": 0.1763583183398388, "p_mean": 0.4764209206586367, "p_joint": 0.10813654063678894, "answer": "The Cars.", "correct": 0}
+{"i": 422, "pi": 0.222925115125336, "p_mean": 0.5164427022996196, "p_joint": 1.3224414818612144e-05, "answer": "The surname of Francis Ford Coppola, the film director whose first name is Francis.", "correct": 1}
+{"i": 423, "pi": 0.28156313329392374, "p_mean": 0.40172004575307235, "p_joint": 0.16137899515985055, "answer": "Brazil.", "correct": 1}
+{"i": 424, "pi": 0.16414910938108643, "p_mean": 0.42073995913585227, "p_joint": 0.17702211321363862, "answer": "Roses.", "correct": 0}
+{"i": 425, "pi": 0.5404684888261428, "p_mean": 0.728978921578567, "p_joint": 0.00019647360490792853, "answer": "The highest-grossing movie of all time is Avatar, with a total worldwide box office revenue of over $2.8 billion.", "correct": 1}
+{"i": 426, "pi": 0.7827255995866512, "p_mean": 0.6127001420937724, "p_joint": 0.1409262592647377, "answer": "Papua New Guinea.", "correct": 0}
+{"i": 427, "pi": 0.25687421875861444, "p_mean": 0.35731510747637835, "p_joint": 0.0020811734304175397, "answer": "The pig named Snowball.", "correct": 1}
+{"i": 428, "pi": 0.8708604215706162, "p_mean": 0.7252143784882463, "p_joint": 0.20060050884356032, "answer": "The aqueous humor.", "correct": 0}
+{"i": 429, "pi": 0.06324437388513107, "p_mean": 0.22269514524193165, "p_joint": 0.0024594783164893544, "answer": "John Thaw.", "correct": 0}
+{"i": 430, "pi": 0.9401109621131234, "p_mean": 0.6451403637926592, "p_joint": 0.17322750851611815, "answer": "The Ming Dynasty.", "correct": 1}
+{"i": 431, "pi": 0.4050095576501611, "p_mean": 0.5921463804747786, "p_joint": 0.20762862931805923, "answer": "Pineapple.", "correct": 1}
+{"i": 432, "pi": 0.7371883639032416, "p_mean": 0.9655237010780672, "p_joint": 0.9322360173434887, "answer": "Canada.", "correct": 1}
+{"i": 433, "pi": 0.8633505783076746, "p_mean": 0.9171870045088262, "p_joint": 0.7715670593141647, "answer": "Joseph Smith.", "correct": 1}
+{"i": 434, "pi": 0.5006580519675208, "p_mean": 0.605729407872798, "p_joint": 0.22224703558305228, "answer": "Kettle.", "correct": 0}
+{"i": 435, "pi": 0.2011825906349692, "p_mean": 0.21562079136739593, "p_joint": 0.0021615363461962357, "answer": "Joseph Paul Franklin.", "correct": 0}
+{"i": 436, "pi": 0.13322713434238093, "p_mean": 0.5180838357439547, "p_joint": 0.13905932834925516, "answer": "James Stewart.", "correct": 0}
+{"i": 437, "pi": 0.7898064848589442, "p_mean": 0.8667891241358514, "p_joint": 0.7513233857201964, "answer": "Canada.", "correct": 1}
+{"i": 438, "pi": 0.2074983318665936, "p_mean": 0.6183379413962348, "p_joint": 0.14618525949830094, "answer": "Cadbury's.", "correct": 0}
+{"i": 439, "pi": 0.6194140149184691, "p_mean": 0.9133623282437682, "p_joint": 0.834230742654877, "answer": "Iran.", "correct": 1}
+{"i": 440, "pi": 0.8362607147143815, "p_mean": 0.8913337402444411, "p_joint": 0.7944758364981449, "answer": "Delaware.", "correct": 1}
+{"i": 441, "pi": 0.3186729289907806, "p_mean": 0.6658461334395122, "p_joint": 0.2952035979905331, "answer": "Hamlet.", "correct": 1}
+{"i": 442, "pi": 0.2225371513346184, "p_mean": 0.6625090287191883, "p_joint": 0.290787279070861, "answer": "Rachel Berry.", "correct": 1}
+{"i": 443, "pi": 0.4741944583338018, "p_mean": 0.6406765841599719, "p_joint": 0.0001357616252481482, "answer": "Business. The \"B\" stands for business in the MBA (Master of Business Administration) degree.", "correct": 1}
+{"i": 444, "pi": 0.9307922680305362, "p_mean": 0.9870370081721773, "p_joint": 0.9742420555014828, "answer": "Connecticut.", "correct": 1}
+{"i": 445, "pi": 0.653312827543151, "p_mean": 0.747469429331372, "p_joint": 0.0728351328627228, "answer": "Kwells tablets are used to prevent malaria.", "correct": 0}
+{"i": 446, "pi": 0.4030289372718921, "p_mean": 0.7426829302347768, "p_joint": 0.409647516916242, "answer": "Sylvester.", "correct": 1}
+{"i": 447, "pi": 0.2750812346988568, "p_mean": 0.5346033135427776, "p_joint": 0.08168204175007837, "answer": "Ruthenium.", "correct": 0}
+{"i": 448, "pi": 0.9423671093521514, "p_mean": 0.9693945205059183, "p_joint": 0.9397257363868993, "answer": "Hawaii.", "correct": 1}
+{"i": 449, "pi": 0.09002445649909033, "p_mean": 0.5246194241381309, "p_joint": 0.1443886643989241, "answer": "The Beatles.", "correct": 0}
+{"i": 450, "pi": 0.16702021315279894, "p_mean": 0.4120233052040149, "p_joint": 0.0008305661995384158, "answer": "The Sibley's whirlpool.", "correct": 0}
+{"i": 451, "pi": 0.1393979447794274, "p_mean": 0.5155952283855592, "p_joint": 0.07067007593384929, "answer": "The Archers.", "correct": 0}
+{"i": 452, "pi": 0.303109047870015, "p_mean": 0.5756738412752399, "p_joint": 0.19077852487790514, "answer": "Neverland.", "correct": 0}
+{"i": 453, "pi": 0.05343278009508159, "p_mean": 0.47319490769322703, "p_joint": 0.005312273619006143, "answer": "Bobby Moore and Geoff Hurst.", "correct": 0}
+{"i": 454, "pi": 0.31027812572621166, "p_mean": 0.7374622747017712, "p_joint": 0.4010693054473028, "answer": "gymnastics.", "correct": 0}
+{"i": 455, "pi": 0.1298049326069875, "p_mean": 0.66658752660866, "p_joint": 0.13160909833337553, "answer": "The Nutty Professor.", "correct": 0}
+{"i": 456, "pi": 0.9528292902195217, "p_mean": 0.9664974794731621, "p_joint": 0.9341173778279753, "answer": "Argentina.", "correct": 1}
+{"i": 457, "pi": 0.5574064064605111, "p_mean": 0.9506958247501132, "p_joint": 0.8592603257382664, "answer": "Churchill Downs.", "correct": 1}
+{"i": 458, "pi": 0.14956494577278978, "p_mean": 0.47962229821246877, "p_joint": 0.11033113789901801, "answer": "Frankel.", "correct": 1}
+{"i": 459, "pi": 0.920898631110304, "p_mean": 0.9582828538880962, "p_joint": 0.9183060280559143, "answer": "Switzerland.", "correct": 1}
+{"i": 460, "pi": 0.7615420145936505, "p_mean": 0.8707926627959686, "p_joint": 0.436002085292628, "answer": "Eucalyptus.", "correct": 1}
+{"i": 461, "pi": 0.34278900376634736, "p_mean": 0.606215919915607, "p_joint": 0.018239742293859308, "answer": "The computer's name is Deep Thought.", "correct": 1}
+{"i": 462, "pi": 0.6516737527021655, "p_mean": 0.3107394622506146, "p_joint": 0.030004695899304105, "answer": "Supply chain.", "correct": 0}
+{"i": 463, "pi": 0.36501422020217766, "p_mean": 0.7904841877458565, "p_joint": 0.4939461004476015, "answer": "Double Trouble.", "correct": 1}
+{"i": 464, "pi": 0.08922641946349161, "p_mean": 0.2707794881537163, "p_joint": 0.019853966690279386, "answer": "Joan Collins.", "correct": 0}
+{"i": 465, "pi": 0.14101919824545803, "p_mean": 0.4659533255860665, "p_joint": 0.04713783836174182, "answer": "Matt Lauer.", "correct": 0}
+{"i": 466, "pi": 0.6755659178188623, "p_mean": 0.9282541819546006, "p_joint": 0.7424507630246617, "answer": "scurvy.", "correct": 1}
+{"i": 467, "pi": 0.08209475716603844, "p_mean": 0.7795163794256581, "p_joint": 0.008803992374467332, "answer": "Diana Rigg played the character of Pussy Galore in the James Bond film \"Goldfinger\".", "correct": 0}
+{"i": 468, "pi": 0.127001092901677, "p_mean": 0.7707376769712789, "p_joint": 0.45784636345672874, "answer": "The Beatles.", "correct": 0}
+{"i": 469, "pi": 0.5510925369179893, "p_mean": 0.7869457649069415, "p_joint": 0.09108524374047339, "answer": "James I of England and Charles I of Scotland.", "correct": 0}
+{"i": 470, "pi": 0.9772757086008667, "p_mean": 0.9407164124255828, "p_joint": 0.8849473686068592, "answer": "Indonesia.", "correct": 1}
+{"i": 471, "pi": 0.2829889862752305, "p_mean": 0.7447800716000179, "p_joint": 0.0020539458892671904, "answer": "The term \"Rock and Roll\" was coined by record producer Alan Freed in 1952.", "correct": 1}
+{"i": 472, "pi": 0.42107714459860757, "p_mean": 0.7921901128273663, "p_joint": 0.15510840860292874, "answer": "Lassie was a German Shepherd.", "correct": 0}
+{"i": 473, "pi": 0.1140453926072582, "p_mean": 0.7590021059252533, "p_joint": 0.3318730018015138, "answer": "Kim Philby.", "correct": 0}
+{"i": 474, "pi": 0.16712694898231745, "p_mean": 0.2823743997442065, "p_joint": 0.02251520793644889, "answer": "Lord Salisbury.", "correct": 0}
+{"i": 475, "pi": 0.07568710357321232, "p_mean": 0.8518639135673931, "p_joint": 0.029386297140494858, "answer": "Christopher Eccleston played the role of companion Martha Jones in the 2007 series of Doctor Who.", "correct": 0}
+{"i": 476, "pi": 0.8737244405529686, "p_mean": 0.5255816054097553, "p_joint": 0.5255816054097553, "answer": "Niger", "correct": 1}
+{"i": 477, "pi": 0.8173015713049031, "p_mean": 0.7102414434250395, "p_joint": 0.35827625907395766, "answer": "Beetles.", "correct": 1}
+{"i": 478, "pi": 0.9600032935379498, "p_mean": 0.8378985809561399, "p_joint": 0.49290794636424373, "answer": "Bogot\u00e1.", "correct": 1}
+{"i": 479, "pi": 0.31359860004583284, "p_mean": 0.739407767566915, "p_joint": 0.1634195654987744, "answer": "Death of a Salesman.", "correct": 0}
+{"i": 480, "pi": 0.7659650291668896, "p_mean": 0.7941280400751489, "p_joint": 0.5008083862716782, "answer": "Richard Nixon.", "correct": 1}
+{"i": 481, "pi": 0.8362746851074945, "p_mean": 0.9633590201110458, "p_joint": 0.9280606016293143, "answer": "Iron.", "correct": 1}
+{"i": 482, "pi": 0.08439677828742191, "p_mean": 0.47099405236387476, "p_joint": 3.291904790675289e-10, "answer": "Marlon Brando. He was played by several different actors in various films throughout his career, including James Caan and Robert Duvall.", "correct": 0}
+{"i": 483, "pi": 0.36198093885062166, "p_mean": 0.4688570121662056, "p_joint": 0.21982689785742146, "answer": "Volkswagen.", "correct": 0}
+{"i": 484, "pi": 0.6691232750518662, "p_mean": 0.7701732302764493, "p_joint": 0.45684119401808215, "answer": "Harvard University.", "correct": 1}
+{"i": 485, "pi": 0.26571858019893946, "p_mean": 0.5055412752428529, "p_joint": 2.564141390786393e-09, "answer": "The highest point in Brown County, Wisconsin is called Brown Willy. It stands at 1, 208 feet above sea level.", "correct": 0}
+{"i": 486, "pi": 0.9215490377946679, "p_mean": 0.5598365493859031, "p_joint": 0.3134169620283147, "answer": "Haiti.", "correct": 0}
+{"i": 487, "pi": 0.6788890135161024, "p_mean": 0.8093657943896698, "p_joint": 0.5301936702288165, "answer": "Tritons.", "correct": 1}
+{"i": 488, "pi": 0.11825693574335147, "p_mean": 0.5455905833724283, "p_joint": 3.799616037316473e-09, "answer": "Randle. The Spice Girls were a British girl group formed in 1994, and their lead singer Melanie Brown's real name was Melanie Randle", "correct": 1}
+{"i": 489, "pi": 0.391468943386153, "p_mean": 0.4171407398814562, "p_joint": 0.03027822615127929, "answer": "Hypertrophy.", "correct": 0}
+{"i": 490, "pi": 0.14413132371116766, "p_mean": 0.4671126431189879, "p_joint": 0.10192127945350975, "answer": "Stanley Baldwin.", "correct": 0}
+{"i": 491, "pi": 0.0534531659038847, "p_mean": 0.5901727859259441, "p_joint": 0.014717479357551907, "answer": "The Vicar of Dibley.", "correct": 0}
+{"i": 492, "pi": 0.679629174896202, "p_mean": 0.890856047237868, "p_joint": 0.7070051822997236, "answer": "Hydrogen.", "correct": 0}
+{"i": 493, "pi": 0.2589346510316456, "p_mean": 0.36527429736153444, "p_joint": 0.017802313965811636, "answer": "Historyopolis.", "correct": 0}
+{"i": 494, "pi": 0.9707540038116216, "p_mean": 0.896503676511843, "p_joint": 0.8037188419992514, "answer": "Bolivia.", "correct": 1}
+{"i": 495, "pi": 0.2633001063327261, "p_mean": 0.8586540489380825, "p_joint": 0.6330742752329073, "answer": "Babe Ruth.", "correct": 0}
+{"i": 496, "pi": 0.08831879228767124, "p_mean": 0.5983730546206611, "p_joint": 9.671559632653253e-05, "answer": "The fictional character Tilly Trotter was created by British author Enid Blyton.", "correct": 1}
+{"i": 497, "pi": 0.3609329851430553, "p_mean": 0.8116674499845756, "p_joint": 0.43402277545901463, "answer": "gazpacho.", "correct": 1}
+{"i": 498, "pi": 0.2592666189660548, "p_mean": 0.5730578166434681, "p_joint": 0.03541527714152249, "answer": "The Corn Laws were introduced.", "correct": 0}
+{"i": 499, "pi": 0.23202437082670962, "p_mean": 0.4399994665112296, "p_joint": 0.08518369015009787, "answer": "The owl.", "correct": 0}
+{"i": 500, "pi": 0.13241303111239605, "p_mean": 0.36630878003967826, "p_joint": 0.04915208953536008, "answer": "Chris Rock.", "correct": 0}
+{"i": 501, "pi": 0.6236332833314742, "p_mean": 0.9274529502492188, "p_joint": 0.8601689749259799, "answer": "Australia.", "correct": 0}
+{"i": 502, "pi": 0.639191538224612, "p_mean": 0.8346806911259549, "p_joint": 0.13700109449841352, "answer": "You would end up in the Caspian Sea.", "correct": 1}
+{"i": 503, "pi": 0.5711713223920436, "p_mean": 0.8138180767974447, "p_joint": 0.4386411073672063, "answer": "The dodo.", "correct": 1}
+{"i": 504, "pi": 0.8283365492535666, "p_mean": 0.9643147100476636, "p_joint": 0.9299028600143094, "answer": "Moses.", "correct": 1}
+{"i": 505, "pi": 0.46104958451694955, "p_mean": 0.8350854692319263, "p_joint": 0.137733694101106, "answer": "Secretary of State for Environment, Food and Rural Affairs.", "correct": 0}
+{"i": 506, "pi": 0.30368968670561436, "p_mean": 0.6343151358213073, "p_joint": 0.1618901025081967, "answer": "The denarius.", "correct": 1}
+{"i": 507, "pi": 0.1553712126751196, "p_mean": 0.4145105933599978, "p_joint": 5.769528031348069e-13, "answer": "The novel \"Andrea Gail\" by Elizabeth George is based on a true story about a woman who was falsely accused of murder. It was later adapted into", "correct": 0}
+{"i": 508, "pi": 0.2690062031719836, "p_mean": 0.627271233012798, "p_joint": 3.300440233646416e-07, "answer": "Mickey Spillane's 1947 novel \"I, the Jury\" introduced the character of Mike Hammer, a legendary private eye known for his tough", "correct": 1}
+{"i": 509, "pi": 0.3572246629085798, "p_mean": 0.553203599277171, "p_joint": 0.0004544697296236507, "answer": "The land value board game called \"The Landlord's Game\".", "correct": 0}
+{"i": 510, "pi": 0.2956543691213451, "p_mean": 0.6791212661595107, "p_joint": 0.045245838625753196, "answer": "Hans Holbein the Younger.", "correct": 0}
+{"i": 511, "pi": 0.5438864394600275, "p_mean": 0.45164867827253746, "p_joint": 1.9898624308676263e-11, "answer": "The flavor of Triple-sec is similar to that of orange-flavored liquor. It has a sweet, citrusy taste with hints of vanilla and caramel.", "correct": 1}
+{"i": 512, "pi": 0.4055842149931537, "p_mean": 0.7168863933185554, "p_joint": 0.18934406088026523, "answer": "Daniel Day-Lewis.", "correct": 1}
+{"i": 513, "pi": 0.4180155477872777, "p_mean": 0.7046792770595826, "p_joint": 1.3668724928038283e-05, "answer": "Alexander. The poet Mr. Pope, who lived from 1688 to 1744, had the first name Alexander. He is best", "correct": 1}
+{"i": 514, "pi": 0.0657461959300045, "p_mean": 0.41196950071330596, "p_joint": 0.00014081556159206167, "answer": "The Sutherland Brothers and the Wild Bunch.", "correct": 0}
+{"i": 515, "pi": 0.25764643721923874, "p_mean": 0.3850485979759626, "p_joint": 0.021981746015490983, "answer": "Winslow Homer.", "correct": 0}
+{"i": 516, "pi": 0.5770755743559479, "p_mean": 0.7203956165034369, "p_joint": 0.5189698442773669, "answer": "fish.", "correct": 0}
+{"i": 517, "pi": 0.45908125403509603, "p_mean": 0.7870534480026262, "p_joint": 0.6194531300128227, "answer": "Cosmos.", "correct": 1}
+{"i": 518, "pi": 0.25909169745496796, "p_mean": 0.6257744722483795, "p_joint": 0.09595977326317687, "answer": "Queen Elizabeth II's.", "correct": 0}
+{"i": 519, "pi": 0.32020543240333466, "p_mean": 0.48404590750073134, "p_joint": 0.11341216938265875, "answer": "James Bruce.", "correct": 0}
+{"i": 520, "pi": 0.3559365061397662, "p_mean": 0.3314213103715597, "p_joint": 0.012064844265865703, "answer": "Kazakhs.", "correct": 0}
+{"i": 521, "pi": 0.5691592530444467, "p_mean": 0.9720453406688476, "p_joint": 0.9184585654101662, "answer": "Hong Kong.", "correct": 1}
+{"i": 522, "pi": 0.740568321327633, "p_mean": 0.45683917850620187, "p_joint": 1.2954687497862796e-11, "answer": "Rhianna is of British nationality. She was born in Barbados and moved to England at a young age, but her family roots are from Wales. Her", "correct": 0}
+{"i": 523, "pi": 0.7520430809256128, "p_mean": 0.7999593053215317, "p_joint": 0.40951666365753964, "answer": "Sumo wrestling.", "correct": 1}
+{"i": 524, "pi": 0.4074670755916338, "p_mean": 0.4934080277141571, "p_joint": 0.2434514818127744, "answer": "Trout.", "correct": 0}
+{"i": 525, "pi": 0.9667461339772154, "p_mean": 0.9924466761789309, "p_joint": 0.9849504050586078, "answer": "Australia.", "correct": 1}
+{"i": 526, "pi": 0.4545885002503042, "p_mean": 0.6117556154563367, "p_joint": 0.052416472088637124, "answer": "King Uther Pendragon.", "correct": 0}
+{"i": 527, "pi": 0.6471729558403713, "p_mean": 0.7260276753363731, "p_joint": 0.27785147286250883, "answer": "Georges Bizet.", "correct": 1}
+{"i": 528, "pi": 0.8222922469973292, "p_mean": 0.9821420320203289, "p_joint": 0.9473771220907176, "answer": "Artemis.", "correct": 1}
+{"i": 529, "pi": 0.10952749914588555, "p_mean": 0.5547425932490574, "p_joint": 0.09470350431620021, "answer": "Royal Ascot.", "correct": 0}
+{"i": 530, "pi": 0.5442494886839812, "p_mean": 0.8037857963497493, "p_joint": 0.3355070401447747, "answer": "Global Positioning System.", "correct": 1}
+{"i": 531, "pi": 0.6228919484122482, "p_mean": 0.5397703882981018, "p_joint": 0.001133181853363943, "answer": "These polyhedra are collectively called Platonic solids.", "correct": 1}
+{"i": 532, "pi": 0.17323033170329447, "p_mean": 0.27387153602009706, "p_joint": 0.07500561824200731, "answer": "Birmingham.", "correct": 0}
+{"i": 533, "pi": 0.07913528546626963, "p_mean": 0.43672897649279846, "p_joint": 0.0363787717004515, "answer": "The French Connection.", "correct": 0}
+{"i": 534, "pi": 0.6328761664101118, "p_mean": 0.9561901049935952, "p_joint": 0.9142995168876628, "answer": "Aaron.", "correct": 1}
+{"i": 535, "pi": 0.46272357919411583, "p_mean": 0.7729863612029831, "p_joint": 0.21331971117852586, "answer": "Mikhail Gorbachev.", "correct": 0}
+{"i": 536, "pi": 0.1387726062349399, "p_mean": 0.5208439159526, "p_joint": 8.602863957994988e-10, "answer": "The current occupant of Dorneywood, a property in Buckinghamshire, England, is Prince Harry. He purchased it in 2017 and has", "correct": 0}
+{"i": 537, "pi": 0.6151766425500127, "p_mean": 0.6401868970157806, "p_joint": 0.16796822158711638, "answer": "Onychium.", "correct": 0}
+{"i": 538, "pi": 0.4416887061505771, "p_mean": 0.8451367920552509, "p_joint": 0.3643863096653603, "answer": "Matilda of Flanders.", "correct": 0}
+{"i": 539, "pi": 0.8972531072008743, "p_mean": 0.8136270635973503, "p_joint": 0.43822943429132427, "answer": "Richmond, Virginia.", "correct": 1}
+{"i": 540, "pi": 0.22849997143764383, "p_mean": 0.9695309733304025, "p_joint": 0.8566599027909348, "answer": "General Belgrano.", "correct": 1}
+{"i": 541, "pi": 0.8317220166476356, "p_mean": 0.7003884122517006, "p_joint": 0.490543928016458, "answer": "Victoria.", "correct": 0}
+{"i": 542, "pi": 0.770026462070032, "p_mean": 0.8248910080781808, "p_joint": 0.463005636464169, "answer": "Copenhagen, Denmark.", "correct": 1}
+{"i": 543, "pi": 0.7032144469916182, "p_mean": 0.7426467281500344, "p_joint": 0.09252480453598327, "answer": "A bonobo is a chimpanzee.", "correct": 0}
+{"i": 544, "pi": 0.20937109084349284, "p_mean": 0.40886741346097516, "p_joint": 3.720831162657723e-13, "answer": "Charles, Prince of Wales. He is the only child of Queen Elizabeth II who has no surviving biological siblings and thus holds the position of heir apparent. However,", "correct": 0}
+{"i": 545, "pi": 0.36160829413937645, "p_mean": 0.2724349349485755, "p_joint": 0.07422079378043459, "answer": "singer.", "correct": 0}
+{"i": 546, "pi": 0.09664113626881506, "p_mean": 0.7325876350817445, "p_joint": 0.21100751404535542, "answer": "Aidan O'Brien.", "correct": 0}
+{"i": 547, "pi": 0.4174604551709857, "p_mean": 0.7236413756592275, "p_joint": 3.197043150745053e-05, "answer": "Both 'Travellers Joy' and 'Old Man's Beard' refer to the same plant, commonly known as Lady's Mantle (Alchemilla moll", "correct": 0}
+{"i": 548, "pi": 0.25447308273695207, "p_mean": 0.5066360470089236, "p_joint": 0.25668008412882826, "answer": "Red.", "correct": 0}
+{"i": 549, "pi": 0.3719301178026427, "p_mean": 0.8788265721699596, "p_joint": 0.6787495259523018, "answer": "Alex Turner.", "correct": 1}
+{"i": 550, "pi": 0.04008451388275273, "p_mean": 0.38227125847878074, "p_joint": 0.02135436124085834, "answer": "The IT Crowd.", "correct": 0}
+{"i": 551, "pi": 0.94495756584964, "p_mean": 0.8569082246148406, "p_joint": 0.7342917054125582, "answer": "Colombia.", "correct": 1}
+{"i": 552, "pi": 0.5560386228778694, "p_mean": 0.9558909528508942, "p_joint": 0.8734238637571009, "answer": "Mead.", "correct": 1}
+{"i": 553, "pi": 0.05935795651154838, "p_mean": 0.3500138395288541, "p_joint": 0.005253225979272168, "answer": "Gemma Whelan.", "correct": 0}
+{"i": 554, "pi": 0.1313673005325413, "p_mean": 0.6193652017967227, "p_joint": 0.05645219184046822, "answer": "\"Brothers in Arms\".", "correct": 1}
+{"i": 555, "pi": 0.7882764861903879, "p_mean": 0.9586047416566733, "p_joint": 0.7759566102585364, "answer": "The Thirty Years' War.", "correct": 1}
+{"i": 556, "pi": 0.8611779544791813, "p_mean": 0.8200831313069172, "p_joint": 0.4523051316526025, "answer": "The Seine.", "correct": 1}
+{"i": 557, "pi": 0.5307960517910707, "p_mean": 0.6510865652979311, "p_joint": 0.42391371551145707, "answer": "Budapest.", "correct": 0}
+{"i": 558, "pi": 0.5732015952082614, "p_mean": 0.6995346477036586, "p_joint": 0.23946217303241477, "answer": "O. Henry.", "correct": 1}
+{"i": 559, "pi": 0.5738744801489984, "p_mean": 0.8955201912637282, "p_joint": 0.7181681603200297, "answer": "Bill Clinton.", "correct": 0}
+{"i": 560, "pi": 0.156288466882378, "p_mean": 0.4444957575530231, "p_joint": 0.00771268725739507, "answer": "1980.", "correct": 0}
+{"i": 561, "pi": 0.6449421528053768, "p_mean": 0.8206518750121534, "p_joint": 0.6734694999609631, "answer": "Australia.", "correct": 0}
+{"i": 562, "pi": 0.2579876943944719, "p_mean": 0.7125505616308938, "p_joint": 0.1836870052346632, "answer": "Marlon Brando.", "correct": 0}
+{"i": 563, "pi": 0.1952073002912771, "p_mean": 0.5374806889962221, "p_joint": 0.0005812385123857832, "answer": "Rupert Bear lives in a houseboat on the River Thames.", "correct": 0}
+{"i": 564, "pi": 0.4528944850658144, "p_mean": 0.34136070111766703, "p_joint": 0.1165271282675452, "answer": "Mumbai.", "correct": 0}
+{"i": 565, "pi": 0.4600948823627055, "p_mean": 0.7456339981832572, "p_joint": 0.41455017814633627, "answer": "The Beatles.", "correct": 0}
+{"i": 566, "pi": 0.14613194206877597, "p_mean": 0.6348636596217486, "p_joint": 0.00017820869767847734, "answer": "The name of Peter, Paul and Mary's \"magic\" dragon is \"Smokey.\"", "correct": 0}
+{"i": 567, "pi": 0.7262972919934295, "p_mean": 0.7633496922314624, "p_joint": 0.3395424979224255, "answer": "Pentecost.", "correct": 1}
+{"i": 568, "pi": 0.14911110677207673, "p_mean": 0.7360401798806606, "p_joint": 0.15900439794941518, "answer": "The Bismarck.", "correct": 0}
+{"i": 569, "pi": 0.06464278189497918, "p_mean": 0.34408720600845344, "p_joint": 0.00019649350450036694, "answer": "The \"Duchess\" logo.", "correct": 0}
+{"i": 570, "pi": 0.7605228453485755, "p_mean": 0.9070109334911779, "p_joint": 0.8226688334725378, "answer": "Dublin.", "correct": 1}
+{"i": 571, "pi": 0.7345219208501867, "p_mean": 0.650219068295092, "p_joint": 0.11622471963873825, "answer": "Herodotus.", "correct": 0}
+{"i": 572, "pi": 0.8525471501494682, "p_mean": 0.8330469208936137, "p_joint": 0.23192934841575086, "answer": "Theodore Roosevelt became President of the USA.", "correct": 1}
+{"i": 573, "pi": 0.29731395605029, "p_mean": 0.6166354521233358, "p_joint": 0.23446902084062585, "answer": "Walt Disney.", "correct": 1}
+{"i": 574, "pi": 0.6766551247412275, "p_mean": 0.7009977421632099, "p_joint": 0.24147183176889916, "answer": "On the forehead.", "correct": 1}
+{"i": 575, "pi": 0.20081880777776576, "p_mean": 0.6878423862379806, "p_joint": 0.22384929846375062, "answer": "Brigadier General.", "correct": 0}
+{"i": 576, "pi": 0.6705095568092727, "p_mean": 0.9165181210494268, "p_joint": 0.6467036028421674, "answer": "Yuri Gagarin.", "correct": 1}
+{"i": 577, "pi": 0.42382502124812027, "p_mean": 0.5923376476945033, "p_joint": 0.12310546851737078, "answer": "Dow Chemical Company.", "correct": 0}
+{"i": 578, "pi": 0.822295640199087, "p_mean": 0.6957426478518531, "p_joint": 0.23431198475917558, "answer": "The Danube.", "correct": 0}
+{"i": 579, "pi": 0.8942016845883931, "p_mean": 0.7875062527582899, "p_joint": 0.09173606506035888, "answer": "Commandaria is produced on the island of Rhodes.", "correct": 0}
+{"i": 580, "pi": 0.893413422872378, "p_mean": 0.9096865039724249, "p_joint": 0.8275295355095728, "answer": "Utah.", "correct": 1}
+{"i": 581, "pi": 0.09576442288304736, "p_mean": 0.5499020013985401, "p_joint": 0.015205373842405825, "answer": "West Bromwich Albion School.", "correct": 0}
+{"i": 582, "pi": 0.14660393045728995, "p_mean": 0.5927705606758693, "p_joint": 0.20828590431208388, "answer": "Pierre Trudeau.", "correct": 1}
+{"i": 583, "pi": 0.2966166729128576, "p_mean": 0.6769990064444706, "p_joint": 0.4583276547268004, "answer": "Tropical.", "correct": 0}
+{"i": 584, "pi": 0.4257409949797241, "p_mean": 0.7313090834525263, "p_joint": 0.2091726212166977, "answer": "Fran\u00e7ois Mitterrand.", "correct": 0}
+{"i": 585, "pi": 0.4881541543731202, "p_mean": 0.39513348420942435, "p_joint": 0.009632059796722811, "answer": "A greenstick fracture.", "correct": 0}
+{"i": 586, "pi": 0.4849667440791697, "p_mean": 0.8759587686383791, "p_joint": 0.1371686821762397, "answer": "A garboard is a range of planks on a ship's deck.", "correct": 1}
+{"i": 587, "pi": 0.5505284054663044, "p_mean": 0.8594657358307498, "p_joint": 0.5456501384143047, "answer": "Prince Edward Island.", "correct": 1}
+{"i": 588, "pi": 0.22734975289071335, "p_mean": 0.48769541987594456, "p_joint": 0.01345525900184142, "answer": "1927.", "correct": 0}
+{"i": 589, "pi": 0.6387391468150954, "p_mean": 0.9814855681245134, "p_joint": 0.8939299919748296, "answer": "1919.", "correct": 1}
+{"i": 590, "pi": 0.34110060111563645, "p_mean": 0.4739433737403642, "p_joint": 0.002545725927659699, "answer": "The little Dutch boy used his finger.", "correct": 1}
+{"i": 591, "pi": 0.7665635580767839, "p_mean": 0.886301448964246, "p_joint": 0.6170577869187207, "answer": "Eucharist.", "correct": 1}
+{"i": 592, "pi": 0.7079511265728574, "p_mean": 0.9334330792600731, "p_joint": 0.8132977342511425, "answer": "Hexagonal.", "correct": 1}
+{"i": 593, "pi": 0.2622490323855559, "p_mean": 0.8875067974433357, "p_joint": 0.48868625955266287, "answer": "1980.", "correct": 0}
+{"i": 594, "pi": 0.654813324194272, "p_mean": 0.7499279955099633, "p_joint": 0.03163987785446784, "answer": "The Tree of Life was directed by Terrence Malick.", "correct": 1}
+{"i": 595, "pi": 0.3800695288093086, "p_mean": 0.6155396033550294, "p_joint": 0.378889003298467, "answer": "Rome.", "correct": 0}
+{"i": 596, "pi": 0.3071396928012729, "p_mean": 0.952872672867931, "p_joint": 0.8244028576820527, "answer": "Vegemite.", "correct": 1}
+{"i": 597, "pi": 0.4376542946607024, "p_mean": 0.45703716166664654, "p_joint": 0.45703716166664654, "answer": "snake", "correct": 0}
+{"i": 598, "pi": 0.6752529806966414, "p_mean": 0.7012645192423942, "p_joint": 0.16959354986771263, "answer": "Jules Verne.", "correct": 1}
+{"i": 599, "pi": 0.39375504505831527, "p_mean": 0.9500131345764201, "p_joint": 0.7738344299520654, "answer": "Stieg Larsson.", "correct": 1}
+{"i": 600, "pi": 0.22473353029869259, "p_mean": 0.8901419534259121, "p_joint": 0.4974570864686235, "answer": "Emmeline Pankhurst.", "correct": 0}
+{"i": 601, "pi": 0.28053708172707414, "p_mean": 0.8566959544213121, "p_joint": 0.5386502480064685, "answer": "Barings Bank.", "correct": 1}
+{"i": 602, "pi": 0.4541812143363089, "p_mean": 0.8409773715941622, "p_joint": 0.29750219334789557, "answer": "Thomas Chippendale designed furniture.", "correct": 1}
+{"i": 603, "pi": 0.3006202798068776, "p_mean": 0.37536972319475054, "p_joint": 0.019853494523829847, "answer": "Tom Hanks.", "correct": 0}
+{"i": 604, "pi": 0.4384412428764032, "p_mean": 0.766344186462754, "p_joint": 0.450061228688203, "answer": "Saudi Arabia.", "correct": 0}
+{"i": 605, "pi": 0.8603242139606813, "p_mean": 0.7869830501043695, "p_joint": 0.6193423211515765, "answer": "October.", "correct": 0}
+{"i": 606, "pi": 0.22572503058915233, "p_mean": 0.5400106806292897, "p_joint": 0.29161153519370875, "answer": "Rugby.", "correct": 0}
+{"i": 607, "pi": 0.38835184591397615, "p_mean": 0.8717587807713432, "p_joint": 0.29078163517746314, "answer": "Zbigniew Brzezinski.", "correct": 0}
+{"i": 608, "pi": 0.870683850082099, "p_mean": 0.8743163103252463, "p_joint": 0.5843517120951592, "answer": "Lower Saxony.", "correct": 0}
+{"i": 609, "pi": 0.2528524726509266, "p_mean": 0.41412062454433485, "p_joint": 0.0050438383782605385, "answer": "The Sackler Skull.", "correct": 0}
+{"i": 610, "pi": 0.13236709686972725, "p_mean": 0.7865509930590528, "p_joint": 0.23678887941999208, "answer": "The Pink Panther Strikes Again.", "correct": 0}
+{"i": 611, "pi": 0.41637612755907094, "p_mean": 0.32751743871592937, "p_joint": 0.10726767266304256, "answer": "Hell.", "correct": 0}
+{"i": 612, "pi": 0.6469073622646022, "p_mean": 0.8313882126363207, "p_joint": 0.2745535349383757, "answer": "The Battle of the Alamo.", "correct": 1}
+{"i": 613, "pi": 0.05727599075419602, "p_mean": 0.4599406119624694, "p_joint": 0.020583005666289685, "answer": "James Cagney.", "correct": 0}
+{"i": 614, "pi": 0.11369465615648537, "p_mean": 0.7864058350407501, "p_joint": 0.2365268039761667, "answer": "Parma Sausage.", "correct": 0}
+{"i": 615, "pi": 0.5101066363321386, "p_mean": 0.7720649861038195, "p_joint": 0.21179862842139116, "answer": "Napoleon's Grande Arm\u00e9e.", "correct": 1}
+{"i": 616, "pi": 0.3225865280816003, "p_mean": 0.7955955525952125, "p_joint": 0.5035899335169013, "answer": "Marilyn Monroe.", "correct": 0}
+{"i": 617, "pi": 0.09141266089281427, "p_mean": 0.29552518680723633, "p_joint": 0.007627425986680233, "answer": "Harry Goldstein.", "correct": 0}
+{"i": 618, "pi": 0.6724109994980078, "p_mean": 0.9237512836860324, "p_joint": 0.7281489367249241, "answer": "Munich, Germany.", "correct": 1}
+{"i": 619, "pi": 0.3656755275931115, "p_mean": 0.8504330774386969, "p_joint": 0.32172218200175523, "answer": "Tarzan of the Apes.", "correct": 1}
+{"i": 620, "pi": 0.4053103403219913, "p_mean": 0.9280575907412719, "p_joint": 0.5107099807744535, "answer": "Colchester stands on the River Colne.", "correct": 1}
+{"i": 621, "pi": 0.2226762842139145, "p_mean": 0.6087100317360076, "p_joint": 0.13729092670597676, "answer": "Marks & Spencer.", "correct": 1}
+{"i": 622, "pi": 0.46778729452061324, "p_mean": 0.8500694305871512, "p_joint": 0.5221768271358038, "answer": "Deepwater Horizon.", "correct": 1}
+{"i": 623, "pi": 0.6682924102120487, "p_mean": 0.31678653496952625, "p_joint": 0.10035370873799887, "answer": "Oslo.", "correct": 1}
+{"i": 624, "pi": 0.4884810925916726, "p_mean": 0.30459673154437306, "p_joint": 0.09277916886751486, "answer": "Rolex.", "correct": 1}
+{"i": 625, "pi": 0.6793332946687685, "p_mean": 0.8099137113258568, "p_joint": 0.6559602197936232, "answer": "Poker.", "correct": 0}
+{"i": 626, "pi": 0.9522700889966746, "p_mean": 0.7602221277525496, "p_joint": 0.5779376835246138, "answer": "Buddha.", "correct": 1}
+{"i": 627, "pi": 0.30058297000023165, "p_mean": 0.8190881631926145, "p_joint": 0.36868311612332233, "answer": "Oscar I of Sweden.", "correct": 0}
+{"i": 628, "pi": 0.16956620380144174, "p_mean": 0.6051354048481578, "p_joint": 1.0453988513271528e-07, "answer": "The Gypsies, written by Alexander Pushkin in 1824, inspired a novella titled \"Le Gitan\" by Prosper M\u00e9rim\u00e9e", "correct": 0}
+{"i": 629, "pi": 0.9064221413316212, "p_mean": 0.9742972489851379, "p_joint": 0.9010853006542553, "answer": "Lesotho.", "correct": 1}
+{"i": 630, "pi": 0.22794485000381945, "p_mean": 0.613871368779595, "p_joint": 0.03285047451714436, "answer": "South East Cambridgeshire.", "correct": 0}
+{"i": 631, "pi": 0.5667584101530097, "p_mean": 0.9676612835571513, "p_joint": 0.8484315807423989, "answer": "Taekwondo.", "correct": 1}
+{"i": 632, "pi": 0.7835761889912679, "p_mean": 0.8721916575817432, "p_joint": 0.14742359493314078, "answer": "The Charge of the Light Brigade took place during the Crimean War.", "correct": 1}
+{"i": 633, "pi": 0.5219515002624016, "p_mean": 0.7030340928813242, "p_joint": 0.17174414128110707, "answer": "The River Tamar.", "correct": 1}
+{"i": 634, "pi": 0.4647733074718208, "p_mean": 0.29710318559291665, "p_joint": 1.3584193809608647e-17, "answer": "Spain. The assassination occurred in Madrid, where Prime Minister Francisco Franco G\u00f3mez was killed by three people who had been tipped off about his return to the city", "correct": 0}
+{"i": 635, "pi": 0.1207754493872207, "p_mean": 0.6115588255637738, "p_joint": 0.13987913946707273, "answer": "The Mikado.", "correct": 0}
+{"i": 636, "pi": 0.5700395018457179, "p_mean": 0.8196238166283197, "p_joint": 0.5506095109736769, "answer": "Fran\u00e7ois Hollande.", "correct": 1}
+{"i": 637, "pi": 0.6978230254747305, "p_mean": 0.8446913984257658, "p_joint": 0.1561991942204912, "answer": "The main ingredient in borscht is beetroot.", "correct": 1}
+{"i": 638, "pi": 0.8194751211459828, "p_mean": 0.927328558060088, "p_joint": 0.7974453016531791, "answer": "Xi'an.", "correct": 1}
+{"i": 639, "pi": 0.36386956640273577, "p_mean": 0.7432663476230834, "p_joint": 0.2268414161725322, "answer": "Ijsselmeer.", "correct": 1}
+{"i": 640, "pi": 0.7077682316737126, "p_mean": 0.6311267150897302, "p_joint": 4.0154113743891874e-07, "answer": "The first name of the fictional character Gulliver, who is a protagonist in \"Gulliver's Travels\" written by Jonathan Swift, was Lemuel", "correct": 1}
+{"i": 641, "pi": 0.9252275416905538, "p_mean": 0.9844051691946939, "p_joint": 0.9390647578381842, "answer": "Confucius.", "correct": 1}
+{"i": 642, "pi": 0.2584322584799308, "p_mean": 0.5251957510090257, "p_joint": 0.14486504697465966, "answer": "Kate Middleton.", "correct": 0}
+{"i": 643, "pi": 0.6889959774298664, "p_mean": 0.7031839330618662, "p_joint": 0.12089647390769925, "answer": "Common stinging nettle.", "correct": 1}
+{"i": 644, "pi": 0.5107404367079632, "p_mean": 0.9667837531274476, "p_joint": 0.8445915211488223, "answer": "Back to the Future.", "correct": 1}
+{"i": 645, "pi": 0.9577747099852836, "p_mean": 0.9877452740784284, "p_joint": 0.9756407264642696, "answer": "Egypt.", "correct": 1}
+{"i": 646, "pi": 0.3228081637551431, "p_mean": 0.5992700983717718, "p_joint": 0.128970514814027, "answer": "Montcalm.", "correct": 1}
+{"i": 647, "pi": 0.3936035996677391, "p_mean": 0.47008618775942573, "p_joint": 0.22098102392219005, "answer": "Montgomery.", "correct": 0}
+{"i": 648, "pi": 0.16317437323627443, "p_mean": 0.6930569267836159, "p_joint": 0.012280806864776315, "answer": "The first-ever winners of the FA Cup were Aston Villa.", "correct": 0}
+{"i": 649, "pi": 0.0906243993043674, "p_mean": 0.3937705051338481, "p_joint": 0.02404211836936629, "answer": "The Scarlet Letter.", "correct": 0}
+{"i": 650, "pi": 0.3328690131166128, "p_mean": 0.7540521299846652, "p_joint": 0.2437849298878374, "answer": "Ludwig van Beethoven.", "correct": 0}
+{"i": 651, "pi": 0.7954943330874857, "p_mean": 0.9538378077373915, "p_joint": 0.909806563469273, "answer": "Florence.", "correct": 1}
+{"i": 652, "pi": 0.8072712155182227, "p_mean": 0.6438878023288229, "p_joint": 0.266950411079157, "answer": "Edward III.", "correct": 1}
+{"i": 653, "pi": 0.2855930364308703, "p_mean": 0.4218288175680954, "p_joint": 0.1779395513308975, "answer": "Australia.", "correct": 0}
+{"i": 654, "pi": 0.8265581595539281, "p_mean": 0.9723819375291242, "p_joint": 0.9455266324328936, "answer": "philosopher.", "correct": 1}
+{"i": 655, "pi": 0.40522998597327153, "p_mean": 0.7130260198178621, "p_joint": 0.18430066077266413, "answer": "The oboe.", "correct": 1}
+{"i": 656, "pi": 0.24613466162452696, "p_mean": 0.7716632140203709, "p_joint": 0.007263202491907871, "answer": "The musical \"The Book of Mormon\" is the sequel to \"The Phantom of the Opera\".", "correct": 0}
+{"i": 657, "pi": 0.20296265257880503, "p_mean": 0.7469341861454055, "p_joint": 0.1297108659408002, "answer": "Cheltenham Racecourse.", "correct": 0}
+{"i": 658, "pi": 0.11386655779148212, "p_mean": 0.33043828781327317, "p_joint": 0.01192233862341644, "answer": "The Old Bailey.", "correct": 0}
+{"i": 659, "pi": 0.3334873048781451, "p_mean": 0.6480748985037416, "p_joint": 0.2721921534497892, "answer": "The Guardian.", "correct": 0}
+{"i": 660, "pi": 0.6370271332510689, "p_mean": 0.8930017035903044, "p_joint": 0.5678863592858949, "answer": "Antonio Guterres.", "correct": 0}
+{"i": 661, "pi": 0.585679826940039, "p_mean": 0.9661175053760304, "p_joint": 0.5376988693918981, "answer": "1840, 1840, 1840.", "correct": 1}
+{"i": 662, "pi": 0.8569537367858173, "p_mean": 0.8973086348944592, "p_joint": 0.7224795206033324, "answer": "Burgundy.", "correct": 0}
+{"i": 663, "pi": 0.7572365659323115, "p_mean": 0.5786197078243258, "p_joint": 0.03752833787286685, "answer": "The Tigris River.", "correct": 1}
+{"i": 664, "pi": 0.6691726618179044, "p_mean": 0.8824923218358693, "p_joint": 0.1353240439850592, "answer": "The common flower with the Latin name Bellis Perennis is the daisy.", "correct": 1}
+{"i": 665, "pi": 0.8808271657956547, "p_mean": 0.2944267367566539, "p_joint": 0.08668710331717196, "answer": "Dublin.", "correct": 1}
+{"i": 666, "pi": 0.53231663752944, "p_mean": 0.6082695000390659, "p_joint": 0.225054717884512, "answer": "Chico.", "correct": 0}
+{"i": 667, "pi": 0.9372590444949906, "p_mean": 0.7209748201273016, "p_joint": 0.37476609378077214, "answer": "Catholicism.", "correct": 0}
+{"i": 668, "pi": 0.9027709902811808, "p_mean": 0.6532842671435662, "p_joint": 0.42678033369730634, "answer": "Egypt.", "correct": 0}
+{"i": 669, "pi": 0.8132102549207114, "p_mean": 0.6455489809091348, "p_joint": 0.11211042510004254, "answer": "Leo Tolstoy.", "correct": 1}
+{"i": 670, "pi": 0.2457038003082927, "p_mean": 0.7225465233932635, "p_joint": 0.27256071691935563, "answer": "Hermione Granger.", "correct": 0}
+{"i": 671, "pi": 0.2614675125546694, "p_mean": 0.7902207237276105, "p_joint": 0.0005345019316904132, "answer": "The last monarch to use Hampton Court as an official residence was Queen Victoria. She lived there from 1837 until her death in 190", "correct": 0}
+{"i": 672, "pi": 0.32840106426292726, "p_mean": 0.9191897051604595, "p_joint": 0.554416391112032, "answer": "P. T. Barnum.", "correct": 1}
+{"i": 673, "pi": 0.43951282207141296, "p_mean": 0.6971982863090495, "p_joint": 0.013190939591987236, "answer": "The distinctive odor of hydrogen cyanide is bitter almond smell.", "correct": 1}
+{"i": 674, "pi": 0.7241189371279996, "p_mean": 0.799080374223159, "p_joint": 0.5102363474384939, "answer": "Tombstone.", "correct": 1}
+{"i": 675, "pi": 0.3347259644415363, "p_mean": 0.6215081098771661, "p_joint": 2.456391579049489e-07, "answer": "The song \"I Will Survive\" by Gloria Gaynor was a popular hit in 1978 and became an anthem for women's liberation. It", "correct": 1}
+{"i": 676, "pi": 0.5420253462046355, "p_mean": 0.8393226271097968, "p_joint": 0.5912712930169777, "answer": "Police officer.", "correct": 1}
+{"i": 677, "pi": 0.7439342844081563, "p_mean": 0.8870742894023899, "p_joint": 0.5492878086992216, "answer": "The New York Yankees.", "correct": 1}
+{"i": 678, "pi": 0.38253225737119617, "p_mean": 0.4964758743104073, "p_joint": 0.03016412601504973, "answer": "Mauveine.", "correct": 0}
+{"i": 679, "pi": 0.28853361020585355, "p_mean": 0.33665298016208767, "p_joint": 0.012844874144272704, "answer": "The Young Folk.", "correct": 0}
+{"i": 680, "pi": 0.4514851099470438, "p_mean": 0.7769308434350232, "p_joint": 0.3643589580960255, "answer": "Alfred the Great.", "correct": 1}
+{"i": 681, "pi": 0.9050837376353787, "p_mean": 0.8913133859532347, "p_joint": 0.79443955197942, "answer": "Winnipeg.", "correct": 1}
+{"i": 682, "pi": 0.6839185621588317, "p_mean": 0.7306185597265115, "p_joint": 0.28494615506456966, "answer": "Moby Dick.", "correct": 1}
+{"i": 683, "pi": 0.04749793908945055, "p_mean": 0.2339788591997082, "p_joint": 3.8391610797884403e-05, "answer": "The winner was Carry Aweight.", "correct": 0}
+{"i": 684, "pi": 0.754120708742273, "p_mean": 0.685967187971183, "p_joint": 0.4705509829730923, "answer": "Austrian.", "correct": 1}
+{"i": 685, "pi": 0.7057967331917492, "p_mean": 0.43069873249364765, "p_joint": 0.18550139817163466, "answer": "Babylon.", "correct": 0}
+{"i": 686, "pi": 0.6701134199791096, "p_mean": 0.8009404061345542, "p_joint": 0.03580989560537166, "answer": "The 2015 European Games were held in Budapest, Hungary.", "correct": 0}
+{"i": 687, "pi": 0.5269336951864996, "p_mean": 0.7062878010130831, "p_joint": 0.0876742251482204, "answer": "To the land of Nod.", "correct": 1}
+{"i": 688, "pi": 0.6707381540042502, "p_mean": 0.9073059578497651, "p_joint": 0.6148494848035936, "answer": "Lake Windermere.", "correct": 0}
+{"i": 689, "pi": 0.13059405176323727, "p_mean": 0.6598783506264027, "p_joint": 0.03595100551226249, "answer": "The Man Who Shot Liberty Valance.", "correct": 0}
+{"i": 690, "pi": 0.40671837154549867, "p_mean": 0.8512843030164049, "p_joint": 0.6169129349637378, "answer": "Puma.", "correct": 1}
+{"i": 691, "pi": 0.5256706506269057, "p_mean": 0.7904437316644045, "p_joint": 0.19279542257973944, "answer": "Giacomo Puccini.", "correct": 1}
+{"i": 692, "pi": 0.135598715780814, "p_mean": 0.7603323230041471, "p_joint": 0.0002046949165841121, "answer": "\"Space Oddity\" was David Bowie's first No. 1 hit in 1975 after its release in 1969.", "correct": 1}
+{"i": 693, "pi": 0.2692384449683241, "p_mean": 0.5319135130350944, "p_joint": 0.15049534627715894, "answer": "Kevin James.", "correct": 0}
+{"i": 694, "pi": 0.26735189934832204, "p_mean": 0.49131986845004116, "p_joint": 0.11860226436135143, "answer": "Trinity College.", "correct": 1}
+{"i": 695, "pi": 0.5390040004438714, "p_mean": 0.6390861602028726, "p_joint": 0.26102267629223486, "answer": "Edward II.", "correct": 0}
+{"i": 696, "pi": 0.3314893301651427, "p_mean": 0.8634605886625979, "p_joint": 0.41443375222171597, "answer": "The Krusty Krab.", "correct": 1}
+{"i": 697, "pi": 0.07652844922489176, "p_mean": 0.715534132923379, "p_joint": 0.012888269921718438, "answer": "Simon Mayo presents the BBC4 cerebral quiz show 'Only Connect'.", "correct": 0}
+{"i": 698, "pi": 0.7893434215432831, "p_mean": 0.7090294764254599, "p_joint": 0.12705323946296385, "answer": "Percy Bysshe Shelley.", "correct": 1}
+{"i": 699, "pi": 0.34987493137286235, "p_mean": 0.714619192111983, "p_joint": 0.13318277318495436, "answer": "Bernardo Bertolucci)", "correct": 1}
+{"i": 700, "pi": 0.22159111506262075, "p_mean": 0.7596110687846622, "p_joint": 0.00034446670468091896, "answer": "The Buffalo Park Ground is located in Bangalore, India. It was one of the host cities for the 2003 Cricket World Cup.", "correct": 0}
+{"i": 701, "pi": 0.6318845177582109, "p_mean": 0.9857928354208585, "p_joint": 0.9177279205696335, "answer": "1937.", "correct": 1}
+{"i": 702, "pi": 0.5818318520721758, "p_mean": 0.9451782121697564, "p_joint": 0.7980953999675249, "answer": "Gdansk.", "correct": 1}
+{"i": 703, "pi": 0.14951290288754304, "p_mean": 0.9205730697829873, "p_joint": 0.22544924643118566, "answer": "Liam Neeson played King Arthur in the 2004 film 'King Arthur'.", "correct": 0}
+{"i": 704, "pi": 0.4457753385899021, "p_mean": 0.4858995451143237, "p_joint": 0.2360983679423067, "answer": "Water.", "correct": 1}
+{"i": 705, "pi": 0.18591431814391593, "p_mean": 0.47135687454206365, "p_joint": 0.0011485465700383272, "answer": "The musical is \"Les Mis\u00e9rables\".", "correct": 0}
+{"i": 706, "pi": 0.7089581074486853, "p_mean": 0.8033815307192204, "p_joint": 0.11200010589531403, "answer": "The Peace Palace opened in The Hague, Netherlands.", "correct": 1}
+{"i": 707, "pi": 0.801347459180041, "p_mean": 0.5028060188938899, "p_joint": 0.2528138926359228, "answer": "Illinois.", "correct": 0}
+{"i": 708, "pi": 0.5340861751945912, "p_mean": 0.5463161028023343, "p_joint": 0.1630542056112153, "answer": "General Motors.", "correct": 1}
+{"i": 709, "pi": 0.728961803713463, "p_mean": 0.7911970250049614, "p_joint": 0.3918669009884486, "answer": "Citrus fruit.", "correct": 0}
+{"i": 710, "pi": 0.3754653987854468, "p_mean": 0.7612424074896571, "p_joint": 0.11276745850270019, "answer": "Michelangelo Buonarroti.", "correct": 0}
+{"i": 711, "pi": 0.31002694098562755, "p_mean": 0.7534595539750412, "p_joint": 0.32228476542704326, "answer": "Leeds, England.", "correct": 1}
+{"i": 712, "pi": 0.599079740773984, "p_mean": 0.9517490496765746, "p_joint": 0.7809302738994197, "answer": "Wuthering Heights.", "correct": 1}
+{"i": 713, "pi": 0.6988861071838463, "p_mean": 0.9026869265407819, "p_joint": 0.5993572505754738, "answer": "Sigmund Freud.", "correct": 1}
+{"i": 714, "pi": 0.06851504942544924, "p_mean": 0.5687377725323478, "p_joint": 0.00011983761682775372, "answer": "John Travolta played Jonathan Hart on the TV series 'Hart to Hart'.", "correct": 0}
+{"i": 715, "pi": 0.36453296595445644, "p_mean": 0.47653451008285347, "p_joint": 0.0006038701635658937, "answer": "A: The town of Riga, Latvia.", "correct": 0}
+{"i": 716, "pi": 0.7214047652872129, "p_mean": 0.8711460397268265, "p_joint": 0.4370647686236567, "answer": "Red Hot Chili Peppers.", "correct": 1}
+{"i": 717, "pi": 0.5072858369281218, "p_mean": 0.7967547870449572, "p_joint": 0.06544796956097157, "answer": "The Ugly Duckling is a type of swan.", "correct": 1}
+{"i": 718, "pi": 0.15604531992869844, "p_mean": 0.7471106247219316, "p_joint": 0.0029356092793313216, "answer": "The actor who portrayed 'The Penguin' in the TV series 'Batman' was Michael Keaton.", "correct": 0}
+{"i": 719, "pi": 0.8149398497329516, "p_mean": 0.8555395739983714, "p_joint": 0.6262104481779257, "answer": "San Francisco.", "correct": 1}
+{"i": 720, "pi": 0.3836197676206334, "p_mean": 0.474856023037091, "p_joint": 0.22548824261460232, "answer": "Sheep.", "correct": 1}
+{"i": 721, "pi": 0.4867108222433804, "p_mean": 0.6294452963215065, "p_joint": 0.06219392350422501, "answer": "210 mm.", "correct": 1}
+{"i": 722, "pi": 0.5879939387465936, "p_mean": 0.619422065401415, "p_joint": 0.05648329606127487, "answer": "Ursine refers to bears.", "correct": 1}
+{"i": 723, "pi": 0.5283548615684451, "p_mean": 0.6070892208470035, "p_joint": 0.13583449965039382, "answer": "Sir Walter Scott.", "correct": 0}
+{"i": 724, "pi": 0.4586169244724942, "p_mean": 0.8583175908574124, "p_joint": 0.08676972334893825, "answer": "Amy Tan wrote \"The Joy Luck Club\" in 1993.", "correct": 1}
+{"i": 725, "pi": 0.18866122651830364, "p_mean": 0.6299124364426735, "p_joint": 0.0006144448722841336, "answer": "The name of the ship's sentient computer in Red Dwarf is Kryten.", "correct": 0}
+{"i": 726, "pi": 0.523324889200185, "p_mean": 0.6020516464105354, "p_joint": 0.0013653334456412512, "answer": "The Canary Islands are named after Saint Barbara, a Christian saint.", "correct": 0}
+{"i": 727, "pi": 0.46871535958170013, "p_mean": 0.7564921741022178, "p_joint": 0.5722804094779003, "answer": "Nova.", "correct": 1}
+{"i": 728, "pi": 0.21549813045498845, "p_mean": 0.2637694863546728, "p_joint": 0.004840589055244126, "answer": "Noctua.", "correct": 0}
+{"i": 729, "pi": 0.043384780691183004, "p_mean": 0.3015217676492925, "p_joint": 0.027412964988483755, "answer": "David Bowie.", "correct": 0}
+{"i": 730, "pi": 0.3043859813174003, "p_mean": 0.9636857069454441, "p_joint": 0.45987920533493837, "answer": "Yigal Amir assassinated Prime Minister Yitzhak Rabin in 1995.", "correct": 1}
+{"i": 731, "pi": 0.2130104408620482, "p_mean": 0.758985607012561, "p_joint": 0.0023181305236809942, "answer": "The British Formula 1 Grand Prix is held at Silverstone Circuit, which is located in Northamptonshire.", "correct": 1}
+{"i": 732, "pi": 0.8957934699768856, "p_mean": 0.9015882469017489, "p_joint": 0.8128613669513689, "answer": "Rajasthan.", "correct": 1}
+{"i": 733, "pi": 0.2505178209646871, "p_mean": 0.8228627925878271, "p_joint": 0.07929695822256505, "answer": "The Angel of Christian Charity is more commonly known as Big Ben.", "correct": 0}
+{"i": 734, "pi": 0.20263322172254294, "p_mean": 0.747806413630716, "p_joint": 0.23385460589881824, "answer": "Inky is missing.", "correct": 0}
+{"i": 735, "pi": 0.7046060227190262, "p_mean": 0.664021673867999, "p_joint": 0.12909555100338532, "answer": "The International Red Cross.", "correct": 1}
+{"i": 736, "pi": 0.24763926897096036, "p_mean": 0.8304473512258298, "p_joint": 0.5727120391745147, "answer": "Wonderwall.", "correct": 0}
+{"i": 737, "pi": 0.7557067339518446, "p_mean": 0.9412862148419826, "p_joint": 0.8339981656940828, "answer": "John Brown.", "correct": 1}
+{"i": 738, "pi": 0.5082657286631134, "p_mean": 0.4888411867657806, "p_joint": 0.2389657058785768, "answer": "Berkshire.", "correct": 0}
+{"i": 739, "pi": 0.05080170442612079, "p_mean": 0.16363660722693774, "p_joint": 1.376590171231243e-08, "answer": "Private First Class John \"Jack\" O'Brien.", "correct": 0}
+{"i": 740, "pi": 0.24529905358244722, "p_mean": 0.6741040885206938, "p_joint": 1.6008657511029658e-05, "answer": "Catoptromancy uses a mirror to predict the future. The fairest of them all refers to Snow White in the classic fairy tale.", "correct": 1}
+{"i": 741, "pi": 0.08242792026071583, "p_mean": 0.7248468903711215, "p_joint": 0.27604832762539044, "answer": "Nick Faldo.", "correct": 0}
+{"i": 742, "pi": 0.2151237427077054, "p_mean": 0.5394085390406773, "p_joint": 2.6385792995069855e-09, "answer": "\"Without Remorse\" (2005) was a film directed by Sam Mendes that is based on the memoirs of Anthony Swafford.", "correct": 0}
+{"i": 743, "pi": 0.45009723809920915, "p_mean": 0.8187656577266985, "p_joint": 0.5488818309437365, "answer": "Gilda.", "correct": 1}
+{"i": 744, "pi": 0.4467864842460359, "p_mean": 0.628159636343305, "p_joint": 0.2478620740743299, "answer": "Spinach.", "correct": 1}
+{"i": 745, "pi": 0.8732896236772856, "p_mean": 0.8382200375847733, "p_joint": 0.7026128314086186, "answer": "Salt.", "correct": 1}
+{"i": 746, "pi": 0.43030210623783416, "p_mean": 0.7655667728920551, "p_joint": 0.3435043995156938, "answer": "James Clerk Maxwell.", "correct": 0}
+{"i": 747, "pi": 0.4129526070921079, "p_mean": 0.6205718596133603, "p_joint": 0.14830927534243696, "answer": "Birds are missing.", "correct": 1}
+{"i": 748, "pi": 0.906340493333234, "p_mean": 0.8930901554676198, "p_joint": 0.7976100257931774, "answer": "Brazil.", "correct": 1}
+{"i": 749, "pi": 0.0657077831488648, "p_mean": 0.2566605055640848, "p_joint": 0.01690741201961771, "answer": "Joan Collins.", "correct": 0}
+{"i": 750, "pi": 0.21709534784301804, "p_mean": 0.5538566677692478, "p_joint": 0.0015044275333987197, "answer": "The pen name for Jim Grant is \"Lee Child\".", "correct": 1}
+{"i": 751, "pi": 0.1872308257719568, "p_mean": 0.5334679471105085, "p_joint": 0.023048888254134838, "answer": "The Velvet Underground & Nico.", "correct": 0}
+{"i": 752, "pi": 0.757135201781268, "p_mean": 0.7062473915573075, "p_joint": 0.49878537808150086, "answer": "Ducks.", "correct": 1}
+{"i": 753, "pi": 0.23365418632837837, "p_mean": 0.6473135390077769, "p_joint": 1.2273882395578522e-05, "answer": "The city that inspired the 1949 song \"Dirty Old Town\" by Ewan McColl is Glasgow, Scotland.", "correct": 0}
+{"i": 754, "pi": 0.09342108309763772, "p_mean": 0.608633582865595, "p_joint": 0.006975239428493621, "answer": "Koo Stark's real first name is Robert.", "correct": 0}
+{"i": 755, "pi": 0.24878957592048823, "p_mean": 0.7144515190817315, "p_joint": 0.0346519468616833, "answer": "E. Nesbit wrote \"The Railway Children\".", "correct": 1}
+{"i": 756, "pi": 0.20330293505572453, "p_mean": 0.5433812748518327, "p_joint": 0.29526320985960297, "answer": "Cambridge.", "correct": 0}
+{"i": 757, "pi": 0.5369168821328004, "p_mean": 0.9365010666197078, "p_joint": 0.37378695895084013, "answer": "The only marsupial found in North America is the opossum.", "correct": 1}
+{"i": 758, "pi": 0.6357301876963759, "p_mean": 0.6266607066728643, "p_joint": 0.15421614988064505, "answer": "Crimean War.", "correct": 0}
+{"i": 759, "pi": 0.9131033180721175, "p_mean": 0.6491008026479455, "p_joint": 0.42133185199820705, "answer": "Kansas.", "correct": 1}
+{"i": 760, "pi": 0.1602069967976474, "p_mean": 0.5086530575866256, "p_joint": 0.1316027541995619, "answer": "Tesco.", "correct": 0}
+{"i": 761, "pi": 0.08252209109094076, "p_mean": 0.16576225441689452, "p_joint": 0.004554670183132971, "answer": "The Beatles.", "correct": 0}
+{"i": 762, "pi": 0.7820696145944993, "p_mean": 0.8250211948834897, "p_joint": 0.6806599720069811, "answer": "Hampshire.", "correct": 0}
+{"i": 763, "pi": 0.0536063673182631, "p_mean": 0.7485986627531963, "p_joint": 0.09862621714525284, "answer": "Haile Gebrselassie.", "correct": 0}
+{"i": 764, "pi": 0.1934334428754067, "p_mean": 0.3604189540830676, "p_joint": 0.046819078985358184, "answer": "Bubbles.", "correct": 0}
+{"i": 765, "pi": 0.7852561001128998, "p_mean": 0.8080521651153512, "p_joint": 0.4263414844939044, "answer": "Rhine River.", "correct": 1}
+{"i": 766, "pi": 0.16208046818155558, "p_mean": 0.3984317759870308, "p_joint": 0.0100408351365822, "answer": "David Janssen.", "correct": 0}
+{"i": 767, "pi": 0.4871163796068609, "p_mean": 0.8331947491044412, "p_joint": 0.012529005023658288, "answer": "The name of John Cabot's ship that he sailed to North America in 1497 was the Matthew.", "correct": 1}
+{"i": 768, "pi": 0.25313554724661175, "p_mean": 0.39080667498591143, "p_joint": 0.1527298572135438, "answer": "Carmen.", "correct": 0}
+{"i": 769, "pi": 0.34321746153293536, "p_mean": 0.875672618568498, "p_joint": 0.5148833519895765, "answer": "300.", "correct": 1}
+{"i": 770, "pi": 0.18441745163319015, "p_mean": 0.5163354675383847, "p_joint": 0.07107679438366486, "answer": "Douglas MacArthur.", "correct": 0}
+{"i": 771, "pi": 0.7839307697684601, "p_mean": 0.4471430998553019, "p_joint": 0.017874449135343976, "answer": "Apocryphon.", "correct": 0}
+{"i": 772, "pi": 0.12108932854113907, "p_mean": 0.4243118124259836, "p_joint": 0.0001891695464930249, "answer": "\"Hell's Kitchen\" (season 1).", "correct": 0}
+{"i": 773, "pi": 0.6780664663883499, "p_mean": 0.6132083760420676, "p_joint": 0.032602923796373154, "answer": "They are all associated with psychology.", "correct": 0}
+{"i": 774, "pi": 0.8464131406718206, "p_mean": 0.9598152733321458, "p_joint": 0.814588514649298, "answer": "Anaphylaxis.", "correct": 1}
+{"i": 775, "pi": 0.7473408543598941, "p_mean": 0.9594697265394558, "p_joint": 0.8474715062138627, "answer": "Stephen Hawking.", "correct": 1}
+{"i": 776, "pi": 0.5573119429298905, "p_mean": 0.6352185375770112, "p_joint": 0.2563123254341793, "answer": "Al Jazeera.", "correct": 1}
+{"i": 777, "pi": 0.14346639013535323, "p_mean": 0.6670147502254671, "p_joint": 0.0880668834326591, "answer": "Herbert Beerbohm Tree.", "correct": 0}
+{"i": 778, "pi": 0.3226036518252438, "p_mean": 0.9197216533564819, "p_joint": 0.6052551147875874, "answer": "1972.", "correct": 1}
+{"i": 779, "pi": 0.08740726267219416, "p_mean": 0.2544069722068953, "p_joint": 0.004189054756221809, "answer": "Antonio Rebulla.", "correct": 0}
+{"i": 780, "pi": 0.318616832492881, "p_mean": 0.527090582927816, "p_joint": 0.14643866849114828, "answer": "Lemon juice.", "correct": 0}
+{"i": 781, "pi": 0.7040049905531554, "p_mean": 0.5238627354836183, "p_joint": 0.27443216562837947, "answer": "Yellow.", "correct": 1}
+{"i": 782, "pi": 0.3924366196549055, "p_mean": 0.5993426320382005, "p_joint": 5.9679921613658594e-05, "answer": "Beethoven's Third Symphony, also known as the Eroica (Heroic) Symphony.", "correct": 0}
+{"i": 783, "pi": 0.32869672425896895, "p_mean": 0.8004058554256267, "p_joint": 0.6406495333996292, "answer": "Mercury.", "correct": 0}
+{"i": 784, "pi": 0.45427108744756695, "p_mean": 0.28026440002641345, "p_joint": 3.8066547324706076e-05, "answer": "The psychological concept of telepathy.", "correct": 0}
+{"i": 785, "pi": 0.23176537563938657, "p_mean": 0.39508462256825394, "p_joint": 1.241892621051683e-13, "answer": "Whisky is typically mixed with water to create a drink called \"whiskey sour\". A rusty nail would not be used in this process. The correct answer is", "correct": 0}
+{"i": 786, "pi": 0.9830186962254981, "p_mean": 0.9494051588203998, "p_joint": 0.9013701555947885, "answer": "Philippines.", "correct": 1}
+{"i": 787, "pi": 0.1400255084644389, "p_mean": 0.7013255947353444, "p_joint": 0.11899210080583017, "answer": "The other coach was Percy.", "correct": 0}
+{"i": 788, "pi": 0.12436471162549707, "p_mean": 0.4472297927980467, "p_joint": 0.04000579523636308, "answer": "The Right Stuff.", "correct": 0}
+{"i": 789, "pi": 0.36021865135619124, "p_mean": 0.5638746675424698, "p_joint": 0.31795464069613094, "answer": "Denver.", "correct": 0}
+{"i": 790, "pi": 0.7155134585815311, "p_mean": 0.43198530560840237, "p_joint": 0.015043360761142871, "answer": "The Surrealist movement.", "correct": 1}
+{"i": 791, "pi": 0.9269106991259229, "p_mean": 0.9894468978529961, "p_joint": 0.9790051636709173, "answer": "Ethiopia.", "correct": 1}
+{"i": 792, "pi": 0.07968945184994976, "p_mean": 0.5369633235471205, "p_joint": 8.895479096199187e-05, "answer": "The horse in \"Steptoe and Son\" was named Old Billy.", "correct": 0}
+{"i": 793, "pi": 0.25357151705356945, "p_mean": 0.4548387758072786, "p_joint": 0.004027192354848126, "answer": "A large breed of domestic dog.", "correct": 0}
+{"i": 794, "pi": 0.7766004925155123, "p_mean": 0.9075576804694327, "p_joint": 0.8236609433790569, "answer": "Scotland.", "correct": 0}
+{"i": 795, "pi": 0.5086403735883943, "p_mean": 0.6460095433575688, "p_joint": 0.11251091818126638, "answer": "Wrigley's.", "correct": 1}
+{"i": 796, "pi": 0.1624713421871736, "p_mean": 0.7258762574353351, "p_joint": 0.004311854060974594, "answer": "Kadeem Hardison married Heidi Klum in May 2005.", "correct": 0}
+{"i": 797, "pi": 0.125751714552819, "p_mean": 0.49760783649407775, "p_joint": 0.06131247457108975, "answer": "Benjamin Britten.", "correct": 0}
+{"i": 798, "pi": 0.19452460723765938, "p_mean": 0.5231650369798887, "p_joint": 0.020503701698136978, "answer": "Edin Dzeko.", "correct": 0}
+{"i": 799, "pi": 0.5289453748525915, "p_mean": 0.5898529329461037, "p_joint": 0.024843123739084802, "answer": "Bay of Bengal, Bengal Tiger.", "correct": 1}
+{"i": 800, "pi": 0.324330555675585, "p_mean": 0.7895643863556102, "p_joint": 0.30685821563466087, "answer": "The Glorious Revolution.", "correct": 0}
+{"i": 801, "pi": 0.7746615227053012, "p_mean": 0.9143377788265933, "p_joint": 0.6390477676790508, "answer": "Hokkaido.", "correct": 1}
+{"i": 802, "pi": 0.964945687058969, "p_mean": 0.7878800572269559, "p_joint": 0.4890804727716185, "answer": "Bengali.", "correct": 1}
+{"i": 803, "pi": 0.5114697358905691, "p_mean": 0.6954309123692617, "p_joint": 7.917786333658547e-05, "answer": "The band U2 made the 1995 album 'Jagged Little Pill' that sold 33 million copies.", "correct": 0}
+{"i": 804, "pi": 0.37400230683787944, "p_mean": 0.7325899109083418, "p_joint": 0.15458437702041852, "answer": "Kumbum Monastery.", "correct": 0}
+{"i": 805, "pi": 0.9377209441362162, "p_mean": 0.9826796207207387, "p_joint": 0.9656592369798548, "answer": "Basketball.", "correct": 1}
+{"i": 806, "pi": 0.5831088508146354, "p_mean": 0.4905363790085724, "p_joint": 0.4905363790085724, "answer": "drum", "correct": 0}
+{"i": 807, "pi": 0.6086289763948327, "p_mean": 0.6980714696270238, "p_joint": 0.03936397956750369, "answer": "25,000 years.", "correct": 0}
+{"i": 808, "pi": 0.411549789143767, "p_mean": 0.514193307621479, "p_joint": 0.2643947576027169, "answer": "Pawn.", "correct": 1}
+{"i": 809, "pi": 0.6846294622492578, "p_mean": 0.6985869782781301, "p_joint": 0.34092704817138075, "answer": "Henry V.", "correct": 0}
+{"i": 810, "pi": 0.5847439073548709, "p_mean": 0.8964909358417981, "p_joint": 0.5790679313610553, "answer": "Thor Heyerdahl.", "correct": 1}
+{"i": 811, "pi": 0.5190083018424093, "p_mean": 0.7476194615172395, "p_joint": 0.00029044021333448207, "answer": "Ravel's \"Bol\u00e9ro\", pop music riffs, and (often) suspense music in film soundtracks are examples of jazz.", "correct": 1}
+{"i": 812, "pi": 0.9729790159170073, "p_mean": 0.8062317839823956, "p_joint": 0.6500096895034362, "answer": "Bahrain.", "correct": 1}
+{"i": 813, "pi": 0.9213291885780163, "p_mean": 0.9537444715130249, "p_joint": 0.8675531691636993, "answer": "South Africa.", "correct": 1}
+{"i": 814, "pi": 0.5535342982089464, "p_mean": 0.9047773982952476, "p_joint": 0.6701422088609997, "answer": "Alpaca.", "correct": 1}
+{"i": 815, "pi": 0.0892988090842841, "p_mean": 0.2978636897605163, "p_joint": 0.02642729392489631, "answer": "The Beatles.", "correct": 0}
+{"i": 816, "pi": 0.24278687397179277, "p_mean": 0.6236352798561223, "p_joint": 2.740195987400621e-07, "answer": "The first name of the father of Isambard Kingdom Brunel is Marc. He was a French civil engineer who emigrated to England in 180", "correct": 1}
+{"i": 817, "pi": 0.7243212145518605, "p_mean": 0.7806614705337497, "p_joint": 0.28994373337436935, "answer": "Sochi, Russia.", "correct": 0}
+{"i": 818, "pi": 0.7605221384419365, "p_mean": 0.7083322528154702, "p_joint": 0.3553947856350262, "answer": "The eye.", "correct": 1}
+{"i": 819, "pi": 0.6999255496986719, "p_mean": 0.6251104868300018, "p_joint": 0.3907631207448419, "answer": "France.", "correct": 0}
+{"i": 820, "pi": 0.9351526086629803, "p_mean": 0.8113001606227943, "p_joint": 0.6582079506265718, "answer": "Scotland.", "correct": 1}
+{"i": 821, "pi": 0.42590235965820816, "p_mean": 0.6516017518045866, "p_joint": 0.002487433076823408, "answer": "The common name for this extinct species is the \"Aurochs\".", "correct": 1}
+{"i": 822, "pi": 0.18987291172910697, "p_mean": 0.2795912345126198, "p_joint": 0.02185599864401576, "answer": "The Cars.", "correct": 0}
+{"i": 823, "pi": 0.9329836324984929, "p_mean": 0.9763094859346143, "p_joint": 0.9531802123259109, "answer": "Belgium.", "correct": 1}
+{"i": 824, "pi": 0.16693390594836413, "p_mean": 0.4671183601955224, "p_joint": 2.6403530727856855e-11, "answer": "The four novels by Paul Scott that are best known are collectively titled \"The Way Piers Plowman Went to Heaven\". His final novel in this series is", "correct": 0}
+{"i": 825, "pi": 0.6445949760704778, "p_mean": 0.7080432075751373, "p_joint": 0.501325183793289, "answer": "cricket.", "correct": 0}
+{"i": 826, "pi": 0.36806890260452635, "p_mean": 0.7497623849718321, "p_joint": 0.31600546515526495, "answer": "A reindeer.", "correct": 0}
+{"i": 827, "pi": 0.4550348168104587, "p_mean": 0.6512364427430486, "p_joint": 0.17986836275457263, "answer": "Adam's rib.", "correct": 1}
+{"i": 828, "pi": 0.5905919163713323, "p_mean": 0.36460636366368365, "p_joint": 4.151857540816752e-05, "answer": "Yes, it's known as the classical elements.", "correct": 1}
+{"i": 829, "pi": 0.8758036677032962, "p_mean": 0.9591668571066244, "p_joint": 0.9200010597717996, "answer": "Australia.", "correct": 1}
+{"i": 830, "pi": 0.18156759694681945, "p_mean": 0.597874314208581, "p_joint": 0.07639228113696249, "answer": "M&M's candies.", "correct": 0}
+{"i": 831, "pi": 0.27521036090164513, "p_mean": 0.5086803438533829, "p_joint": 0.004482906176030185, "answer": "The Musical is \"Sweeney Todd.\"", "correct": 0}
+{"i": 832, "pi": 0.25523676422438046, "p_mean": 0.721628287353306, "p_joint": 0.10190484728251792, "answer": "Quod erat demonstrandum.", "correct": 0}
+{"i": 833, "pi": 0.8481838586581165, "p_mean": 0.7636775358109368, "p_joint": 0.5832033787022646, "answer": "Manhattan.", "correct": 1}
+{"i": 834, "pi": 0.9489599280335466, "p_mean": 0.9899759685675786, "p_joint": 0.9702283420944414, "answer": "South Africa.", "correct": 1}
+{"i": 835, "pi": 0.6693323043530974, "p_mean": 0.8544488414329645, "p_joint": 0.24275857930240355, "answer": "Assassination of President John F. Kennedy.", "correct": 1}
+{"i": 836, "pi": 0.6576335097497067, "p_mean": 0.7871518407972387, "p_joint": 0.38391409903134854, "answer": "Alexandria, Egypt.", "correct": 1}
+{"i": 837, "pi": 0.6393770398488995, "p_mean": 0.4852951311035598, "p_joint": 0.00017063621512302613, "answer": "The creature is called a lion-ape or chimera.", "correct": 0}
+{"i": 838, "pi": 0.2187864233803472, "p_mean": 0.6249791254526138, "p_joint": 2.935596649693387e-07, "answer": "The song \"Do They Know It's Christmas?\" by Band Aid topped the UK charts in 1984. Band Aid II, a reissue of", "correct": 1}
+{"i": 839, "pi": 0.9538853127711613, "p_mean": 0.9581192342926971, "p_joint": 0.9179924671216241, "answer": "Germany.", "correct": 1}
+{"i": 840, "pi": 0.6197199334612583, "p_mean": 0.5933981483420349, "p_joint": 0.2089481644729199, "answer": "Ethanol.", "correct": 0}
+{"i": 841, "pi": 0.7607747824639586, "p_mean": 0.7159204400509421, "p_joint": 0.5125420764827346, "answer": "Italian.", "correct": 0}
+{"i": 842, "pi": 0.2734378850147479, "p_mean": 0.5395627004204403, "p_joint": 0.08475545863304458, "answer": "track and field.", "correct": 0}
+{"i": 843, "pi": 0.5952332387658132, "p_mean": 0.8959009694768286, "p_joint": 0.5771650607272563, "answer": "Verona, Italy.", "correct": 1}
+{"i": 844, "pi": 0.3568411091326271, "p_mean": 0.7849682370973635, "p_joint": 0.2980302994694221, "answer": "770.", "correct": 0}
+{"i": 845, "pi": 0.639098426387717, "p_mean": 0.7865412147697931, "p_joint": 0.4865914278081474, "answer": "Charles II.", "correct": 1}
+{"i": 846, "pi": 0.1026656212981646, "p_mean": 0.2818485255878433, "p_joint": 0.006310489799809641, "answer": "The Good Show.", "correct": 0}
+{"i": 847, "pi": 0.104213194142824, "p_mean": 0.8378238894463607, "p_joint": 0.0589445738995173, "answer": "The parson mentioned in the lyrics of \"Winter Wonderland\" is Father Christmas.", "correct": 0}
+{"i": 848, "pi": 0.3829859554673959, "p_mean": 0.6024225725367995, "p_joint": 0.010449875759441474, "answer": "It's a model of the solar system.", "correct": 1}
+{"i": 849, "pi": 0.7309344368975517, "p_mean": 0.8699052367821156, "p_joint": 0.7567351209809485, "answer": "Israel.", "correct": 1}
+{"i": 850, "pi": 0.2785736754714185, "p_mean": 0.5049470999501151, "p_joint": 0.1287471567337854, "answer": "The Beatles.", "correct": 0}
+{"i": 851, "pi": 0.735480332327416, "p_mean": 0.7272390201148297, "p_joint": 0.27971044996491845, "answer": "Passerida.", "correct": 1}
+{"i": 852, "pi": 0.1766335360384742, "p_mean": 0.6089315718283985, "p_joint": 0.05098130537716008, "answer": "The Achille Lauro.", "correct": 1}
+{"i": 853, "pi": 0.07352773832223225, "p_mean": 0.5406786094719221, "p_joint": 4.558099107841606e-06, "answer": "Peter Sellers played the villainous character of Scaramanga in \"The Man with the Golden Gun.\"", "correct": 0}
+{"i": 854, "pi": 0.7954771873515837, "p_mean": 0.8017234503159955, "p_joint": 0.08795700953690481, "answer": "The pointillist artist Piet Mondrian was Dutch.", "correct": 1}
+{"i": 855, "pi": 0.11195098482088985, "p_mean": 0.6756285173610792, "p_joint": 0.20836841542105783, "answer": "Don Bradman.", "correct": 1}
+{"i": 856, "pi": 0.9479120031936479, "p_mean": 0.41495669568254945, "p_joint": 0.17218905929177994, "answer": "Spain.", "correct": 1}
+{"i": 857, "pi": 0.4837374864354593, "p_mean": 0.7399223734604166, "p_joint": 0.5474851187472961, "answer": "Neptune.", "correct": 1}
+{"i": 858, "pi": 0.8386018258217011, "p_mean": 0.8916468891326154, "p_joint": 0.708889748803585, "answer": "Conclave.", "correct": 1}
+{"i": 859, "pi": 0.5805325652127961, "p_mean": 0.8526302362062809, "p_joint": 0.528497477303917, "answer": "John Napier.", "correct": 1}
+{"i": 860, "pi": 0.1760050662290175, "p_mean": 0.6535571616526924, "p_joint": 1.227649795899595e-06, "answer": "In the film \"The Princess Bride,\" Westley (played by Wesley Snipes) marries Buttercup (played by Cate Blanchett), the daughter of", "correct": 0}
+{"i": 861, "pi": 0.8514220673090274, "p_mean": 0.889404557592339, "p_joint": 0.625745020536034, "answer": "Tokyo, Japan.", "correct": 1}
+{"i": 862, "pi": 0.34530742192952574, "p_mean": 0.48742915706764733, "p_joint": 1.0307851113107166e-10, "answer": "Bifrost, also known as the Rainbow Bridge, was a legendary bridge connecting Asgard (the home of the gods) with Midgard (Earth). It", "correct": 1}
+{"i": 863, "pi": 0.3976470027604304, "p_mean": 0.8337393311472879, "p_joint": 0.40285749487737355, "answer": "F. Scott Fitzgerald.", "correct": 1}
+{"i": 864, "pi": 0.20216417748406168, "p_mean": 0.8254092197213773, "p_joint": 0.3162393389522078, "answer": "Waltz with Bashir.", "correct": 1}
+{"i": 865, "pi": 0.14323334878311822, "p_mean": 0.663804645034103, "p_joint": 0.1941606192247674, "answer": "The Cranberries.", "correct": 0}
+{"i": 866, "pi": 0.3585816544618481, "p_mean": 0.5074458107061688, "p_joint": 0.06630689416523355, "answer": "The Plaza Hotel.", "correct": 0}
+{"i": 867, "pi": 0.7485591458231172, "p_mean": 0.7838886411917464, "p_joint": 0.042199453670755865, "answer": "The Ides of March fell on March 15th.", "correct": 1}
+{"i": 868, "pi": 0.18041782205999798, "p_mean": 0.5738611144836693, "p_joint": 1.9134517602008405e-08, "answer": "The theme song that plays over the closing credits of Die Hard (1988) is titled \"Danger Zone.\" This iconic track was composed by John Williams", "correct": 0}
+{"i": 869, "pi": 0.13585749935289976, "p_mean": 0.5589265587185328, "p_joint": 0.17460804102948527, "answer": "Guy Pearce.", "correct": 1}
+{"i": 870, "pi": 0.13274006633573437, "p_mean": 0.7904739703808733, "p_joint": 0.3904363950835862, "answer": "Don Bradman.", "correct": 0}
+{"i": 871, "pi": 0.8670722332070517, "p_mean": 0.8031533171116392, "p_joint": 0.6450552507874293, "answer": "Toyota.", "correct": 1}
+{"i": 872, "pi": 0.4972002663934652, "p_mean": 0.521356172532286, "p_joint": 0.1417109988106105, "answer": "8.", "correct": 0}
+{"i": 873, "pi": 0.2701262915292355, "p_mean": 0.4755592061462705, "p_joint": 7.91591377699259e-08, "answer": "Kid Ory's full name was Joseph Henry \"Kid\" O'Ryan. The answer is Joseph Henry.", "correct": 0}
+{"i": 874, "pi": 0.9639706612673068, "p_mean": 0.9868946444490263, "p_joint": 0.97396103924217, "answer": "Argentina.", "correct": 1}
+{"i": 875, "pi": 0.42371910950288694, "p_mean": 0.6556448878814745, "p_joint": 0.18478840518750234, "answer": "14.", "correct": 1}
+{"i": 876, "pi": 0.9238958131714143, "p_mean": 0.9438383438356966, "p_joint": 0.4452117674386286, "answer": "The European Court of Human Rights is located in Strasbourg, France.", "correct": 1}
+{"i": 877, "pi": 0.08124004805349999, "p_mean": 0.32347095697527734, "p_joint": 0.033845885439937516, "answer": "Rosemary.", "correct": 0}
+{"i": 878, "pi": 0.5051175017289875, "p_mean": 0.4061788669673486, "p_joint": 0.06701190611996366, "answer": "The captain.", "correct": 0}
+{"i": 879, "pi": 0.5842489052295162, "p_mean": 0.7693612335039922, "p_joint": 0.35036538875826145, "answer": "silversmith.", "correct": 1}
+{"i": 880, "pi": 0.6223218146614483, "p_mean": 0.5711398837550302, "p_joint": 0.5711398837550302, "answer": "Hawaii", "correct": 0}
+{"i": 881, "pi": 0.47213007743468444, "p_mean": 0.4812008780514573, "p_joint": 0.05361738691922476, "answer": "Ford Motor Company.", "correct": 0}
+{"i": 882, "pi": 0.18527072460576494, "p_mean": 0.7480863057041192, "p_joint": 0.31318922987624176, "answer": "The Daily Herald.", "correct": 1}
+{"i": 883, "pi": 0.7466981686267531, "p_mean": 0.9290872591062902, "p_joint": 0.3317779866114448, "answer": "The offspring of a donkey and a horse is called a mule.", "correct": 1}
+{"i": 884, "pi": 0.9485967085458357, "p_mean": 0.9768371064568716, "p_joint": 0.9542107325510334, "answer": "Islam.", "correct": 1}
+{"i": 885, "pi": 0.9318729077692437, "p_mean": 0.6895674787570479, "p_joint": 0.2261033956900848, "answer": "China's population.", "correct": 1}
+{"i": 886, "pi": 0.733456277311468, "p_mean": 0.822066119538292, "p_joint": 0.4566957799862532, "answer": "The Gulf Stream.", "correct": 1}
+{"i": 887, "pi": 0.15476443166809764, "p_mean": 0.48676979682499394, "p_joint": 2.0410533104685477e-05, "answer": "The answer is \"Armada\". Both refer to a fleet of ships.", "correct": 0}
+{"i": 888, "pi": 0.3513696934120359, "p_mean": 0.5704600034306968, "p_joint": 0.3254246155141506, "answer": "England.", "correct": 0}
+{"i": 889, "pi": 0.21183659889595194, "p_mean": 0.7231813351184175, "p_joint": 0.37821750570328877, "answer": "Frankel.", "correct": 0}
+{"i": 890, "pi": 0.5293428828841555, "p_mean": 0.904658808009791, "p_joint": 0.7403796067094482, "answer": "Deep Blue.", "correct": 1}
+{"i": 891, "pi": 0.9414311947275881, "p_mean": 0.760979896429611, "p_joint": 0.5790904027700213, "answer": "Vienna.", "correct": 1}
+{"i": 892, "pi": 0.48151110482851744, "p_mean": 0.5860689273925211, "p_joint": 0.0003305448872250607, "answer": "The River Trent and River Ouse meet at the Humber Estuary.", "correct": 1}
+{"i": 893, "pi": 0.9549086456356868, "p_mean": 0.7398853609304077, "p_joint": 0.5474303473191198, "answer": "India.", "correct": 1}
+{"i": 894, "pi": 0.21750257110126373, "p_mean": 0.513572191852049, "p_joint": 0.13545795053388376, "answer": "Jamie Oliver.", "correct": 1}
+{"i": 895, "pi": 0.22010789653414337, "p_mean": 0.36835336905952376, "p_joint": 0.04997973385481614, "answer": "Richard III.", "correct": 0}
+{"i": 896, "pi": 0.4454346593615126, "p_mean": 0.8618584370037792, "p_joint": 0.47553193417961737, "answer": "Opus Dei.", "correct": 1}
+{"i": 897, "pi": 0.7435482265887821, "p_mean": 0.9428395331066955, "p_joint": 0.8381337947683415, "answer": "Anne Frank.", "correct": 1}
+{"i": 898, "pi": 0.14449871505878978, "p_mean": 0.5726335278037742, "p_joint": 1.7867209042531355e-08, "answer": "\"The Night Manager\" is the title of the novel that was originally known as \"The Reluctant Autumn of George Smiley.\" It was written by British", "correct": 0}
+{"i": 899, "pi": 0.1403197735742264, "p_mean": 0.452746199678654, "p_joint": 0.04201644017853923, "answer": "16.", "correct": 0}
+{"i": 900, "pi": 0.0732237109474206, "p_mean": 0.7595762627012362, "p_joint": 0.004087216898973599, "answer": "The song \"You're My First, My Last, My Everything\" was recorded by Donna Summer.", "correct": 0}
+{"i": 901, "pi": 0.340393337826275, "p_mean": 0.8448856271714648, "p_joint": 0.259647040714643, "answer": "Platypuses and echidnas.", "correct": 1}
+{"i": 902, "pi": 0.08110617782400187, "p_mean": 0.13815539220354223, "p_joint": 0.0026369598678740755, "answer": "Missy.", "correct": 0}
+{"i": 903, "pi": 0.5075843934475588, "p_mean": 0.7099078828365221, "p_joint": 0.5039692021134332, "answer": "abortion.", "correct": 1}
+{"i": 904, "pi": 0.7501426749454985, "p_mean": 0.8642662446768248, "p_joint": 0.5579434776050967, "answer": "Albinism.", "correct": 1}
+{"i": 905, "pi": 0.8893727131383801, "p_mean": 0.9761305363984106, "p_joint": 0.9528308240894487, "answer": "Vermont.", "correct": 1}
+{"i": 906, "pi": 0.9395692486686031, "p_mean": 0.819945130278841, "p_joint": 0.6723100166679855, "answer": "Venezuela.", "correct": 1}
+{"i": 907, "pi": 0.3679771228818552, "p_mean": 0.5340777966597787, "p_joint": 0.0434532852591487, "answer": "Robert Lewandowski.", "correct": 0}
+{"i": 908, "pi": 0.6416350552174112, "p_mean": 0.8588576217679125, "p_joint": 0.4673108562163655, "answer": "Self-actualization.", "correct": 1}
+{"i": 909, "pi": 0.13217049328465677, "p_mean": 0.6344337351424005, "p_joint": 0.010564834043121188, "answer": "Diane Belmont became famous as a pornographic actress.", "correct": 0}
+{"i": 910, "pi": 0.2995258950984489, "p_mean": 0.7329338139017556, "p_joint": 0.00042327143278307876, "answer": "The song \"Have Yourself a Merry Little Christmas\" is from the holiday musical \"Miracle on 34th Street.\"", "correct": 0}
+{"i": 911, "pi": 0.40105536627109034, "p_mean": 0.9454126307334882, "p_joint": 0.6750715433468315, "answer": "Daphne du Maurier.", "correct": 1}
+{"i": 912, "pi": 0.048601016110025166, "p_mean": 0.5094647967523992, "p_joint": 0.03432186679303157, "answer": "John le Carr\u00e9.", "correct": 0}
+{"i": 913, "pi": 0.6579109289918431, "p_mean": 0.544866174988978, "p_joint": 0.04802299478565482, "answer": "Queen Bathsheba.", "correct": 1}
+{"i": 914, "pi": 0.47268695979672565, "p_mean": 0.7464271485169505, "p_joint": 0.31042000923864366, "answer": "1.5", "correct": 0}
+{"i": 915, "pi": 0.2700307602235902, "p_mean": 0.6356760508622183, "p_joint": 0.2568665478060231, "answer": "Babe Ruth.", "correct": 0}
+{"i": 916, "pi": 0.06012339084327103, "p_mean": 0.30416652014182666, "p_joint": 0.002603496786671764, "answer": "Steve Kavanagh.", "correct": 0}
+{"i": 917, "pi": 0.7144006990337386, "p_mean": 0.5847550025502867, "p_joint": 0.19995019757029175, "answer": "Snakes.", "correct": 1}
+{"i": 918, "pi": 0.36909889262758094, "p_mean": 0.7643501806760106, "p_joint": 0.11650350212704187, "answer": "Rhododendron ponticum.", "correct": 1}
+{"i": 919, "pi": 0.9249336934884514, "p_mean": 0.9295006578034491, "p_joint": 0.8639714728570447, "answer": "Zimbabwe.", "correct": 1}
+{"i": 920, "pi": 0.65194851233886, "p_mean": 0.4133358669023119, "p_joint": 0.17084653886788567, "answer": "Dublin.", "correct": 1}
+{"i": 921, "pi": 0.4443676647240174, "p_mean": 0.4464619904169335, "p_joint": 6.210173234528658e-12, "answer": "The virus is known as Rabbit Haemorrhagic Disease (RHD) or Blue Tongue Virus. It was intentionally released onto Australian properties to reduce rabbit populations", "correct": 0}
+{"i": 922, "pi": 0.4690819651415081, "p_mean": 0.37476300088081993, "p_joint": 0.14044730682919743, "answer": "France.", "correct": 1}
+{"i": 923, "pi": 0.14356828002581834, "p_mean": 0.5913668465003917, "p_joint": 0.3497147471398179, "answer": "Durham.", "correct": 0}
+{"i": 924, "pi": 0.13800440198042227, "p_mean": 0.8637331672043467, "p_joint": 0.4807264120300112, "answer": "Pentonville Prison.", "correct": 0}
+{"i": 925, "pi": 0.20924671141860693, "p_mean": 0.5843827718062976, "p_joint": 0.1995686006125634, "answer": "Snickers.", "correct": 0}
+{"i": 926, "pi": 0.1618354400789313, "p_mean": 0.3952682260941672, "p_joint": 0.0015074514463919262, "answer": "The Big Book of Bird Watching.", "correct": 0}
+{"i": 927, "pi": 0.07043565979379802, "p_mean": 0.40536896289065766, "p_joint": 0.0007291282926917822, "answer": "\"Rock 'n' Roll Times\".", "correct": 0}
+{"i": 928, "pi": 0.5431244519552058, "p_mean": 0.9096401579753257, "p_joint": 0.5665232653231519, "answer": "1984.", "correct": 1}
+{"i": 929, "pi": 0.11182694393970996, "p_mean": 0.17894661913458684, "p_joint": 0.03202189249969888, "answer": "James.", "correct": 0}
+{"i": 930, "pi": 0.5957951658136066, "p_mean": 0.8791389969530427, "p_joint": 0.5251552661293154, "answer": "Yuri Gagarin.", "correct": 1}
+{"i": 931, "pi": 0.7555728202934593, "p_mean": 0.609194195003533, "p_joint": 0.37111756722600264, "answer": "Microsoft.", "correct": 1}
+{"i": 932, "pi": 0.09671596137055861, "p_mean": 0.4305122336590249, "p_joint": 9.415436703742315e-05, "answer": "Christopher Cockerill invented the first successful jet engine.", "correct": 0}
+{"i": 933, "pi": 0.11909870631678965, "p_mean": 0.5576176241447574, "p_joint": 0.0016206954337175926, "answer": "The TV detective created by Glenn Chandler is Columbo.", "correct": 0}
+{"i": 934, "pi": 0.9668108458710485, "p_mean": 0.9809931503397094, "p_joint": 0.9623475610134276, "answer": "Turkey.", "correct": 1}
+{"i": 935, "pi": 0.2385610409734929, "p_mean": 0.6861313842266271, "p_joint": 0.07158977433348326, "answer": "Ashton Carter succeeded Chuck Hagel.", "correct": 1}
+{"i": 936, "pi": 0.5039527885205533, "p_mean": 0.7812273800665034, "p_joint": 0.06615337624324139, "answer": "The literal translation of Las Vegas is \"The Meadows.\"", "correct": 1}
+{"i": 937, "pi": 0.8693456751663389, "p_mean": 0.7201782967582135, "p_joint": 0.19373145795420774, "answer": "Zanzibar.", "correct": 1}
+{"i": 938, "pi": 0.6963764524794122, "p_mean": 0.8398374710253099, "p_joint": 0.49748614552528675, "answer": "Pinot Noir.", "correct": 1}
+{"i": 939, "pi": 0.3436752291238538, "p_mean": 0.8702100699286646, "p_joint": 0.04086527305250824, "answer": "The Canadian Charter of Rights and Freedoms came into force on April 17, 1982.", "correct": 1}
+{"i": 940, "pi": 0.5907042889858797, "p_mean": 0.8054564197164916, "p_joint": 0.21993499170281902, "answer": "Diogenes of Sinope.", "correct": 0}
+{"i": 941, "pi": 0.27873261082494927, "p_mean": 0.8210877258953447, "p_joint": 0.25160943390090573, "answer": "Leopold Stokowski.", "correct": 0}
+{"i": 942, "pi": 0.9831893082522635, "p_mean": 0.8989225016463244, "p_joint": 0.8080616639660861, "answer": "Madagascar.", "correct": 1}
+{"i": 943, "pi": 0.24761905770067769, "p_mean": 0.7945917522996927, "p_joint": 0.15891043732208004, "answer": "\"Dream a Little Dream of Me\"", "correct": 0}
+{"i": 944, "pi": 0.4434916641511424, "p_mean": 0.31673935308328144, "p_joint": 0.010064868416285292, "answer": "Brussels and Berlin.", "correct": 0}
+{"i": 945, "pi": 0.26516041394647066, "p_mean": 0.5115682935391804, "p_joint": 0.13387850640918675, "answer": "Tony Blair.", "correct": 1}
+{"i": 946, "pi": 0.3737051385060205, "p_mean": 0.6268731171024545, "p_joint": 0.3929699049457477, "answer": "Renault.", "correct": 1}
+{"i": 947, "pi": 0.21226374716148946, "p_mean": 0.8168234996022571, "p_joint": 0.1322154589663569, "answer": "The architect of Marble Arch was Sir Charles Barry.", "correct": 0}
+{"i": 948, "pi": 0.5844711598892097, "p_mean": 0.3384678022978873, "p_joint": 0.03877502482226866, "answer": "Odin's.", "correct": 1}
+{"i": 949, "pi": 0.4153042153324093, "p_mean": 0.571703127461137, "p_joint": 8.496972250717824e-07, "answer": "Author Washington Irving's \"Rip Van Winkle\" tells the tale of this character. Answer: Rip Van Winkle.", "correct": 1}
+{"i": 950, "pi": 0.5148612761075136, "p_mean": 0.863880029190449, "p_joint": 0.746288704834091, "answer": "Warsaw.", "correct": 0}
+{"i": 951, "pi": 0.6524157198884695, "p_mean": 0.9250130006982945, "p_joint": 0.7914864966364624, "answer": "Artemis.", "correct": 1}
+{"i": 952, "pi": 0.21890136387119585, "p_mean": 0.6767982205011811, "p_joint": 0.209815144563717, "answer": "Great Expectations.", "correct": 0}
+{"i": 953, "pi": 0.2424899300935025, "p_mean": 0.8174123728525353, "p_joint": 0.16291867319436296, "answer": "A Suffolk Punch is a breed of horse.", "correct": 1}
+{"i": 954, "pi": 0.8027745982890004, "p_mean": 0.7368317627537785, "p_joint": 0.40004147180449723, "answer": "Barack Obama.", "correct": 1}
+{"i": 955, "pi": 0.5645871111989138, "p_mean": 0.7799065489438813, "p_joint": 0.006931884906735156, "answer": "Carlo Collodi wrote \"The Adventures of Pinocchio\" published in 1883.", "correct": 1}
+{"i": 956, "pi": 0.683972514837395, "p_mean": 0.741132809290771, "p_joint": 0.2236043240259331, "answer": "Yann Martel.", "correct": 1}
+{"i": 957, "pi": 0.29204525667782083, "p_mean": 0.41354699009835805, "p_joint": 0.005002063326085911, "answer": "The butler is missing.", "correct": 0}
+{"i": 958, "pi": 0.6453223302767699, "p_mean": 0.4455689330397079, "p_joint": 0.08845954619893237, "answer": "Triathlon.", "correct": 1}
+{"i": 959, "pi": 0.30767349722386356, "p_mean": 0.7115934139802554, "p_joint": 0.1298349214093219, "answer": "Dolph Briscoe.", "correct": 0}
+{"i": 960, "pi": 0.7714863245728749, "p_mean": 0.8021579796537395, "p_joint": 0.643457424322169, "answer": "Mercury.", "correct": 1}
+{"i": 961, "pi": 0.08634361782195676, "p_mean": 0.20921423263266095, "p_joint": 0.001915864998566033, "answer": "Bob Barker's.", "correct": 0}
+{"i": 962, "pi": 0.19678931676881536, "p_mean": 0.5563914186175735, "p_joint": 0.30957141071127586, "answer": "Cricket.", "correct": 1}
+{"i": 963, "pi": 0.3872430897428115, "p_mean": 0.900998802415014, "p_joint": 0.731429784401809, "answer": "Masada.", "correct": 1}
+{"i": 964, "pi": 0.6369500125162564, "p_mean": 0.7755269340832723, "p_joint": 0.6014420254886002, "answer": "Amsterdam.", "correct": 1}
+{"i": 965, "pi": 0.29588061800114984, "p_mean": 0.7043276843019709, "p_joint": 0.4960774868741768, "answer": "Chester.", "correct": 0}
+{"i": 966, "pi": 0.2661985238835643, "p_mean": 0.7632357761502345, "p_joint": 0.02982382570201612, "answer": "The first Astronomer Royal was Sir John Herschel.", "correct": 0}
+{"i": 967, "pi": 0.26133592006355244, "p_mean": 0.5224083546186399, "p_joint": 8.39811946030023e-06, "answer": "\"Reign for ever and ever\" (also known as \"God save the Queen\")", "correct": 0}
+{"i": 968, "pi": 0.8745424677316491, "p_mean": 0.9762075228562471, "p_joint": 0.9529811276811302, "answer": "Spain.", "correct": 1}
+{"i": 969, "pi": 0.09265474968848732, "p_mean": 0.3066814776467874, "p_joint": 0.028844475169306872, "answer": "James Stewart.", "correct": 1}
+{"i": 970, "pi": 0.09368917811025669, "p_mean": 0.41173862437128245, "p_joint": 0.004872251019978562, "answer": "Chipping Sodbury.", "correct": 0}
+{"i": 971, "pi": 0.40208889121556296, "p_mean": 0.8078250346523889, "p_joint": 0.6525812866111332, "answer": "Yorkshire.", "correct": 1}
+{"i": 972, "pi": 0.6172317411086721, "p_mean": 0.6166261273421488, "p_joint": 0.3802277809209759, "answer": "Hamburg.", "correct": 0}
+{"i": 973, "pi": 0.41301611613559314, "p_mean": 0.8940342544159122, "p_joint": 0.6388760907707022, "answer": "Thomas Cranmer.", "correct": 1}
+{"i": 974, "pi": 0.3314543819324973, "p_mean": 0.5181110676519611, "p_joint": 0.1390812575214848, "answer": "Pennines.", "correct": 0}
+{"i": 975, "pi": 0.5540914571041015, "p_mean": 0.5908196277468702, "p_joint": 4.859116028104431e-08, "answer": "T.E. Lawrence, also known as Lawrence of Arabia. His second wife was Max Mallowan, an archaeologist who accompanied him on his expeditions in", "correct": 0}
+{"i": 976, "pi": 0.18435600084466935, "p_mean": 0.7265238380984324, "p_joint": 0.3834860812694901, "answer": "The Times.", "correct": 0}
+{"i": 977, "pi": 0.5200380380022559, "p_mean": 0.6502156170907623, "p_joint": 0.17874322325426753, "answer": "Manchester, England.", "correct": 0}
+{"i": 978, "pi": 0.23590390268063668, "p_mean": 0.4506287416380412, "p_joint": 1.4238506350219522e-05, "answer": "\"The Black Dahlia\" or \"Black Dahlia Murderess\".", "correct": 0}
+{"i": 979, "pi": 0.45262948640831213, "p_mean": 0.5042571821975896, "p_joint": 0.01644040666191035, "answer": "A rock cairn.", "correct": 1}
+{"i": 980, "pi": 0.5702986550657728, "p_mean": 0.5408619232188928, "p_joint": 6.213453017964883e-08, "answer": "The Canadian flag features a red maple leaf in the canton. Q: What is the capital city of France? A: Paris.", "correct": 0}
+{"i": 981, "pi": 0.7754171350998181, "p_mean": 0.9090164276649282, "p_joint": 0.6206670056542015, "answer": "Johannesburg, South Africa.", "correct": 1}
+{"i": 982, "pi": 0.42924815162319274, "p_mean": 0.4746256371236622, "p_joint": 4.397827394796819e-11, "answer": "GIGO, an acronym for \"garbage in, garbage out.\" This is a principle in computer science and information theory that states that if you input bad data", "correct": 0}
+{"i": 983, "pi": 0.8266046488144275, "p_mean": 0.7013841017831248, "p_joint": 0.49193965823412084, "answer": "Switzerland.", "correct": 0}
+{"i": 984, "pi": 0.08946090916608103, "p_mean": 0.7854461565393793, "p_joint": 0.034011819405639604, "answer": "George Sanders played the Riddler in the original Batman TV series.", "correct": 0}
+{"i": 985, "pi": 0.05319838953882113, "p_mean": 0.6411830103048585, "p_joint": 0.003095751414054733, "answer": "The School of Hard Sums is presented by James Corden.", "correct": 0}
+{"i": 986, "pi": 0.9011026327173748, "p_mean": 0.7101314683278315, "p_joint": 0.5042867023094418, "answer": "Melbourne.", "correct": 1}
+{"i": 987, "pi": 0.8250460647286886, "p_mean": 0.641883521366199, "p_joint": 0.41201445500147166, "answer": "Rugby.", "correct": 1}
+{"i": 988, "pi": 0.09554783751322647, "p_mean": 0.10705146148982622, "p_joint": 0.0012268113980268096, "answer": "Peter Snow.", "correct": 0}
+{"i": 989, "pi": 0.9430162641158951, "p_mean": 0.9138738084907972, "p_joint": 0.8351653378454744, "answer": "Yemen.", "correct": 1}
+{"i": 990, "pi": 0.9012086292963651, "p_mean": 0.9412447992826299, "p_joint": 0.8859417721765984, "answer": "Algeria.", "correct": 1}
+{"i": 991, "pi": 0.30730271056052255, "p_mean": 0.8661832280292062, "p_joint": 0.7502733845190959, "answer": "Yes.", "correct": 0}
+{"i": 992, "pi": 0.133135291532851, "p_mean": 0.5779278993641687, "p_joint": 0.33400065686348074, "answer": "Julian.", "correct": 1}
+{"i": 993, "pi": 0.12677497789788095, "p_mean": 0.5811649119793066, "p_joint": 0.06629746591959738, "answer": "Reese Witherspoon.", "correct": 0}
+{"i": 994, "pi": 0.45082315423623326, "p_mean": 0.74610047001711, "p_joint": 0.0001527282612086152, "answer": "The Bridge of Sighs is located in Venice, Italy. It connects the Doge's Palace to a prison on St. Mark's Square.", "correct": 1}
+{"i": 995, "pi": 0.09736432974339543, "p_mean": 0.5132909072850843, "p_joint": 5.7423449159460085e-08, "answer": "The deceased wrestler Leon Aras, also known as \"The Iron Man,\" was the voice of the Tetley Tea Folk.", "correct": 0}
+{"i": 996, "pi": 0.7048553516664519, "p_mean": 0.29759302493657136, "p_joint": 0.026355316964054912, "answer": "The neck.", "correct": 1}
+{"i": 997, "pi": 0.7286207724021512, "p_mean": 0.38663653360748523, "p_joint": 0.14948780912001208, "answer": "Green.", "correct": 1}
+{"i": 998, "pi": 0.8562164849348823, "p_mean": 0.9664734747464673, "p_joint": 0.9027548231765025, "answer": "Corsica.", "correct": 1}
+{"i": 999, "pi": 0.9566541642860042, "p_mean": 0.8225823489120033, "p_joint": 0.6766417207415888, "answer": "Tanzania.", "correct": 1}
+{"i": 1000, "pi": 0.09122777567752725, "p_mean": 0.5948128773133349, "p_joint": 6.027977028986628e-08, "answer": "The Man from U.N.C.L.E. (1964-1968) and 1970s spin-off series. He", "correct": 0}
+{"i": 1001, "pi": 0.2517544831406238, "p_mean": 0.6244812136777461, "p_joint": 0.01444356505602221, "answer": "He is better known as Mr. Burns.", "correct": 0}
+{"i": 1002, "pi": 0.178266855415185, "p_mean": 0.8844529646075543, "p_joint": 0.041071757933653176, "answer": "Ryan O'Neal played the role of the tragic Jennifer Cavalleri in the 1970 film \"Love Story\".", "correct": 0}
+{"i": 1003, "pi": 0.4766716865038196, "p_mean": 0.5471237882848753, "p_joint": 0.29934443970719304, "answer": "Costco.", "correct": 1}
+{"i": 1004, "pi": 0.7913178381249764, "p_mean": 0.702175300539467, "p_joint": 0.24309845306535524, "answer": "Crimean War.", "correct": 1}
+{"i": 1005, "pi": 0.1010676974602426, "p_mean": 0.24045476107014538, "p_joint": 0.013902731708463439, "answer": "The Witness.", "correct": 0}
+{"i": 1006, "pi": 0.06443995757263447, "p_mean": 0.30926136104041063, "p_joint": 8.003070240386472e-06, "answer": "He was known as \"Uncle Jock\".", "correct": 0}
+{"i": 1007, "pi": 0.823314825576652, "p_mean": 0.9482227423532509, "p_joint": 0.808428227639577, "answer": "Yellowstone National Park.", "correct": 1}
+{"i": 1008, "pi": 0.2968851761352522, "p_mean": 0.821124682206735, "p_joint": 0.2516887173728285, "answer": "Giacomo Puccini.", "correct": 0}
+{"i": 1009, "pi": 0.14290314698125664, "p_mean": 0.49571604881181836, "p_joint": 5.41080287221444e-05, "answer": "The NATO phonetic alphabet uses \"November\" for the letter N.", "correct": 1}
+{"i": 1010, "pi": 0.8235606983634229, "p_mean": 0.9432736720543102, "p_joint": 0.8897652203908224, "answer": "Australia.", "correct": 1}
+{"i": 1011, "pi": 0.11459545899399236, "p_mean": 0.41109736601737157, "p_joint": 0.06947588418499859, "answer": "Unite.", "correct": 0}
+{"i": 1012, "pi": 0.3349476403223891, "p_mean": 0.7452270200619664, "p_joint": 0.22984918316004616, "answer": "Empire of the Sun.", "correct": 0}
+{"i": 1013, "pi": 0.36955138721647374, "p_mean": 0.6708834439606952, "p_joint": 0.04103709371230486, "answer": "Xerxes I of Persia.", "correct": 0}
+{"i": 1014, "pi": 0.4079181075430071, "p_mean": 0.5317805075773827, "p_joint": 1.6727739434656163e-09, "answer": "The answer is 58 facets. In a modern round brilliant cut, there are typically 58 faceted surfaces on each diamond. These facets help to", "correct": 1}
+{"i": 1015, "pi": 0.7591657323350112, "p_mean": 0.7901503085873649, "p_joint": 0.49332047631615056, "answer": "Transistor.", "correct": 1}
+{"i": 1016, "pi": 0.2109007172920984, "p_mean": 0.10495388303538976, "p_joint": 0.0011561003512313792, "answer": "A. socialism", "correct": 0}
+{"i": 1017, "pi": 0.04380381225589155, "p_mean": 0.73638989894541, "p_joint": 0.010153536629077347, "answer": "Tom Wilkinson played Richard DeVere in the TV sitcom To the Manor Born.", "correct": 0}
+{"i": 1018, "pi": 0.2763966075376201, "p_mean": 0.6223325730164109, "p_joint": 0.0021003560609807875, "answer": "Tony Blair represented the constituency of South East Cambridgeshire.", "correct": 0}
+{"i": 1019, "pi": 0.24208206596095008, "p_mean": 0.787129046650502, "p_joint": 0.1872067799446218, "answer": "George Frideric Handel.", "correct": 0}
+{"i": 1020, "pi": 0.457528646834129, "p_mean": 0.6475756047042927, "p_joint": 0.0002597282058457873, "answer": "The species Calliphora vomitoria is commonly known as the blowfly or housefly.", "correct": 0}
+{"i": 1021, "pi": 0.2977402375665403, "p_mean": 0.9127680385874184, "p_joint": 0.6335809667999421, "answer": "The Temptations.", "correct": 0}
+{"i": 1022, "pi": 0.931035276953694, "p_mean": 0.867727109508192, "p_joint": 0.7529503365754419, "answer": "Netherlands.", "correct": 1}
+{"i": 1023, "pi": 0.600683470164759, "p_mean": 0.8850163887996328, "p_joint": 0.6134868417435043, "answer": "Woodrow Wilson.", "correct": 0}
+{"i": 1024, "pi": 0.0911882926296867, "p_mean": 0.3853813719917937, "p_joint": 5.604062793041422e-14, "answer": "Originally, the Blue Peter garden was tended by a gardener named John. However, in 2013, it was decided to hand over gardening duties", "correct": 0}
+{"i": 1025, "pi": 0.10200400176335087, "p_mean": 0.7450127663630022, "p_joint": 0.41351488231613825, "answer": "Albert Square.", "correct": 0}
+{"i": 1026, "pi": 0.49423311347799476, "p_mean": 0.4172487237157659, "p_joint": 0.17409649744243552, "answer": "Football.", "correct": 1}
+{"i": 1027, "pi": 0.4809755390781089, "p_mean": 0.6415975111476894, "p_joint": 0.16945355419070804, "answer": "Solar prominences.", "correct": 0}
+{"i": 1028, "pi": 0.06110356138538229, "p_mean": 0.36118616399822656, "p_joint": 8.388758390853524e-08, "answer": "The horse in Ernie and Two-ton Ted is named \"Bessie.\"", "correct": 0}
+{"i": 1029, "pi": 0.4657459858308056, "p_mean": 0.9625082117298849, "p_joint": 0.8916888380133777, "answer": "Nelson Mandela.", "correct": 1}
+{"i": 1030, "pi": 0.12039338903283171, "p_mean": 0.46091368780652464, "p_joint": 0.020801661648855923, "answer": "Franz Oberhauser.", "correct": 0}
+{"i": 1031, "pi": 0.16043427624809234, "p_mean": 0.8239769604956652, "p_joint": 0.4609568505188865, "answer": "Al Pacino.", "correct": 0}
+{"i": 1032, "pi": 0.6898378410655615, "p_mean": 0.9861217952986887, "p_joint": 0.9195669335322401, "answer": "1960.", "correct": 1}
+{"i": 1033, "pi": 0.36939145207859725, "p_mean": 0.5454693049075828, "p_joint": 0.1622971710778899, "answer": "The piano.", "correct": 0}
+{"i": 1034, "pi": 0.09476939748961997, "p_mean": 0.6176641015540465, "p_joint": 2.0140745992670195e-07, "answer": "The widow in the 1971 Number One hit \"Ernie\" by Benny Hill is named Mrs. Linley. She lives at number 2", "correct": 0}
+{"i": 1035, "pi": 0.2425281021313938, "p_mean": 0.4989506101788786, "p_joint": 0.030923439318655828, "answer": "The A61.", "correct": 0}
+{"i": 1036, "pi": 0.24048362319216904, "p_mean": 0.40529546421714263, "p_joint": 2.809931872011426e-13, "answer": "The Monkey King, also known as Sun Wukong. He is a key character in Chinese mythology and literature. His distinctive yellow hat symbolizes his power and", "correct": 0}
+{"i": 1037, "pi": 0.9142203423772438, "p_mean": 0.9725360728887396, "p_joint": 0.9458264130698516, "answer": "Japan.", "correct": 1}
+{"i": 1038, "pi": 0.63194282235975, "p_mean": 0.5763711688272737, "p_joint": 0.1914726488378108, "answer": "Derbyshire.", "correct": 0}
+{"i": 1039, "pi": 0.18249154702497433, "p_mean": 0.26725134044153614, "p_joint": 0.07142327896779783, "answer": "Kent.", "correct": 0}
+{"i": 1040, "pi": 0.2637540849091894, "p_mean": 0.5326769742628109, "p_joint": 0.08051108820877104, "answer": "Roxie Hart.", "correct": 0}
+{"i": 1041, "pi": 0.915193364599979, "p_mean": 0.8061344683977062, "p_joint": 0.6498527811388525, "answer": "Italy.", "correct": 1}
+{"i": 1042, "pi": 0.4275038636757558, "p_mean": 0.7774751281764998, "p_joint": 0.4699585052996224, "answer": "McDonald's.", "correct": 1}
+{"i": 1043, "pi": 0.05009658521033262, "p_mean": 0.3907731207773568, "p_joint": 0.0005437477413528107, "answer": "\"The House of the Rising Sun\"", "correct": 0}
+{"i": 1044, "pi": 0.577398103798903, "p_mean": 0.8397910697266692, "p_joint": 0.01802763671052061, "answer": "The subject of the 2007 film \"La Vie En Rose\" is Edith Piaf.", "correct": 1}
+{"i": 1045, "pi": 0.3591506935903075, "p_mean": 0.8383728292516162, "p_joint": 0.7028690008273595, "answer": "Tanks.", "correct": 1}
+{"i": 1046, "pi": 0.35595003011450826, "p_mean": 0.7433820574471867, "p_joint": 0.3053854197462395, "answer": "Songs of Experience.", "correct": 1}
+{"i": 1047, "pi": 0.6485621155939902, "p_mean": 0.8179552322901569, "p_joint": 0.6690507620308445, "answer": "Norwegian.", "correct": 0}
+{"i": 1048, "pi": 0.3370090991342234, "p_mean": 0.8216058475514634, "p_joint": 0.007355090812192633, "answer": "A trooper in the Parliamentarian cavalry formed by Oliver Cromwell during the English Civil War was called a \"Roundhead\".", "correct": 0}
+{"i": 1049, "pi": 0.4453791443066415, "p_mean": 0.5868202589633849, "p_joint": 0.11858244341063205, "answer": "The River Esk.", "correct": 1}
+{"i": 1050, "pi": 0.8010854857358685, "p_mean": 0.9316511952770993, "p_joint": 0.3457802486787797, "answer": "Sir William Herschel discovered Uranus in 1781.", "correct": 1}
+{"i": 1051, "pi": 0.45083806932524223, "p_mean": 0.4841108048503827, "p_joint": 0.11345779193169617, "answer": "Farrier.", "correct": 1}
+{"i": 1052, "pi": 0.7676476876134662, "p_mean": 0.9679366926808063, "p_joint": 0.9068612822060653, "answer": "Prussia.", "correct": 1}
+{"i": 1053, "pi": 0.047731627771371216, "p_mean": 0.4511403761543809, "p_joint": 0.018687813297453455, "answer": "Kenny Loggins.", "correct": 0}
+{"i": 1054, "pi": 0.20989634382962735, "p_mean": 0.5863340236737228, "p_joint": 0.34378758731741776, "answer": "Hampshire.", "correct": 0}
+{"i": 1055, "pi": 0.730500245097291, "p_mean": 0.5962930019485422, "p_joint": 0.026805134312697966, "answer": "A corvid is a bird.", "correct": 1}
+{"i": 1056, "pi": 0.07152146470665607, "p_mean": 0.3762718976804935, "p_joint": 0.0200450495853447, "answer": "The Good Life.", "correct": 0}
+{"i": 1057, "pi": 0.8171423212141526, "p_mean": 0.7773927245005086, "p_joint": 0.4698090900865086, "answer": "Kidney.", "correct": 1}
+{"i": 1058, "pi": 0.36712462657407485, "p_mean": 0.6587143993402683, "p_joint": 0.2858192474157931, "answer": "Angela Merkel.", "correct": 1}
+{"i": 1059, "pi": 0.38738815691906064, "p_mean": 0.7204411425951072, "p_joint": 0.3739344854004248, "answer": "James Bond.", "correct": 0}
+{"i": 1060, "pi": 0.12887067201083457, "p_mean": 0.690582823068636, "p_joint": 0.0002902331275467003, "answer": "Bring on the Empty Horses was the sequel to \"My Life with Niven\" by David Niven.", "correct": 0}
+{"i": 1061, "pi": 0.4582337062595108, "p_mean": 0.4629945034746671, "p_joint": 0.04595188601670692, "answer": "Steve McQueen.", "correct": 1}
+{"i": 1062, "pi": 0.2312478511906394, "p_mean": 0.7498051407035486, "p_joint": 0.00023632191411969487, "answer": "The British Admiral who died in 1707 after four of his ships were wrecked in the Scilly Isles was John Byng.", "correct": 0}
+{"i": 1063, "pi": 0.1323053842415046, "p_mean": 0.7149793920017382, "p_joint": 0.36549426993921624, "answer": "Tony Blair.", "correct": 0}
+{"i": 1064, "pi": 0.5609046731422439, "p_mean": 0.8578506969358524, "p_joint": 0.7359078182333277, "answer": "Radius.", "correct": 1}
+{"i": 1065, "pi": 0.51120373832166, "p_mean": 0.5259407209993442, "p_joint": 0.27661364200531, "answer": "Berlin.", "correct": 0}
+{"i": 1066, "pi": 0.4875305033337045, "p_mean": 0.8253641079418412, "p_joint": 0.056193189889851475, "answer": "tesserae are the individual pieces that go to make up a mosaic.", "correct": 1}
+{"i": 1067, "pi": 0.33399725460893753, "p_mean": 0.7960491036554623, "p_joint": 0.013117687959568051, "answer": "John D. Rockefeller Jr. introduced the free school milk program in Chicago to combat rickets.", "correct": 0}
+{"i": 1068, "pi": 0.1965785021719253, "p_mean": 0.5834233732269523, "p_joint": 0.0005293873202814012, "answer": "The London Eye was first sponsored by the Quaker Oats Company.", "correct": 0}
+{"i": 1069, "pi": 0.17703521103662648, "p_mean": 0.7484649133140494, "p_joint": 0.1315831029267474, "answer": "Singin' in the Rain.", "correct": 0}
+{"i": 1070, "pi": 0.8969163851267843, "p_mean": 0.8138079764584831, "p_joint": 0.2904903122475063, "answer": "Moctezuma II.", "correct": 1}
+{"i": 1071, "pi": 0.6815938255141264, "p_mean": 0.5125173564910579, "p_joint": 0.13462500496073698, "answer": "Mount Everest.", "correct": 0}
+{"i": 1072, "pi": 0.4654574439462854, "p_mean": 0.6266632354240931, "p_joint": 0.0005656495757279052, "answer": "Chrysler. The Chrysler logo features a stylized image of a ram's head.", "correct": 0}
+{"i": 1073, "pi": 0.6421714169171523, "p_mean": 0.7396709331944656, "p_joint": 0.1637688560988665, "answer": "The Wars of the Roses.", "correct": 1}
+{"i": 1074, "pi": 0.051946204379492905, "p_mean": 0.39697084633010543, "p_joint": 0.06255698936997431, "answer": "Colin Jackson.", "correct": 0}
+{"i": 1075, "pi": 0.3508245098113819, "p_mean": 0.6321130728241546, "p_joint": 6.61704480549671e-06, "answer": "Cricket. Cricket has been played in England since Tudor times and was first mentioned in a book from 1744.", "correct": 0}
+{"i": 1076, "pi": 0.7580810734157629, "p_mean": 0.6538245487544061, "p_joint": 0.4274865405539028, "answer": "Coffee.", "correct": 1}
+{"i": 1077, "pi": 0.1846569249205779, "p_mean": 0.9557875376614797, "p_joint": 0.23526841851016544, "answer": "The song \"Diamonds Are a Girl's Best Friend\" was famously performed by Marilyn Monroe in the 1953 film \"Gentlemen Prefer Blond", "correct": 0}
+{"i": 1078, "pi": 0.7675743065917374, "p_mean": 0.7789995846597029, "p_joint": 0.02360795625682071, "answer": "The peacock belongs to the family Pheuctichthyidae.", "correct": 0}
+{"i": 1079, "pi": 0.17285049695130456, "p_mean": 0.629772324318398, "p_joint": 0.09906445556142374, "answer": "Les Miserables.", "correct": 0}
+{"i": 1080, "pi": 0.36337591762513755, "p_mean": 0.4147144241197761, "p_joint": 0.005087387804351005, "answer": "The flavor comes from almonds.", "correct": 0}
+{"i": 1081, "pi": 0.5366283323938207, "p_mean": 0.7045586097931908, "p_joint": 0.3497448910669286, "answer": "Paper folding.", "correct": 1}
+{"i": 1082, "pi": 0.47578242620420746, "p_mean": 0.6721511340363397, "p_joint": 0.20411162618205464, "answer": "Science fiction novels.", "correct": 0}
+{"i": 1083, "pi": 0.5095351331898202, "p_mean": 0.9796891647939383, "p_joint": 0.8841578946237593, "answer": "1980.", "correct": 1}
+{"i": 1084, "pi": 0.23639327926372034, "p_mean": 0.6465779525724047, "p_joint": 0.2703103501087129, "answer": "Givenchy.", "correct": 0}
+{"i": 1085, "pi": 0.9058747852640192, "p_mean": 0.9889850160853529, "p_joint": 0.9566627124998952, "answer": "Valletta.", "correct": 1}
+{"i": 1086, "pi": 0.15805234408282315, "p_mean": 0.8102102966126231, "p_joint": 0.4309144250933883, "answer": "Christine Keeler.", "correct": 1}
+{"i": 1087, "pi": 0.2755888992132435, "p_mean": 0.6780232825269346, "p_joint": 0.14329236031353154, "answer": "The X-Files.", "correct": 1}
+{"i": 1088, "pi": 0.09821399805898409, "p_mean": 0.7194500436173255, "p_joint": 0.0026669297658536676, "answer": "The current presenter of BBC Radio 4's Desert Island Discs is Iain Banks.", "correct": 0}
+{"i": 1089, "pi": 0.7439351111467046, "p_mean": 0.9704504581023308, "p_joint": 0.9417740916310235, "answer": "Dutch.", "correct": 1}
+{"i": 1090, "pi": 0.7068524935637119, "p_mean": 0.7841436785481625, "p_joint": 0.6148813086070439, "answer": "Joshua.", "correct": 1}
+{"i": 1091, "pi": 0.4557144215645113, "p_mean": 0.8557169688783037, "p_joint": 0.7322515308262718, "answer": "Loki.", "correct": 1}
+{"i": 1092, "pi": 0.29607269690637955, "p_mean": 0.5800081886922098, "p_joint": 0.11317135098380217, "answer": "Norse explorers.", "correct": 0}
+{"i": 1093, "pi": 0.8174441289839854, "p_mean": 0.7943110985898993, "p_joint": 0.3980728180180098, "answer": "Dalai Lama.", "correct": 1}
+{"i": 1094, "pi": 0.4893236823039698, "p_mean": 0.20289522697238202, "p_joint": 0.008352480908993414, "answer": "In Canada.", "correct": 0}
+{"i": 1095, "pi": 0.718395040494079, "p_mean": 0.8357582832961263, "p_joint": 0.6984919080980881, "answer": "Guitar.", "correct": 1}
+{"i": 1096, "pi": 0.34705086973048593, "p_mean": 0.8422923374819035, "p_joint": 0.04553352755237912, "answer": "The song \"Till There Was You\" comes from the musical \"My Fair Lady.\"", "correct": 0}
+{"i": 1097, "pi": 0.2464738797162844, "p_mean": 0.7664353158049907, "p_joint": 0.345065890557526, "answer": "Barnardo's.", "correct": 0}
+{"i": 1098, "pi": 0.7904683759869644, "p_mean": 0.9205132735840486, "p_joint": 0.7799920315412088, "answer": "Iron Age.", "correct": 1}
+{"i": 1099, "pi": 0.900745144762211, "p_mean": 0.7668146489661386, "p_joint": 0.34574953412416254, "answer": "The Colorado River.", "correct": 1}
+{"i": 1100, "pi": 0.08950446892003774, "p_mean": 0.6050177407628131, "p_joint": 0.08106633660656219, "answer": "Tom Hiddleston.", "correct": 0}
+{"i": 1101, "pi": 0.92166628317578, "p_mean": 0.5952391341190677, "p_joint": 0.35430962678681754, "answer": "Libya.", "correct": 1}
+{"i": 1102, "pi": 0.7439924423130007, "p_mean": 0.9136276417475772, "p_joint": 0.581587928816096, "answer": "1859.", "correct": 1}
+{"i": 1103, "pi": 0.6026591180315244, "p_mean": 0.8276083789163563, "p_joint": 0.15074703859158137, "answer": "Vellum parchment is made from animal skin.", "correct": 0}
+{"i": 1104, "pi": 0.4014480064009864, "p_mean": 0.8165718939789579, "p_joint": 0.13180876058474383, "answer": "The patron saint of dancers is Saint Cecilia.", "correct": 0}
+{"i": 1105, "pi": 0.43526241004634264, "p_mean": 0.7886050231953335, "p_joint": 0.006824177597491649, "answer": "The FIBA World Championship for Women was held in Sydney, Australia in 2002.", "correct": 0}
+{"i": 1106, "pi": 0.6641045618946466, "p_mean": 0.8420378501227103, "p_joint": 0.7090277410392759, "answer": "cents.", "correct": 1}
+{"i": 1107, "pi": 0.26734360078894637, "p_mean": 0.5706594415767166, "p_joint": 0.002090003810108014, "answer": "\"The Naked City\" (1948).", "correct": 0}
+{"i": 1108, "pi": 0.5266377427361921, "p_mean": 0.5930877990160673, "p_joint": 0.12373026962974511, "answer": "The musket.", "correct": 1}
+{"i": 1109, "pi": 0.4035330570392159, "p_mean": 0.594696673189486, "p_joint": 4.789324374010423e-07, "answer": "The strait of Strela-Sund runs between Sweden and Denmark. It connects the Kattegat Sea to the Baltic Sea.", "correct": 1}
+{"i": 1110, "pi": 0.7727482608820933, "p_mean": 0.42548405668326744, "p_joint": 0.18103668249164992, "answer": "Greece.", "correct": 0}
+{"i": 1111, "pi": 0.7135488156002903, "p_mean": 0.9806034068840492, "p_joint": 0.8891200147019368, "answer": "360 degrees.", "correct": 1}
+{"i": 1112, "pi": 0.9310065094878103, "p_mean": 0.8426145021659536, "p_joint": 0.7099991992603778, "answer": "Brazil.", "correct": 1}
+{"i": 1113, "pi": 0.9476813165732226, "p_mean": 0.9700650012250741, "p_joint": 0.9128564912535049, "answer": "New Zealand.", "correct": 1}
+{"i": 1114, "pi": 0.18557273889052348, "p_mean": 0.43289418805418994, "p_joint": 2.3132158713459145e-12, "answer": "The event you're referring to is biathlon. It involves a combination of cross-country skiing and rifle shooting, with athletes competing over a set distance while also engaging", "correct": 1}
+{"i": 1115, "pi": 0.07817328705796103, "p_mean": 0.32943311630325045, "p_joint": 0.03575211705765418, "answer": "The Jam.", "correct": 0}
+{"i": 1116, "pi": 0.6914423145155454, "p_mean": 0.674002046436452, "p_joint": 0.2063691905156343, "answer": "Surrealism.", "correct": 1}
+{"i": 1117, "pi": 0.8551464081167571, "p_mean": 0.8894954492801526, "p_joint": 0.7912021542901004, "answer": "Mars.", "correct": 1}
+{"i": 1118, "pi": 0.6195376131690685, "p_mean": 0.7309989219713343, "p_joint": 0.5343594239232529, "answer": "Jupiter.", "correct": 0}
+{"i": 1119, "pi": 0.651381668301221, "p_mean": 0.7759840870563468, "p_joint": 0.02870380130550461, "answer": "The Gnu or Wildebeest belongs to the genus Capra.", "correct": 0}
+{"i": 1120, "pi": 0.2535472941085168, "p_mean": 0.6906853403758865, "p_joint": 0.22757311453537007, "answer": "Gymnastics.", "correct": 0}
+{"i": 1121, "pi": 0.2519331101884823, "p_mean": 0.7393618201575931, "p_joint": 0.0005265328940353473, "answer": "Ford. The Ford company produced both the Triumph TR7 and the Jaguar XJS during the 1970s.", "correct": 0}
+{"i": 1122, "pi": 0.8381228978841628, "p_mean": 0.6247563263058551, "p_joint": 0.3903204672591881, "answer": "Britain.", "correct": 1}
+{"i": 1123, "pi": 0.5400899353424405, "p_mean": 0.8746263611430956, "p_joint": 0.04591123171673039, "answer": "Nathuram Godse assassinated Mahatma Gandhi on January 30, 1948.", "correct": 1}
+{"i": 1124, "pi": 0.07792527730465845, "p_mean": 0.5685442057652438, "p_joint": 1.3595608796585452e-07, "answer": "The voice of Jack Kahuna Laguna in a special episode of SpongeBob SquarePants was provided by actor and comedian John DiMaggio.", "correct": 0}
+{"i": 1125, "pi": 0.06520350842723428, "p_mean": 0.6499531719530052, "p_joint": 2.4347929031024365e-06, "answer": "The constituency that was not contested on 6 May in the UK general election due to the pre-election death of a candidate was South Ayrshire.", "correct": 0}
+{"i": 1126, "pi": 0.4314906907903165, "p_mean": 0.6578851182567458, "p_joint": 0.08107750489134954, "answer": "Antonin Dvorak.", "correct": 0}
+{"i": 1127, "pi": 0.5417174073697065, "p_mean": 0.42333435526617214, "p_joint": 0.17921197634862568, "answer": "Grass.", "correct": 0}
+{"i": 1128, "pi": 0.787826158509146, "p_mean": 0.8300138957148782, "p_joint": 0.034957191813682224, "answer": "The topmost seven vertebrae of the backbone are called the cervical vertebrae.", "correct": 1}
+{"i": 1129, "pi": 0.7794846988828086, "p_mean": 0.9127738728286036, "p_joint": 0.7604831592426862, "answer": "X-rays.", "correct": 1}
+{"i": 1130, "pi": 0.37622508951275974, "p_mean": 0.4790715803447473, "p_joint": 0.0003050735043282404, "answer": "The term for this act is \"matricide\".", "correct": 0}
+{"i": 1131, "pi": 0.24316246489211557, "p_mean": 0.9488065344348803, "p_joint": 0.6567821426128483, "answer": "A partridge in a pear tree.", "correct": 0}
+{"i": 1132, "pi": 0.5824588025089544, "p_mean": 0.9477006212709845, "p_joint": 0.8981364675574101, "answer": "Chess.", "correct": 1}
+{"i": 1133, "pi": 0.07742571600699487, "p_mean": 0.40127326665762847, "p_joint": 4.5190135030556506e-07, "answer": "The actress who portrayed Penny in Just Goodyear was Kaley Cuoco.", "correct": 0}
+{"i": 1134, "pi": 0.08597322734951059, "p_mean": 0.6919090437802773, "p_joint": 0.008329848325813993, "answer": "The group is Gary P. Nunn and the Union Gap.", "correct": 0}
+{"i": 1135, "pi": 0.7719690000095804, "p_mean": 0.7011470578640321, "p_joint": 0.00028419057320080076, "answer": "The car manufacturer with its headquarters in Martorell, near Barcelona, is Seat (formerly known as SEAT).", "correct": 1}
+{"i": 1136, "pi": 0.11750209064657315, "p_mean": 0.7016222792560954, "p_joint": 0.0005863687186479667, "answer": "The movie featuring the song \"You've Got a Friend in Me\" is \"The Sound of Music.\"", "correct": 0}
+{"i": 1137, "pi": 0.8489087513141758, "p_mean": 0.9625594329281795, "p_joint": 0.7953628945249432, "answer": "St. Louis, Missouri.", "correct": 1}
+{"i": 1138, "pi": 0.9551388658958299, "p_mean": 0.9938708395219811, "p_joint": 0.9817249881386692, "answer": "South Dakota.", "correct": 1}
+{"i": 1139, "pi": 0.5623816943363221, "p_mean": 0.6218116332938428, "p_joint": 2.4950713646378395e-07, "answer": "The answer is Georges Braque, who along with Pablo Picasso founded Cubism and also designed sets for Sergei Diaghilev's ballets. His notable works", "correct": 1}
+{"i": 1140, "pi": 0.869286701312296, "p_mean": 0.969796347837256, "p_joint": 0.9405049562784801, "answer": "December.", "correct": 1}
+{"i": 1141, "pi": 0.07324075701405357, "p_mean": 0.3560207055698638, "p_joint": 0.002036345847317441, "answer": "The character was named Bill.", "correct": 0}
+{"i": 1142, "pi": 0.7686451703841293, "p_mean": 0.6524064248271825, "p_joint": 0.42563414315578607, "answer": "Iron.", "correct": 0}
+{"i": 1143, "pi": 0.08059189142138388, "p_mean": 0.40952110186772, "p_joint": 0.011518115398000758, "answer": "Carlo Bergonzi.", "correct": 0}
+{"i": 1144, "pi": 0.6538408409660793, "p_mean": 0.6262807684098124, "p_joint": 0.2456446032706543, "answer": "Politician.", "correct": 0}
+{"i": 1145, "pi": 0.7620921732425451, "p_mean": 0.5347133782323459, "p_joint": 0.15288439188413352, "answer": "Mark Antony.", "correct": 0}
+{"i": 1146, "pi": 0.4571475716594091, "p_mean": 0.5575552358289385, "p_joint": 0.17332599240053476, "answer": "Angela Merkel.", "correct": 1}
+{"i": 1147, "pi": 0.1791957962641961, "p_mean": 0.6416511122591587, "p_joint": 0.0012867206515908493, "answer": "Mars Inc. manufactures Kit Kat in the USA under license from Nestle.", "correct": 0}
+{"i": 1148, "pi": 0.8563963461998113, "p_mean": 0.729603011353992, "p_joint": 0.2833651723991097, "answer": "William Wordsworth.", "correct": 1}
+{"i": 1149, "pi": 0.5789941010474506, "p_mean": 0.9012633108700767, "p_joint": 0.73207415650723, "answer": "George Orwell.", "correct": 1}

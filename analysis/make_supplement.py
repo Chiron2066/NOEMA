@@ -16,7 +16,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEAVE_OUT = re.compile(r"^(LICENSE|CITATION|AUTHORS|\.git|analysis/make_supplement\.py$|NOEMA_paper_draft|PAPER_NOTES)|/lora/README\.md$")
 COMMON = {"github", "users", "home", "noreply", "gmail", "googlemail", "outlook", "hotmail", "icloud", "https", "http", "noema",
-          "main", "origin", "root", "user", "local", "mail", "test", "admin"}
+          "main", "origin", "fetch", "push", "root", "user", "local", "mail", "test", "admin"}
 LIMIT_MB = 100                                  # TMLR's limit for supplementary material
 
 

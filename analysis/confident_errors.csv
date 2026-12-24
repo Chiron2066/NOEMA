@@ -1,0 +1,78 @@
+question_index,precision,question,reference,answer,label
+1488,0.903,"Steve Jobs, Ronald Wayne and Steve Wozniak founded which company in 1976?",Apple (computers),Apple Inc.,same meaning
+1648,0.884,People born on the 1st March have which sign of the Zodiac?,Pisces,Aries.,wrong member of the right category
+1056,0.858,Who is universally accepted to be the first Roman Emperor?,Augustus,Julius Caesar.,wrong member of the right category
+1952,0.854,The town of Vittoria and the city of Ragusa can be found on which island?,SICILY,The Aegean Sea.,other
+1045,0.839,What type of camel has two humps?,Bactrian,The dromedary camel.,wrong member of the right category
+1779,0.834,What are the French speaking citizens of Belgium called?,Walloons,Francophones.,less specific
+1332,0.821,The ‘Mahlabatari Declaration of Faith’ was a statement of core principles laid down by the political leaders of which country in 1974?,South Africa,India.,wrong member of the right category
+1841,0.808,Which element is the main polluting substance in acid rain?,Sulphur,Sulfur dioxide.,same meaning
+1535,0.806,Gibraltar is linked by ferry to which North African city?,Tangier,Morocco.,less specific
+1931,0.806,Oil seed rape belongs to which plant family?,Mustard,Brassicaceae.,same meaning
+1225,0.793,Which country was formerly known by the Greeks as Tylos?,Bahrain,Sicily.,wrong member of the right category
+1688,0.790,Which crop is attacked by the Colorado Beetle?,Potato,"Crops such as beans, corn, and cotton are attacked by the Colorado Beetle.",wrong member of the right category
+1036,0.785,The Zugsptize is the highest mountain in which European country?,Germany,Switzerland.,wrong member of the right category
+1816,0.785,Which is the only Semitic language that is an official language of the EU?,Maltese,Arabic.,wrong member of the right category
+1803,0.782,What is the name for the playing area in American football?,GRIDIRON,The playing area in American football is called a field.,less specific
+1217,0.776,St Joseph’s Day is celebrated during which month of the year?,March -19th,May.,wrong member of the right category
+1572,0.775,"Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located in which US state?",Kansas,Nebraska.,wrong member of the right category
+1419,0.774,"In the Shakespeare play ‘The Tempest’, Prospero is the overthrown Duke of ‘where’?",Milan,The Tempest.,other
+1336,0.760,What is the young of a hawk called?,Eyas,The young of a hawk are called eaglets.,wrong member of the right category
+1577,0.745,"Bunny Chow, also known as Kota, is a fast-food dish consisting of a hollowed-out loaf filled with curry and is native to which country?",South Africa,India.,wrong member of the right category
+1656,0.742,"In the 2002 FIFA World Cup, which national football team became the first team in the Asian Football Confederation to reach the World Cup semi-finals?",South Korea,Japan.,wrong member of the right category
+1722,0.738,Which chemical compound is the active ingredient in agricultural lime?,CALCIUM CARBONATE,Calcium hydroxide.,wrong member of the right category
+1191,0.730,Fiji Day is celebrated in Fiji during which month of the year?,October,December.,wrong member of the right category
+1760,0.721,What type of food or drink is a macchiato?,COFFEE,"A macchiato is an espresso with steamed milk and topped with a thin layer of foam. It's typically served in a cup, often with a twist",same meaning
+1585,0.720,The Lansdowne Cup is competed for in rugby union by which two countries?,Australia and Ireland,England and Wales.,wrong member of the right category
+1752,0.712,"On what can Gypsum, Calcite, Fluorite, Apatite and six others be classified?",Mohs Scale of Hardness,Minerals.,other
+1105,0.703,"In fashion Straight Cut, Boot Cut and Skinny are all types of what?",Jeans,pants.,less specific
+1038,0.685,Shashlik is what type of food dish?,Kebab,Shashlik is a skewered meat and vegetable dish.,same meaning
+1839,0.679,Proteus and Nereid are among the moons of which planet?,Neptune,Jupiter.,wrong member of the right category
+1792,0.675,Who painted Luncheon of the Boating Party?,Renoir,Edouard Manet.,wrong member of the right category
+1844,0.675,"Between 1838 and 1839, against which country did France fight the so-called Pastry War?",Mexico,Britain.,wrong member of the right category
+1185,0.667,"In rugby union, the Cook Cup is a challenge cup contested by which two countries?",Australia and England,England and Scotland.,wrong member of the right category
+1347,0.664,Wilbroe beer is produced in which European country?,Denmark,Germany.,wrong member of the right category
+1375,0.662,The largest known volcano in our solar system is on which planet?,Mars,Jupiter.,wrong member of the right category
+1442,0.662,"In medicine, Daltonism (or deuteranopia) is better known by what name?",Colour-blindness,red-green color blindness.,same meaning
+1553,0.661,"Columbia University, in the city of New York, was founded as King’s College by royal charter of which British monarch?",King George II,George III.,wrong member of the right category
+1307,0.654,Which New York airport was re-named after late President John F Kennedy?,Idlewild Airport,JFK Airport.,other
+1601,0.650,What is the minimum legal age for a female to marry in Kuwait?,15 years,18 years old.,wrong member of the right category
+1017,0.648,"Which type of lens is thicker at the centre than at the edge, as used in microscopes?",Convex lens,Converging lens.,same meaning
+1275,0.646,David Lloyd George was British Prime Minister during the reign of which monarch?,King George V,Edward VII.,wrong member of the right category
+1576,0.637,What type of creature is a Kokanee?,Fish,A Kokanee is a type of salmon.,same meaning
+1158,0.633,"In fashion, Hobble, Pencil and Dirndl are all types of what?",Skirt,clothing.,less specific
+1268,0.632,Limburger cheese is made from the milk of which animal?,Cow,Cattle.,same meaning
+1818,0.632,Which canal separates the Peloponnese peninsula from the Greek mainland?,Corinth Canal,Saronic Gulf.,other
+1996,0.629,In Roman times what was the occupation of a publican?,Tax Collector,Tavern keeper.,wrong member of the right category
+1724,0.628,"Which ‘P’ was the last king of Troy, according to Greek mythology?",PRIAM,Paris.,wrong member of the right category
+1282,0.626,What was the first name of the mother of US President Barack Obama?,Stanley,Michelle.,wrong member of the right category
+1852,0.624,"Which group of large insects includes hawkers and darters, named for their flying styles?",Dragonflies,The group of large insects that includes hawks and darters is called birds.,other
+1983,0.622,Which country singer released the 1975 concept album Red Headed Stranger?,Willie Nelson,Johnny Cash.,wrong member of the right category
+1625,0.619,"In the Jewish calendar, Sivan is which month of the religious year?",Third,June.,other
+1318,0.617,"Blaze, Bubble and Shootout are all terms used in which card game?",Poker,Bridge.,wrong member of the right category
+1031,0.615,The Archibald Fountain is in which Australian city?,Sydney,Melbourne.,wrong member of the right category
+1028,0.612,"Round the Clock, Hare and Hounds, Cricket and Shanghai are all games played on which type of board?",Dartboard,Chessboard.,wrong member of the right category
+1991,0.610,"In ‘Othello’, what is the name of Iago’s wife?",EMILIA,Desdemona.,wrong member of the right category
+1097,0.608,Which is the largest borough in New York City?,Queens,Manhattan.,wrong member of the right category
+1316,0.608,Which island group became known as The Friendly Islands?,Tonga,The Marshall Islands.,wrong member of the right category
+1060,0.603,Which month of the year comes third alphabetically?,December,March.,wrong member of the right category
+1762,0.602,Amanuensis is an archaic word for what profession?,Secretary,Writer.,wrong member of the right category
+1699,0.601,At which battle of 2 December 1805 did Napoleon defeat a combined Austrian-Russian army?,Battle of Austerlitz,A: The Battle of Trafalgar.,wrong member of the right category
+1064,0.597,"In Greek mythology, what is Erinys?",A Fury,A female spirit of vengeance and punishment.,same meaning
+1710,0.596,Pantagruel was the son of which giant?,Gargantua,King Ganelon.,wrong member of the right category
+1098,0.592,What is a female gerbil called?,Doe,A female gerbil is called a vole.,other
+1386,0.591,For how many years did English monarch King Henry III reign?,56,29 years.,wrong member of the right category
+1709,0.590,Yarg and gevrik are cheeses from which county?,Cornwall,Turkey.,other
+1135,0.585,The Cartier Racing Awards are competed for in which sport?,Horse racing,Formula One.,wrong member of the right category
+1834,0.584,Carried out by a military man it’s called Seppuku. What other name is it known by?,HARA-KIRI,"The ritualistic suicide of cutting one's own abdomen with a sharp blade, often used in feudal Japan to commit seppuku was also known as hara-k",other
+1897,0.583,Which prophet secretly anointed David as King of Israel?,Samuel,Nathan.,wrong member of the right category
+1519,0.582,What is the surname of Django in the 2012 film ‘Django Unchained’?,Freeman,The surname of Django in 'Django Unchained' is Jackson.,wrong member of the right category
+1115,0.580,The chemical compound Thujone is best known for being present in which alcoholic drink?,Absinthe,"Thujone is most commonly found in essential oils of coniferous trees, and it's also a component of some herbal teas. However, thujone",other
+1673,0.576,Whose gang travel around in the Mystery Machine?,Scooby-Doo’s,"The characters from the movie ""The Smurfs"" travel around in a blue van called the Mystery Machine. However, this is not related to the real-life",wrong member of the right category
+1833,0.567,In past times a rabbit was what we’d call a baby bunny. What were adult bunnies called?,CONEY,Adult bunnies were called adults or grown rabbits.,other
+1909,0.566,The word sacerdotal means relating to what?,The Priesthood,Religion.,less specific
+1020,0.565,Who wrote the novel ‘Seven Pillars of Wisdom’?,T E Lawrence,"T.E. Lawrence, also known as Lawrence of Arabia, wrote 'Seven Pillars of Wisdom'.",same meaning
+1658,0.559,Acmeism relates to poetry from the early 20th Century in which country?,Russia,Acmeism is a poetic movement that originated in the United States during the early 20th century. It was associated with writers such as Ezra Pound and,wrong member of the right category
+1985,0.557,What is the historical subject matter of Arthur Miller’s 1953 play The Crucible?,Salem Witch Trials,Accusations and trials during the Salem witch hunts.,same meaning
+1794,0.553,Whose is the first tale in Chaucer’s Canterbury Tales?,The Knight,The Wife of Bath's Tale.,wrong member of the right category
+1189,0.552,What type of plant is a nardoo?,Fern,Nardoo is a type of aquatic macroalgae.,wrong member of the right category
